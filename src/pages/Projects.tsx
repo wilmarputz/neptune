@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 
 const projects = [
   {
@@ -30,6 +31,11 @@ const projects = [
 
 const Projects = () => {
   const [hoveredProject, setHoveredProject] = useState<number | null>(null);
+  const navigate = useNavigate();
+
+  const handleProjectClick = (link: string) => {
+    navigate(link);
+  };
 
   return (
     <div className="min-h-screen bg-white pt-32">
@@ -41,14 +47,15 @@ const Projects = () => {
               className="relative cursor-pointer group"
               onMouseEnter={() => setHoveredProject(index)}
               onMouseLeave={() => setHoveredProject(null)}
+              onClick={() => handleProjectClick(project.link)}
             >
-              <h2 className="text-4xl font-display transition-opacity duration-300">
+              <h2 className="text-4xl md:text-6xl font-display transition-opacity duration-300">
                 {project.title}
               </h2>
-              <div className={`overflow-hidden transition-all duration-300 ${
+              <div className={`overflow-hidden transition-all duration-500 ${
                 hoveredProject === index ? 'h-20 opacity-100' : 'h-0 opacity-0'
               }`}>
-                <p className="text-estate-600 mt-4">{project.description}</p>
+                <p className="text-estate-600 mt-4 text-lg">{project.description}</p>
               </div>
               <div className="absolute bottom-0 left-0 w-full h-px bg-estate-200 transform origin-left transition-transform duration-300 scale-x-0 group-hover:scale-x-100" />
             </div>

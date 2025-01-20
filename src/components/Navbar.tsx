@@ -1,4 +1,5 @@
 import { Menu } from "lucide-react";
+import { useLocation } from "react-router-dom";
 import {
   Sheet,
   SheetContent,
@@ -7,25 +8,69 @@ import {
 import { Button } from "./ui/button";
 
 const Navbar = () => {
+  const location = useLocation();
+  const isHomePage = location.pathname === "/";
+
   return (
-    <nav className="absolute w-full z-50">
+    <nav className={`fixed w-full z-50 transition-colors duration-300 ${
+      isHomePage ? 'bg-transparent' : 'bg-white shadow-sm'
+    }`}>
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="flex items-center justify-between h-20">
-          <a href="/" className="text-2xl font-display text-white">Elite Real Estate</a>
+          <a 
+            href="/" 
+            className={`text-2xl font-display transition-colors ${
+              isHomePage ? 'text-white' : 'text-primary'
+            }`}
+          >
+            Elite Real Estate
+          </a>
           
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
-            <a href="/" className="text-white hover:text-white/80 transition-colors">Home</a>
-            <a href="/about" className="text-white hover:text-white/80 transition-colors">About</a>
-            <a href="/projects" className="text-white hover:text-white/80 transition-colors">Projects</a>
-            <a href="/contact" className="text-white hover:text-white/80 transition-colors">Contact</a>
+            <a 
+              href="/" 
+              className={`transition-colors ${
+                isHomePage ? 'text-white hover:text-white/80' : 'text-primary hover:text-secondary'
+              }`}
+            >
+              Home
+            </a>
+            <a 
+              href="/about" 
+              className={`transition-colors ${
+                isHomePage ? 'text-white hover:text-white/80' : 'text-primary hover:text-secondary'
+              }`}
+            >
+              About
+            </a>
+            <a 
+              href="/projects" 
+              className={`transition-colors ${
+                isHomePage ? 'text-white hover:text-white/80' : 'text-primary hover:text-secondary'
+              }`}
+            >
+              Projects
+            </a>
+            <a 
+              href="/contact" 
+              className={`transition-colors ${
+                isHomePage ? 'text-white hover:text-white/80' : 'text-primary hover:text-secondary'
+              }`}
+            >
+              Contact
+            </a>
           </div>
 
           {/* Mobile Navigation */}
           <div className="md:hidden">
             <Sheet>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon" className="text-white">
+                <Button 
+                  variant="ghost" 
+                  size="icon" 
+                  className={isHomePage ? 'text-white' : 'text-primary'}
+                >
                   <Menu className="h-6 w-6" />
                 </Button>
               </SheetTrigger>
