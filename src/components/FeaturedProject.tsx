@@ -15,10 +15,15 @@ const projects = [
 
 const FeaturedProject = () => {
   const [currentProject, setCurrentProject] = useState(0);
+  const [isTransitioning, setIsTransitioning] = useState(false);
 
   useEffect(() => {
     const timer = setInterval(() => {
-      setCurrentProject((prev) => (prev + 1) % projects.length);
+      setIsTransitioning(true);
+      setTimeout(() => {
+        setCurrentProject((prev) => (prev + 1) % projects.length);
+        setIsTransitioning(false);
+      }, 500);
     }, 5000);
     return () => clearInterval(timer);
   }, []);
@@ -28,7 +33,9 @@ const FeaturedProject = () => {
       <img
         src={projects[currentProject].image}
         alt={projects[currentProject].title}
-        className="w-full h-full object-cover transition-transform duration-700"
+        className={`w-full h-full object-cover transition-all duration-1000 ${
+          isTransitioning ? 'opacity-0 scale-105' : 'opacity-100 scale-100'
+        }`}
       />
       <div className="absolute inset-0 bg-black/30" />
       <div className="absolute bottom-0 left-0 p-8 text-white">
