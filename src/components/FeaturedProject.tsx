@@ -1,19 +1,39 @@
-import { ArrowRight } from "lucide-react";
-import { Button } from "./ui/button";
+import { useEffect, useState } from "react";
+
+const projects = [
+  {
+    title: "Nine-One",
+    description: "A luxury condominium located in the heart of the city",
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+  },
+  {
+    title: "Boa Vista BLD",
+    description: "An architectural masterpiece overlooking the city",
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
+  }
+];
 
 const FeaturedProject = () => {
+  const [currentProject, setCurrentProject] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrentProject((prev) => (prev + 1) % projects.length);
+    }, 5000);
+    return () => clearInterval(timer);
+  }, []);
+
   return (
-    <div className="relative aspect-[16/9] overflow-hidden group cursor-pointer">
+    <div className="relative aspect-[16/9] overflow-hidden">
       <img
-        src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
-        alt="Featured Project"
-        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+        src={projects[currentProject].image}
+        alt={projects[currentProject].title}
+        className="w-full h-full object-cover transition-transform duration-700"
       />
-      <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-      <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-        <Button variant="outline" className="text-white border-white hover:bg-white hover:text-black">
-          View Project <ArrowRight className="ml-2 h-4 w-4" />
-        </Button>
+      <div className="absolute inset-0 bg-black/30" />
+      <div className="absolute bottom-0 left-0 p-8 text-white">
+        <h3 className="text-4xl font-display mb-2">{projects[currentProject].title}</h3>
+        <p className="text-lg opacity-80">{projects[currentProject].description}</p>
       </div>
     </div>
   );
