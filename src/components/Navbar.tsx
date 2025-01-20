@@ -1,10 +1,10 @@
 import { Menu } from "lucide-react";
-import { Button } from "./ui/button";
 import {
   Sheet,
   SheetContent,
   SheetTrigger,
 } from "./ui/sheet";
+import { Button } from "./ui/button";
 
 const Navbar = () => {
   return (
@@ -15,13 +15,10 @@ const Navbar = () => {
           
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
-            <a href="#projects" className="text-white hover:text-white/80 transition-colors">Projects</a>
-            <a href="#about" className="text-white hover:text-white/80 transition-colors">About</a>
-            <a href="#testimonials" className="text-white hover:text-white/80 transition-colors">Testimonials</a>
-            <a href="#contact" className="text-white hover:text-white/80 transition-colors">Contact</a>
-            <Button variant="outline" className="text-black border-white bg-white hover:bg-white/90">
-              Get Started
-            </Button>
+            <a href="/" className="text-white hover:text-white/80 transition-colors">Home</a>
+            <a href="/about" className="text-white hover:text-white/80 transition-colors">About</a>
+            <a href="/projects" className="text-white hover:text-white/80 transition-colors">Projects</a>
+            <a href="/contact" className="text-white hover:text-white/80 transition-colors">Contact</a>
           </div>
 
           {/* Mobile Navigation */}
@@ -34,11 +31,10 @@ const Navbar = () => {
               </SheetTrigger>
               <SheetContent>
                 <div className="flex flex-col space-y-4 mt-8">
-                  <a href="#projects" className="text-lg">Projects</a>
-                  <a href="#about" className="text-lg">About</a>
-                  <a href="#testimonials" className="text-lg">Testimonials</a>
-                  <a href="#contact" className="text-lg">Contact</a>
-                  <Button className="w-full text-black bg-white hover:bg-white/90">Get Started</Button>
+                  <a href="/" className="text-lg">Home</a>
+                  <a href="/about" className="text-lg">About</a>
+                  <a href="/projects" className="text-lg">Projects</a>
+                  <a href="/contact" className="text-lg">Contact</a>
                 </div>
               </SheetContent>
             </Sheet>
