@@ -16,6 +16,10 @@ const ProjectDetail = () => {
           </p>
         </div>
 
+        <button className="px-8 py-3 bg-estate-800 text-white hover:bg-estate-700 transition-colors font-display">
+          Ver Projeto
+        </button>
+
         <div className="grid grid-cols-1 md:grid-cols-2 gap-16 mt-32">
           <div>
             <p className="text-lg text-secondary leading-relaxed">
