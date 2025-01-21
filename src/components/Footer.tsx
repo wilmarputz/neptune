@@ -1,12 +1,8 @@
 import { Facebook, Instagram, Linkedin, Twitter } from "lucide-react";
-import { useLocation } from "react-router-dom";
 
 const Footer = () => {
-  const location = useLocation();
-  const isHomePage = location.pathname === "/";
-
   return (
-    <footer className={`${isHomePage ? 'bg-primary' : 'bg-estate-800'} text-white py-16`}>
+    <footer className="bg-primary text-white py-16">
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center md:text-left">
           <div>
