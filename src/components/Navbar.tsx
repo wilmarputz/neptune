@@ -9,8 +9,6 @@ import {
 import { Button } from "./ui/button";
 
 const Navbar = () => {
-  const location = useLocation();
-  const isHomePage = location.pathname === "/";
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -25,16 +23,13 @@ const Navbar = () => {
 
   return (
     <nav className={`fixed w-full z-50 transition-all duration-300 ${
-      scrolled ? 'bg-white/80 backdrop-blur-md shadow-sm' : 
-      isHomePage ? 'bg-transparent' : 'bg-white'
+      scrolled ? 'bg-primary/80 backdrop-blur-md shadow-sm' : 'bg-primary'
     }`}>
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="flex items-center justify-between h-20">
           <a 
             href="/" 
-            className={`text-2xl font-display transition-colors ${
-              isHomePage && !scrolled ? 'text-white' : 'text-primary'
-            }`}
+            className="text-2xl font-display text-white"
           >
             Elite Real Estate
           </a>
@@ -42,33 +37,25 @@ const Navbar = () => {
           <div className="hidden md:flex items-center space-x-8">
             <a 
               href="/" 
-              className={`transition-colors ${
-                isHomePage && !scrolled ? 'text-white hover:text-white/80' : 'text-primary hover:text-secondary'
-              }`}
+              className="text-white hover:text-white/80 transition-colors"
             >
               Home
             </a>
             <a 
               href="/about" 
-              className={`transition-colors ${
-                isHomePage && !scrolled ? 'text-white hover:text-white/80' : 'text-primary hover:text-secondary'
-              }`}
+              className="text-white hover:text-white/80 transition-colors"
             >
               About
             </a>
             <a 
               href="/projects" 
-              className={`transition-colors ${
-                isHomePage && !scrolled ? 'text-white hover:text-white/80' : 'text-primary hover:text-secondary'
-              }`}
+              className="text-white hover:text-white/80 transition-colors"
             >
               Projects
             </a>
             <a 
               href="/contact" 
-              className={`transition-colors ${
-                isHomePage && !scrolled ? 'text-white hover:text-white/80' : 'text-primary hover:text-secondary'
-              }`}
+              className="text-white hover:text-white/80 transition-colors"
             >
               Contact
             </a>
@@ -79,8 +66,8 @@ const Navbar = () => {
               <SheetTrigger asChild>
                 <Button 
                   variant="ghost" 
-                  size="icon" 
-                  className={isHomePage && !scrolled ? 'text-white' : 'text-primary'}
+                  size="icon"
+                  className="text-white"
                 >
                   <Menu className="h-6 w-6" />
                 </Button>
