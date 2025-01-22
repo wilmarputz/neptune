@@ -3,15 +3,15 @@ import { useNavigate } from "react-router-dom";
 
 const projects = [
   {
-    title: "NINE-ONE",
+    title: "BELLA MARY",
     description: "A luxury condominium located in the heart of the city.",
-    link: "/projects/nine-one",
+    link: "/projects/bella-mary",
     image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
   },
   {
-    title: "BOA VISTA BLD",
+    title: "RUA SÃO JOSÉ 79",
     description: "An architectural masterpiece overlooking the city.",
-    link: "/projects/boa-vista",
+    link: "/projects/sao-jose",
     image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
   },
   {

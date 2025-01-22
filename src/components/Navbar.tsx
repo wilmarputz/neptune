@@ -10,6 +10,7 @@ import { Button } from "./ui/button";
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
+  const location = useLocation();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -21,17 +22,16 @@ const Navbar = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  const isBlueNavbarPage = ['/about', '/contact'].includes(location.pathname);
+
   return (
     <nav className={`fixed w-full z-50 transition-all duration-300 ${
-      scrolled ? 'bg-primary/80 backdrop-blur-md shadow-sm' : 'bg-primary'
+      scrolled || isBlueNavbarPage ? 'bg-primary backdrop-blur-md shadow-sm' : 'bg-transparent'
     }`}>
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="flex items-center justify-between h-20">
-          <a 
-            href="/" 
-            className="text-2xl font-display text-white"
-          >
-            Elite Real Estate
+          <a href="/" className="flex items-center">
+            <img src="/logohorizontalbranco.png" alt="Logo da Empresa" className="h-20" />
           </a>
           
           <div className="hidden md:flex items-center space-x-8">
@@ -39,25 +39,25 @@ const Navbar = () => {
               href="/" 
               className="text-white hover:text-white/80 transition-colors"
             >
-              Home
+              HOME
             </a>
             <a 
               href="/about" 
               className="text-white hover:text-white/80 transition-colors"
             >
-              About
+              ABOUT
             </a>
             <a 
               href="/projects" 
               className="text-white hover:text-white/80 transition-colors"
             >
-              Projects
+              PROJECTS
             </a>
             <a 
               href="/contact" 
               className="text-white hover:text-white/80 transition-colors"
             >
-              Contact
+              CONTACT
             </a>
           </div>
 

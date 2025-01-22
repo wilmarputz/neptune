@@ -19,7 +19,7 @@ const OurVision = () => {
   return (
     <section className="py-20">
       <div className="container mx-auto px-4 max-w-6xl text-center">
-        <h2 className="text-4xl font-display text-estate-800 mb-4">Our Vision</h2>
+        <h2 className="text-4xl font-display text-primary mb-4">Our Vision</h2>
         <p className="text-estate-500 mb-12 mx-auto max-w-2xl">
           Our mission is to create innovative, sustainable communities that set new standards.
         </p>
@@ -30,7 +30,7 @@ const OurVision = () => {
                 <Check className="w-6 h-6 text-estate-800" />
               </div>
               <div>
-                <h3 className="text-xl font-semibold text-estate-800 mb-2">{value.title}</h3>
+                <h3 className="text-xl font-semibold text-secondary mb-2">{value.title}</h3>
                 <p className="text-estate-500">{value.description}</p>
               </div>
             </div>

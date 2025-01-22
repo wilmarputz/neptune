@@ -6,10 +6,11 @@ const Footer = () => {
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center md:text-left">
           <div>
-            <h3 className="font-display text-xl mb-4">Elite Real Estate</h3>
-            <p className="text-estate-300">
-              Elevating the standard of luxury real estate services.
-            </p>
+            <img 
+              src="/logoverticalbranco.png" 
+              alt="Logo Neptune" 
+              className="h-30 mx-auto md:mx-0"
+            />
           </div>
           <div>
             <h4 className="font-semibold mb-4">Quick Links</h4>
@@ -40,7 +41,7 @@ const Footer = () => {
           </div>
         </div>
         <div className="mt-12 pt-8 border-t border-estate-700 text-center text-estate-300">
-          <p>&copy; {new Date().getFullYear()} Elite Real Estate. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Neptune. All rights reserved.</p>
         </div>
       </div>
     </footer>

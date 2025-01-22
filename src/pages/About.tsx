@@ -2,7 +2,7 @@ const About = () => {
   return (
     <div className="min-h-screen bg-white">
       <div className="container mx-auto px-4 py-32 max-w-6xl">
-        <h1 className="text-6xl font-display text-center mb-24 text-primary">MARLIM INVESTIMENTOS</h1>
+        <h1 className="text-6xl font-display text-center mb-24 text-primary">NEPTUNE</h1>
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-16 mb-32">
           <div>

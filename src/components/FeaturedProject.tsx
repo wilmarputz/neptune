@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 
 const projects = [
   {
-    title: "Nine-One",
+    title: "Bella Mary",
     description: "A luxury condominium located in the heart of the city",
     image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
   },
@@ -29,7 +29,7 @@ const FeaturedProject = () => {
   }, []);
 
   return (
-    <div className="relative aspect-[16/9] overflow-hidden">
+    <div className="relative aspect-[16/9] overflow-hidden rounded-md">
       <img
         src={projects[currentProject].image}
         alt={projects[currentProject].title}

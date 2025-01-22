@@ -8,7 +8,7 @@ const Hero = () => {
         loop 
         playsInline
       >
-        <source src="https://assets.mixkit.co/videos/preview/mixkit-modern-architecture-building-1166-large.mp4" type="video/mp4" />
+        <source src="/HeroVideo.mp4" type="video/mp4" />
       </video>
       <div className="absolute inset-0 bg-black/40" />
       <div className="relative z-10 container mx-auto px-8 text-center">

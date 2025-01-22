@@ -1,6 +1,7 @@
 import Hero from "@/components/Hero";
 import FeaturedProject from "@/components/FeaturedProject";
 import ProjectList from "@/components/ProjectList";
+import OurVision from "@/components/OurVision";
 
 const Index = () => {
   return (
@@ -11,6 +12,12 @@ const Index = () => {
         <div className="container mx-auto px-4 max-w-6xl">
           <h2 className="text-5xl font-display text-white mb-16 text-center">Featured Project</h2>
           <FeaturedProject />
+        </div>
+      </section>
+
+      <section className="py-32 bg-estate-100">
+        <div className="container mx-auto px-4 max-w-6xl">
+          <OurVision />
         </div>
       </section>
 
