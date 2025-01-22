@@ -1,6 +1,5 @@
 import { useParams } from "react-router-dom";
-import { ImageGallery } from "@/components/ImageGallery";
-import { ContactForm } from "@/components/ContactForm";
+import { ScrollArea } from "@/components/ui/scroll-area";
 
 const projects = {
   "nine-one": {
@@ -166,8 +165,26 @@ const ProjectDetail = () => {
             </div>
           </div>
 
-          <ImageGallery images={project.images} />
-          <ContactForm />
+          <div className="space-y-8">
+            <h2 className="text-3xl font-display text-primary text-center mb-8">Gallery</h2>
+            <ScrollArea className="w-full whitespace-nowrap rounded-lg">
+              <div className="flex space-x-4 p-4">
+                {project.images.map((image, index) => (
+                  <div 
+                    key={index}
+                    className="relative flex-none w-[400px] h-[300px] overflow-hidden rounded-lg group"
+                  >
+                    <img 
+                      src={image} 
+                      alt={`Project image ${index + 1}`}
+                      className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110"
+                    />
+                    <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  </div>
+                ))}
+              </div>
+            </ScrollArea>
+          </div>
         </div>
       </div>
 
