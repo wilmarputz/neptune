@@ -20,7 +20,10 @@ const projects = {
       "https://images.unsplash.com/photo-1600585154526-990dced4db0d",
       "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
       "https://images.unsplash.com/photo-1600573472591-ee6981cf35d1",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+      "https://images.unsplash.com/photo-1487958449943-2429e8be8625",
+      "https://images.unsplash.com/photo-1524230572899-a752b3835840",
+      "https://images.unsplash.com/photo-1496307653780-42ee777d4833"
     ],
     location: "Downtown Financial District",
     year: "2024"
@@ -163,29 +166,17 @@ const ProjectDetail = () => {
                   <p className="text-estate-800 font-medium">{project.year}</p>
                 </div>
               </div>
-              <ContactForm />
             </div>
           </div>
-
-          <ImageGallery images={project.images} />
         </div>
       </div>
 
-      <div className="container mx-auto px-4 max-w-6xl my-24">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-16">
-          <div className="animate-fadeIn delay-300">
-            <p className="text-lg text-secondary leading-relaxed">
-              The quality and personality of the building revealed, from the outset,
-              its potential for rehabilitation and reuse.
-            </p>
-          </div>
-          <div className="animate-fadeIn delay-400">
-            <p className="text-lg text-primary leading-relaxed">
-              The project was developed with great respect for the existing structure,
-              safeguarding its character, personality and memory.
-            </p>
-          </div>
-        </div>
+      <div className="container mx-auto px-4 max-w-7xl my-24">
+        <ImageGallery images={project.images} />
+      </div>
+
+      <div className="container mx-auto px-4 max-w-6xl mb-24">
+        <ContactForm />
       </div>
     </div>
   );

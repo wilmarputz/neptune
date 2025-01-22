@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
-import { ScrollArea } from "@/components/ui/scroll-area";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 
 interface ImageGalleryProps {
@@ -23,24 +22,22 @@ export const ImageGallery = ({ images }: ImageGalleryProps) => {
   return (
     <div className="space-y-8">
       <h2 className="text-3xl font-display text-primary text-center mb-8">Gallery</h2>
-      <ScrollArea className="w-full whitespace-nowrap rounded-lg">
-        <div className="flex space-x-4 p-4">
-          {images.map((image, index) => (
-            <div 
-              key={index}
-              className="relative flex-none w-[400px] h-[300px] overflow-hidden rounded-lg group cursor-pointer"
-              onClick={() => setSelectedImage(index)}
-            >
-              <img 
-                src={image} 
-                alt={`Project image ${index + 1}`}
-                className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110"
-              />
-              <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-            </div>
-          ))}
-        </div>
-      </ScrollArea>
+      <div className="columns-1 md:columns-2 lg:columns-3 gap-4 space-y-4">
+        {images.map((image, index) => (
+          <div 
+            key={index}
+            className="relative break-inside-avoid cursor-pointer group"
+            onClick={() => setSelectedImage(index)}
+          >
+            <img 
+              src={image} 
+              alt={`Project image ${index + 1}`}
+              className="w-full rounded-lg transition-transform duration-500 group-hover:scale-105"
+            />
+            <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-lg" />
+          </div>
+        ))}
+      </div>
 
       <Dialog open={selectedImage !== null} onOpenChange={() => setSelectedImage(null)}>
         <DialogContent className="max-w-[90vw] h-[90vh] p-0">
