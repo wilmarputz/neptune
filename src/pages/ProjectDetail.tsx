@@ -16,7 +16,10 @@ const projects = {
     images: [
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
-      "https://images.unsplash.com/photo-1600585154526-990dced4db0d"
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d",
+      "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
+      "https://images.unsplash.com/photo-1600573472591-ee6981cf35d1",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
     ],
     location: "Downtown Financial District",
     year: "2024"
@@ -35,7 +38,10 @@ const projects = {
     images: [
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
-      "https://images.unsplash.com/photo-1600573472591-ee6981cf35d1"
+      "https://images.unsplash.com/photo-1600573472591-ee6981cf35d1",
+      "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
     ],
     location: "Boa Vista District",
     year: "2023"
@@ -111,15 +117,15 @@ const ProjectDetail = () => {
     <div className="min-h-screen bg-white">
       <div className="h-[70vh] relative overflow-hidden">
         <div 
-          className="absolute inset-0 bg-cover bg-center"
+          className="absolute inset-0 bg-cover bg-center transition-transform duration-700 hover:scale-105"
           style={{ backgroundImage: `url(${project.images[0]})` }}
         >
           <div className="absolute inset-0 bg-black/50" />
         </div>
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="text-center text-white space-y-4 animate-fadeIn">
-            <h1 className="text-6xl md:text-7xl font-display">{project.title}</h1>
-            <p className="text-xl md:text-2xl opacity-90">{project.subtitle}</p>
+            <h1 className="text-6xl md:text-8xl font-display tracking-tight">{project.title}</h1>
+            <p className="text-xl md:text-2xl opacity-90 font-light">{project.subtitle}</p>
           </div>
         </div>
       </div>
@@ -159,22 +165,26 @@ const ProjectDetail = () => {
             </div>
           </div>
 
-          <ScrollArea className="w-full whitespace-nowrap rounded-lg">
-            <div className="flex space-x-4 p-4">
-              {project.images.map((image, index) => (
-                <div 
-                  key={index}
-                  className="relative flex-none w-[300px] h-[200px] overflow-hidden rounded-lg hover:scale-105 transition-transform duration-300"
-                >
-                  <img 
-                    src={image} 
-                    alt={`Project image ${index + 1}`}
-                    className="object-cover w-full h-full"
-                  />
-                </div>
-              ))}
-            </div>
-          </ScrollArea>
+          <div className="space-y-8">
+            <h2 className="text-3xl font-display text-primary text-center mb-8">Gallery</h2>
+            <ScrollArea className="w-full whitespace-nowrap rounded-lg">
+              <div className="flex space-x-4 p-4">
+                {project.images.map((image, index) => (
+                  <div 
+                    key={index}
+                    className="relative flex-none w-[400px] h-[300px] overflow-hidden rounded-lg group"
+                  >
+                    <img 
+                      src={image} 
+                      alt={`Project image ${index + 1}`}
+                      className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110"
+                    />
+                    <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  </div>
+                ))}
+              </div>
+            </ScrollArea>
+          </div>
         </div>
       </div>
 
