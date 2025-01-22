@@ -163,11 +163,11 @@ const ProjectDetail = () => {
                   <p className="text-estate-800 font-medium">{project.year}</p>
                 </div>
               </div>
-              <ContactForm />
             </div>
           </div>
 
           <ImageGallery images={project.images} />
+          <ContactForm />
         </div>
       </div>
 
