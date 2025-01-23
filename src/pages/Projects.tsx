@@ -6,7 +6,8 @@ const projects = [
     title: "BELLAMARY",
     description: "A luxury condominium located in the heart of the city.",
     link: "/projects/bella-mary",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+    isUpcoming: true
   },
   {
     title: "SÃO JOSÉ 79",
@@ -33,7 +34,7 @@ const Projects = () => {
   const navigate = useNavigate();
 
   return (
-    <div className="min-h-screen bg-primary pt-32 relative overflow-hidden">
+    <div className="min-h-screen bg-primary pt-40 relative overflow-hidden">
       <div 
         className="absolute inset-0 transition-opacity duration-700 bg-cover bg-center"
         style={{
@@ -51,9 +52,16 @@ const Projects = () => {
               onMouseLeave={() => setHoveredProject(null)}
               onClick={() => navigate(project.link)}
             >
-              <h2 className="text-4xl md:text-6xl font-display text-white transition-opacity duration-300">
-                {project.title}
-              </h2>
+              <div className="flex items-center gap-4">
+                <h2 className="text-4xl md:text-6xl font-display text-white transition-opacity duration-300">
+                  {project.title}
+                </h2>
+                {project.isUpcoming && (
+                  <span className="text-[#D3E4FD] text-lg font-light">
+                    Upcoming in 2025
+                  </span>
+                )}
+              </div>
               <div className={`overflow-hidden transition-all duration-500 ${
                 hoveredProject === index ? 'h-20 opacity-100' : 'h-0 opacity-0'
               }`}>
