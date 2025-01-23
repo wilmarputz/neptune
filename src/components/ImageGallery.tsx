@@ -26,15 +26,14 @@ export const ImageGallery = ({ images }: ImageGalleryProps) => {
         {images.map((image, index) => (
           <div 
             key={index}
-            className="relative h-[90vh] w-full cursor-pointer group"
+            className="relative h-[90vh] w-full cursor-pointer"
             onClick={() => setSelectedImage(index)}
           >
             <img 
               src={image} 
               alt={`Project image ${index + 1}`}
-              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              className="w-full h-full object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-black/20 to-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
           </div>
         ))}
       </div>
