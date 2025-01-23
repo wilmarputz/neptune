@@ -166,6 +166,24 @@ const ProjectDetail = () => {
                   <p className="text-estate-800 font-medium">{project.year}</p>
                 </div>
               </div>
+              
+              <div className="mt-8">
+                <p className="text-estate-400 mb-2">Location Map</p>
+                <div className="w-full h-[300px] bg-estate-100 rounded-lg overflow-hidden relative">
+                  <img 
+                    src="https://maps.googleapis.com/maps/api/staticmap?center=41.1579,-8.6291&zoom=15&size=800x400&scale=2&format=png&map_id=8f208f40e51d5601&key=DEMO_KEY" 
+                    alt="Location Map"
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-estate-800/5"></div>
+                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+                    <div className="w-4 h-4 bg-[#517fbc] rounded-full animate-pulse"></div>
+                  </div>
+                </div>
+                <p className="text-sm text-estate-400 mt-2 text-center">
+                  {project.location}
+                </p>
+              </div>
             </div>
           </div>
         </div>
