@@ -72,12 +72,12 @@ const Navbar = () => {
                   <Menu className="h-6 w-6" />
                 </Button>
               </SheetTrigger>
-              <SheetContent>
+              <SheetContent className="bg-primary">
                 <div className="flex flex-col space-y-4 mt-8">
-                  <a href="/" className="text-lg">Home</a>
-                  <a href="/about" className="text-lg">About</a>
-                  <a href="/projects" className="text-lg">Projects</a>
-                  <a href="/contact" className="text-lg">Contact</a>
+                  <a href="/" className="text-lg text-white hover:text-white/80 transition-colors">Home</a>
+                  <a href="/about" className="text-lg text-white hover:text-white/80 transition-colors">About</a>
+                  <a href="/projects" className="text-lg text-white hover:text-white/80 transition-colors">Projects</a>
+                  <a href="/contact" className="text-lg text-white hover:text-white/80 transition-colors">Contact</a>
                 </div>
               </SheetContent>
             </Sheet>

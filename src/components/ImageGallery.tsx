@@ -22,19 +22,19 @@ export const ImageGallery = ({ images }: ImageGalleryProps) => {
   return (
     <div className="space-y-8">
       <h2 className="text-3xl font-display text-primary text-center mb-8">Gallery</h2>
-      <div className="columns-1 md:columns-2 lg:columns-3 gap-4 space-y-4">
+      <div className="grid grid-cols-1 gap-4">
         {images.map((image, index) => (
           <div 
             key={index}
-            className="relative break-inside-avoid cursor-pointer group"
+            className="relative h-[90vh] w-full cursor-pointer group"
             onClick={() => setSelectedImage(index)}
           >
             <img 
               src={image} 
               alt={`Project image ${index + 1}`}
-              className="w-full rounded-lg transition-transform duration-500 group-hover:scale-105"
+              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
             />
-            <div className="absolute bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-lg" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/20 to-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
           </div>
         ))}
       </div>
