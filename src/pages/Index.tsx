@@ -1,7 +1,7 @@
 import Hero from "@/components/Hero";
 import FeaturedProject from "@/components/FeaturedProject";
-import ProjectList from "@/components/ProjectList";
 import OurVision from "@/components/OurVision";
+import UpcomingProjects from "@/components/UpcomingProjects";
 
 const Index = () => {
   return (
@@ -23,7 +23,7 @@ const Index = () => {
 
       <section className="py-32 bg-estate-100">
         <div className="container mx-auto px-4 max-w-6xl">
-          <ProjectList />
+          <UpcomingProjects />
         </div>
       </section>
     </div>
