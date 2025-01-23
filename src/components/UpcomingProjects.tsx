@@ -16,22 +16,22 @@ const UpcomingProjects = () => {
       
       <div className="space-y-8">
         <div className="space-y-4">
-          <h2 className="text-4xl md:text-5xl font-display text-white">
+          <h2 className="text-4xl md:text-5xl font-display text-primary">
             Upcoming Projects
           </h2>
-          <div className="w-24 h-1 bg-white" />
+          <div className="w-24 h-1 bg-secondary" />
         </div>
         
-        <p className="text-lg text-white/90 leading-relaxed">
+        <p className="text-lg text-estate-600 leading-relaxed">
           Discover our vision for the future of urban living. Our upcoming projects represent the pinnacle of architectural innovation and sustainable design, creating spaces that inspire and enhance communities.
         </p>
         
-        <p className="text-lg text-white/90 leading-relaxed">
+        <p className="text-lg text-estate-600 leading-relaxed">
           Each project is meticulously planned to deliver exceptional quality and timeless elegance, setting new standards in modern construction and urban development.
         </p>
         
         <Link to="/projects">
-          <Button className="group bg-white hover:bg-primary text-secondary hover:text-white mt-8">
+          <Button className="group bg-secondary hover:bg-primary text-white mt-8">
             View All Projects
             <ArrowRight className="ml-2 h-4 w-4 transform group-hover:translate-x-1 transition-transform" />
           </Button>
