@@ -98,7 +98,7 @@ export const ContactForm = () => {
               </FormItem>
             )}
           />
-          <Button type="submit" className="w-full">Send Message</Button>
+          <Button type="submit" className="w-full bg-[#517fbc] text-white hover:bg-[#2e4369]">Send Message</Button>
         </form>
       </Form>
     </div>

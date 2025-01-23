@@ -6,9 +6,10 @@ interface PropertyCardProps {
   title: string;
   location: string;
   price: string;
+  mapImage?: string;
 }
 
-const PropertyCard = ({ image, title, location }: PropertyCardProps) => {
+const PropertyCard = ({ image, title, location, mapImage }: PropertyCardProps) => {
   return (
     <Card className="overflow-hidden group cursor-pointer border-none">
       <CardContent className="p-0">
@@ -25,6 +26,15 @@ const PropertyCard = ({ image, title, location }: PropertyCardProps) => {
             <MapPin className="w-4 h-4 mr-1" />
             <span className="text-sm">{location}</span>
           </div>
+          {mapImage && (
+            <div className="mt-4 w-full h-[200px] rounded-lg overflow-hidden">
+              <img
+                src={mapImage}
+                alt={`Mapa de localização de ${location}`}
+                className="w-full h-full object-cover"
+              />
+            </div>
+          )}
         </div>
       </CardContent>
     </Card>

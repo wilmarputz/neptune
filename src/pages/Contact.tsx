@@ -1,12 +1,12 @@
 const Contact = () => {
   return (
-    <div className="min-h-screen bg-white pt-32">
+    <div className="min-h-screen bg-white pt-32 pb-24">
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="max-w-3xl mx-auto">
-          <h1 className="text-5xl font-display text-center mb-16">FALE CONNOSCO</h1>
+          <h1 className="text-5xl font-display text-center mb-16 text-primary">FALE CONOSCO</h1>
           
           <div className="mb-16">
-            <h2 className="text-3xl font-display mb-8">Quer conhecer<br />Melhor os nossos<br />Imóveis?</h2>
+            <h2 className="text-3xl font-display mb-8 text-secondary">Quer conhecer<br />Melhor os nossos<br />Imóveis?</h2>
           </div>
 
           <form className="space-y-8">
@@ -46,7 +46,7 @@ const Contact = () => {
             </div>
             <button
               type="submit"
-              className="px-8 py-2 border border-estate-800 text-estate-800 hover:bg-estate-800 hover:text-white transition-colors duration-300"
+              className="px-8 py-2 rounded bg-[#517fbc] text-white hover:bg-[#2e4369] transition-colors duration-300"
             >
               Enviar
             </button>

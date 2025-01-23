@@ -166,6 +166,18 @@ const ProjectDetail = () => {
                   <p className="text-estate-800 font-medium">{project.year}</p>
                 </div>
               </div>
+              
+              <div className="mt-8">
+                <p className="text-estate-400 mb-2">Location Map</p>
+                <div className="w-full h-[200px] bg-estate-100 rounded-lg overflow-hidden relative">
+                  <div className="absolute inset-0 bg-[url('https://api.mapbox.com/styles/v1/mapbox/light-v10/static/pin-s+517fbc(-8.6291,41.1579)/-8.6291,41.1579,14/800x400@2x?access_token=placeholder')] bg-cover bg-center">
+                    <div className="absolute inset-0 bg-estate-800/10"></div>
+                  </div>
+                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+                    <div className="w-4 h-4 bg-[#517fbc] rounded-full"></div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>

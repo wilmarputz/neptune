@@ -34,7 +34,7 @@ export const ImageGallery = ({ images }: ImageGalleryProps) => {
               alt={`Project image ${index + 1}`}
               className="w-full rounded-lg transition-transform duration-500 group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-lg" />
+            <div className="absolute bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-lg" />
           </div>
         ))}
       </div>
