@@ -21,7 +21,7 @@ const Index = () => {
         </div>
       </section>
 
-      <section className="py-32 bg-estate-100">
+      <section className="py-32 bg-secondary">
         <div className="container mx-auto px-4 max-w-6xl">
           <UpcomingProjects />
         </div>
