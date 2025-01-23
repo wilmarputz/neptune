@@ -29,7 +29,7 @@ const projects = {
     year: "2024"
   },
   "sao-jose": {
-    title: "RUA SÃO JOSÉ 79",
+    title: "SÃO JOSÉ 79",
     subtitle: "An architectural masterpiece overlooking the city",
     description: "Perched on a privileged location, this development offers breathtaking views while maintaining the highest standards of modern living.",
     details: [
@@ -50,8 +50,8 @@ const projects = {
     location: "Boa Vista District",
     year: "2023"
   },
-  "restauracao": {
-    title: "EDIFICIO DA RESTAURAÇÃO",
+  "douro44": {
+    title: "DOURO 44",
     subtitle: "A historic building restoration project",
     description: "This restoration project preserves the historical significance while incorporating modern amenities for contemporary living.",
     details: [
@@ -69,8 +69,8 @@ const projects = {
     location: "Historic District",
     year: "2023"
   },
-  "d-joao": {
-    title: "D. JOÃO IV",
+  "riviera": {
+    title: "RIVIERA CASCAIS",
     subtitle: "A premium residential development",
     description: "Combining classical architecture with modern comfort, this development sets new standards for urban living.",
     details: [
@@ -87,25 +87,6 @@ const projects = {
     ],
     location: "D. João IV Avenue",
     year: "2024"
-  },
-  "costa-cabral": {
-    title: "COSTA CABRAL 1014",
-    subtitle: "Modern living in a historic setting",
-    description: "A perfect blend of historical architecture and contemporary design, offering unique living spaces in a prime location.",
-    details: [
-      "4 Luxury Residences",
-      "Period Features",
-      "Contemporary Design",
-      "Private Terraces",
-      "Secure Access"
-    ],
-    images: [
-      "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
-    ],
-    location: "Costa Cabral Street",
-    year: "2023"
   }
 };
 

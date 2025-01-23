@@ -17,7 +17,7 @@ const UpcomingProjects = () => {
       <div className="space-y-8">
         <div className="space-y-4">
           <h2 className="text-4xl md:text-5xl font-display text-primary">
-            Upcoming Projects
+            BELLAMARY
           </h2>
           <div className="w-24 h-1 bg-secondary" />
         </div>

@@ -3,35 +3,29 @@ import { useNavigate } from "react-router-dom";
 
 const projects = [
   {
-    title: "BELLA MARY",
+    title: "BELLAMARY",
     description: "A luxury condominium located in the heart of the city.",
     link: "/projects/bella-mary",
     image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
   },
   {
-    title: "RUA SÃO JOSÉ 79",
+    title: "SÃO JOSÉ 79",
     description: "An architectural masterpiece overlooking the city.",
     link: "/projects/sao-jose",
     image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
   },
   {
-    title: "EDIFICIO DA RESTAURAÇÃO",
+    title: "DOURO 44",
     description: "A historic building restoration project.",
-    link: "/projects/restauracao",
+    link: "/projects/douro44",
     image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d"
   },
   {
-    title: "D. JOÃO IV",
+    title: "RIVIERA CASCAIS",
     description: "A premium residential development.",
-    link: "/projects/d-joao",
+    link: "/projects/riviera-cascais",
     image: "https://images.unsplash.com/photo-1600573472591-ee6981cf35d1"
   },
-  {
-    title: "COSTA CABRAL 1014",
-    description: "Modern living in a historic setting.",
-    link: "/projects/costa-cabral",
-    image: "https://images.unsplash.com/photo-1600566752355-35792bedcfea"
-  }
 ];
 
 const Projects = () => {

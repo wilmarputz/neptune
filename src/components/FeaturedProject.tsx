@@ -2,12 +2,12 @@ import { useEffect, useState } from "react";
 
 const projects = [
   {
-    title: "Bella Mary",
+    title: "BELLAMARY",
     description: "A luxury condominium located in the heart of the city",
     image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
   },
   {
-    title: "Boa Vista BLD",
+    title: "DOURO 44",
     description: "An architectural masterpiece overlooking the city",
     image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
   }
