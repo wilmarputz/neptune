@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useToast } from "@/components/ui/toast";
+import { useToast } from "@/hooks/use-toast";
 import emailjs from '@emailjs/browser';
 
 const Contact = () => {
