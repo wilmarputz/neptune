@@ -1,6 +1,8 @@
 import { useParams } from "react-router-dom";
 import { ImageGallery } from "@/components/ImageGallery";
 import { ContactForm } from "@/components/ContactForm";
+import { MapPin } from "lucide-react";
+import { useState } from "react";
 
 const projects = {
   "bella-mary": {
@@ -26,7 +28,8 @@ const projects = {
       "https://images.unsplash.com/photo-1496307653780-42ee777d4833"
     ],
     location: "Downtown Financial District",
-    year: "2024"
+    year: "2024",
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1977213839497!2d-46.6463325!3d-23.5646162!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0x63b9f435c2c93a7!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1635180828793!5m2!1spt-BR!2sbr",
   },
   "sao-jose": {
     title: "SÃO JOSÉ 79",
@@ -48,7 +51,8 @@ const projects = {
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
     ],
     location: "Boa Vista District",
-    year: "2023"
+    year: "2023",
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.8854814937384!2d-46.6529139!3d-23.5375282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5836c7fd796b%3A0x1c5ccd29caa4b5b5!2sHigien%C3%B3polis%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1635180828793!5m2!1spt-BR!2sbr",
   },
   "douro44": {
     title: "DOURO 44",
@@ -67,7 +71,8 @@ const projects = {
       "https://images.unsplash.com/photo-1600573472591-ee6981cf35d1"
     ],
     location: "Historic District",
-    year: "2023"
+    year: "2023",
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.3461964322392!2d-46.6384563!3d-23.5594159!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0x63b9f435c2c93a7!2sBela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1635180828793!5m2!1spt-BR!2sbr",
   },
   "riviera": {
     title: "RIVIERA CASCAIS",
@@ -86,13 +91,19 @@ const projects = {
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
     ],
     location: "D. João IV Avenue",
-    year: "2024"
+    year: "2024",
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.8582641124916!2d-46.6784563!3d-23.5794159!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0x63b9f435c2c93a7!2sPinheiros%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1635180828793!5m2!1spt-BR!2sbr",
   }
 };
 
 const ProjectDetail = () => {
   const { projectId } = useParams();
   const project = projectId ? projects[projectId as keyof typeof projects] : null;
+  const [mapLoaded, setMapLoaded] = useState(false);
+
+  const handleMapLoad = () => {
+    setMapLoaded(true);
+  };
 
   if (!project) {
     return <div className="min-h-screen pt-32">Project not found</div>;
@@ -150,13 +161,21 @@ const ProjectDetail = () => {
               
               <div className="mt-8">
                 <p className="text-estate-400 mb-2">Location Map</p>
-                <div className="w-full h-[200px] bg-estate-100 rounded-lg overflow-hidden relative">
-                  <div className="absolute inset-0 bg-[url('https://api.mapbox.com/styles/v1/mapbox/light-v10/static/pin-s+517fbc(-8.6291,41.1579)/-8.6291,41.1579,14/800x400@2x?access_token=placeholder')] bg-cover bg-center">
-                    <div className="absolute inset-0 bg-estate-800/10"></div>
-                  </div>
-                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
-                    <div className="w-4 h-4 bg-[#517fbc] rounded-full"></div>
-                  </div>
+                <div className="w-full h-[200px] rounded-lg overflow-hidden relative">
+                  {!mapLoaded && (
+                    <div className="absolute inset-0 flex items-center justify-center bg-estate-100">
+                      <MapPin className="w-12 h-12 text-estate-400" />
+                    </div>
+                  )}
+                  <iframe 
+                    src={project.mapUrl}
+                    width="100%"
+                    height="100%"
+                    style={{ border: 0 }}
+                    allowFullScreen
+                    loading="lazy"
+                    onLoad={handleMapLoad}
+                  ></iframe>
                 </div>
               </div>
             </div>
@@ -166,10 +185,6 @@ const ProjectDetail = () => {
 
       <div className="container mx-auto px-4 max-w-7xl my-24">
         <ImageGallery images={project.images} />
-      </div>
-
-      <div className="container mx-auto px-4 max-w-6xl mb-24">
-        <ContactForm />
       </div>
     </div>
   );
