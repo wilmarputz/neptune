@@ -1,6 +1,5 @@
 import { useParams } from "react-router-dom";
 import { ImageGallery } from "@/components/ImageGallery";
-import { ContactForm } from "@/components/ContactForm";
 import { MapPin } from "lucide-react";
 import { useState } from "react";
 
