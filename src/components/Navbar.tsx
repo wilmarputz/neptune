@@ -1,5 +1,5 @@
 import { Menu } from "lucide-react";
-import { useLocation } from "react-router-dom";
+import { useLocation, Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import {
   Sheet,
@@ -35,30 +35,30 @@ const Navbar = () => {
           </a>
           
           <div className="hidden md:flex items-center space-x-8">
-            <a 
-              href="/" 
+            <Link 
+              to="/" 
               className="text-white hover:text-white/80 transition-colors"
             >
               HOME
-            </a>
-            <a 
-              href="/about" 
+            </Link>
+            <Link 
+              to="/about" 
               className="text-white hover:text-white/80 transition-colors"
             >
               ABOUT
-            </a>
-            <a 
-              href="/projects" 
+            </Link>
+            <Link 
+              to="/projects" 
               className="text-white hover:text-white/80 transition-colors"
             >
               PROJECTS
-            </a>
-            <a 
-              href="/contact" 
+            </Link>
+            <Link 
+              to="/contact" 
               className="text-white hover:text-white/80 transition-colors"
             >
               CONTACT
-            </a>
+            </Link>
           </div>
 
           <div className="md:hidden">
@@ -74,10 +74,30 @@ const Navbar = () => {
               </SheetTrigger>
               <SheetContent className="bg-primary">
                 <div className="flex flex-col space-y-4 mt-8">
-                  <a href="/" className="text-lg text-white hover:text-white/80 transition-colors">Home</a>
-                  <a href="/about" className="text-lg text-white hover:text-white/80 transition-colors">About</a>
-                  <a href="/projects" className="text-lg text-white hover:text-white/80 transition-colors">Projects</a>
-                  <a href="/contact" className="text-lg text-white hover:text-white/80 transition-colors">Contact</a>
+                  <Link 
+                    to="/" 
+                    className="text-lg text-white hover:text-white/80 transition-colors"
+                  >
+                    Home
+                  </Link>
+                  <Link 
+                    to="/about" 
+                    className="text-lg text-white hover:text-white/80 transition-colors"
+                  >
+                    About
+                  </Link>
+                  <Link 
+                    to="/projects" 
+                    className="text-lg text-white hover:text-white/80 transition-colors"
+                  >
+                    Projects
+                  </Link>
+                  <Link 
+                    to="/contact" 
+                    className="text-lg text-white hover:text-white/80 transition-colors"
+                  >
+                    Contact
+                  </Link>
                 </div>
               </SheetContent>
             </Sheet>
