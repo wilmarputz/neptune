@@ -88,25 +88,6 @@ const projects = {
     location: "D. João IV Avenue",
     year: "2024"
   },
-  "costa-cabral": {
-    title: "COSTA CABRAL 1014",
-    subtitle: "Modern living in a historic setting",
-    description: "A perfect blend of historical architecture and contemporary design, offering unique living spaces in a prime location.",
-    details: [
-      "4 Luxury Residences",
-      "Period Features",
-      "Contemporary Design",
-      "Private Terraces",
-      "Secure Access"
-    ],
-    images: [
-      "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
-    ],
-    location: "Costa Cabral Street",
-    year: "2023"
-  }
 };
 
 const ProjectDetail = () => {

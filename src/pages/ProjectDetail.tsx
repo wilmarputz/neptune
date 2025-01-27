@@ -29,7 +29,7 @@ const projects = {
     ],
     location: "Downtown Financial District",
     year: "2024",
-    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1977213839497!2d-46.6463325!3d-23.5646162!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0x63b9f435c2c93a7!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1635180828793!5m2!1spt-BR!2sbr",
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.894076862647!2d-9.420123800000001!3d38.704177799999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1ec43178629cb9%3A0xaf04902f10af4690!2sAv.%20de%20Sintra%20310%2C%202750-642%20Cascais!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
   },
   "sao-jose": {
     title: "SÃO JOSÉ 79",
@@ -52,7 +52,7 @@ const projects = {
     ],
     location: "Boa Vista District",
     year: "2023",
-    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.8854814937384!2d-46.6529139!3d-23.5375282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5836c7fd796b%3A0x1c5ccd29caa4b5b5!2sHigien%C3%B3polis%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1635180828793!5m2!1spt-BR!2sbr",
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3112.8012006595837!2d-9.145555899999999!3d38.718963799999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd193382328fcdad%3A0x28ac4bf0c26734f0!2sR.%20S%C3%A3o%20Jos%C3%A9%2079%2C%201150-321%20Lisboa!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
   },
   "douro44": {
     title: "DOURO 44",
@@ -72,9 +72,9 @@ const projects = {
     ],
     location: "Historic District",
     year: "2023",
-    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.3461964322392!2d-46.6384563!3d-23.5594159!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0x63b9f435c2c93a7!2sBela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1635180828793!5m2!1spt-BR!2sbr",
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.5475053095387!2d-9.40517099999999!3d38.70988679999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1ec5c6269ac721%3A0xb5917c1b12310c6b!2sR.%20Douro%2044%2C%202765-261%20Estoril!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
   },
-  "riviera": {
+  "riviera-cascais": {
     title: "RIVIERA CASCAIS",
     subtitle: "A premium residential development",
     description: "Combining classical architecture with modern comfort, this development sets new standards for urban living.",
@@ -92,7 +92,7 @@ const projects = {
     ],
     location: "D. João IV Avenue",
     year: "2024",
-    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.8582641124916!2d-46.6784563!3d-23.5794159!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0x63b9f435c2c93a7!2sPinheiros%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1635180828793!5m2!1spt-BR!2sbr",
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.8778859493878!2d-9.419386799999999!3d38.704138199999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1ec52413cdf049%3A0x14fb4b3e9b7b2228!2sCascais%20Riviera!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
   }
 };
 
