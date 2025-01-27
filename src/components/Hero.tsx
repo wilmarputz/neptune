@@ -1,4 +1,8 @@
+import { useTranslation } from 'react-i18next';
+
 const Hero = () => {
+  const { t } = useTranslation();
+
   return (
     <div className="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
       <video 
@@ -13,10 +17,10 @@ const Hero = () => {
       <div className="absolute inset-0 bg-black/40" />
       <div className="relative z-10 container mx-auto px-8 text-center">
         <h1 className="text-6xl md:text-7xl font-display text-white mb-8 leading-tight max-w-4xl mx-auto">
-          Creating Exceptional Spaces
+          {t('hero.title')}
         </h1>
         <p className="text-xl text-white/90 mb-12 max-w-2xl mx-auto">
-          We design and build innovative spaces that inspire and transform.
+          {t('hero.subtitle')}
         </p>
       </div>
     </div>

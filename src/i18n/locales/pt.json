@@ -4,5 +4,58 @@
     "about": "SOBRE",
     "projects": "PROJETOS",
     "contact": "CONTATO"
+  },
+  "hero": {
+    "title": "Criando Espaços Excepcionais",
+    "subtitle": "Projetamos e construímos espaços inovadores que inspiram e transformam."
+  },
+  "about": {
+    "title": "Sobre Nosso Estúdio",
+    "description": "Com mais de duas décadas de experiência em design arquitetônico e construção, nos estabelecemos como líderes na criação de espaços inovadores que combinam funcionalidade com excelência estética.",
+    "cta": "Saiba Mais"
+  },
+  "vision": {
+    "title": "Nossa Visão",
+    "subtitle": "Nossa missão é criar comunidades inovadoras e sustentáveis que estabeleçam novos padrões.",
+    "values": {
+      "living": {
+        "title": "Espaços de Vida Elevados",
+        "description": "Criando ambientes excepcionais que combinam luxo com funcionalidade."
+      },
+      "sustainable": {
+        "title": "Comunidades Sustentáveis",
+        "description": "Construindo empreendimentos eco-conscientes que respeitam e valorizam seu entorno."
+      },
+      "expert": {
+        "title": "Orientação Especializada",
+        "description": "Fornecendo expertise profissional e serviço personalizado em cada etapa."
+      }
+    }
+  },
+  "projects": {
+    "featured": "Projeto em Destaque",
+    "upcoming": "Lançamento em 2025",
+    "viewAll": "Ver Todos os Projetos",
+    "viewProject": "Ver Projeto",
+    "visitWebsite": "Visitar Website",
+    "details": {
+      "location": "Localização",
+      "year": "Ano",
+      "about": "Sobre o Projeto",
+      "gallery": "Galeria"
+    }
+  },
+  "contact": {
+    "title": "Fale Conosco",
+    "form": {
+      "name": "Nome",
+      "email": "Email",
+      "phone": "Telefone",
+      "message": "Mensagem",
+      "submit": "Enviar Mensagem",
+      "success": "Mensagem enviada com sucesso!",
+      "error": "Erro ao enviar mensagem",
+      "tryAgain": "Por favor, tente novamente mais tarde."
+    }
   }
 }

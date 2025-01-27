@@ -4,5 +4,58 @@
     "about": "ABOUT",
     "projects": "PROJECTS",
     "contact": "CONTACT"
+  },
+  "hero": {
+    "title": "Creating Exceptional Spaces",
+    "subtitle": "We design and build innovative spaces that inspire and transform."
+  },
+  "about": {
+    "title": "About Our Studio",
+    "description": "With over two decades of experience in architectural design and construction, we've established ourselves as leaders in creating innovative spaces that combine functionality with aesthetic excellence.",
+    "cta": "Learn More"
+  },
+  "vision": {
+    "title": "Our Vision",
+    "subtitle": "Our mission is to create innovative, sustainable communities that set new standards.",
+    "values": {
+      "living": {
+        "title": "Elevated Living Spaces",
+        "description": "Creating exceptional living environments that blend luxury with functionality."
+      },
+      "sustainable": {
+        "title": "Sustainable Communities",
+        "description": "Building eco-conscious developments that respect and enhance their surroundings."
+      },
+      "expert": {
+        "title": "Expert Guidance",
+        "description": "Providing professional expertise and personalized service at every step."
+      }
+    }
+  },
+  "projects": {
+    "featured": "Featured Project",
+    "upcoming": "Upcoming in 2025",
+    "viewAll": "View All Projects",
+    "viewProject": "View Project",
+    "visitWebsite": "Visit Website",
+    "details": {
+      "location": "Location",
+      "year": "Year",
+      "about": "About the Project",
+      "gallery": "Gallery"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "submit": "Send Message",
+      "success": "Message sent successfully!",
+      "error": "Error sending message",
+      "tryAgain": "Please try again later."
+    }
   }
 }
