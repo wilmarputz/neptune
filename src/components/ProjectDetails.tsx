@@ -165,6 +165,17 @@ const ProjectDetail = () => {
                   {project.location}
                 </p>
               </div>
+
+              <div className="mt-8">
+                <a 
+                  href="https://www.exemplo-projeto.com" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="inline-block px-8 py-2 rounded bg-[#517fbc] text-white hover:bg-[#2e4369] transition-colors duration-300"
+                >
+                  Visitar Website
+                </a>
+              </div>
             </div>
           </div>
         </div>
