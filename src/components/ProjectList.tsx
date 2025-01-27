@@ -1,7 +1,6 @@
 import { Plus } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "./ui/button";
-import { useTranslation } from 'react-i18next';
 
 const projects = [
   {
@@ -11,28 +10,26 @@ const projects = [
     image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
   },
   {
-    title: "SÃO JOSÉ 79",
+    title: "R. SÃO JOSÉ 79",
     description: "An architectural masterpiece overlooking the city, combining modern design with sustainable living.",
     link: "/projects/sao-jose",
     image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
   },
   {
-    title: "DOURO 44",
+    title: "EDIFICIO DA RESTAURAÇÃO",
     description: "A historic building restoration project that preserves cultural heritage while incorporating contemporary amenities.",
-    link: "/projects/douro44",
+    link: "/projects/restauracao",
     image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d"
   },
   {
-    title: "RIVIERA CASCAIS",
+    title: "D. JOÃO IV",
     description: "A premium residential development offering sophisticated urban living spaces.",
-    link: "/projects/riviera-cascais",
+    link: "/projects/d-joao",
     image: "https://images.unsplash.com/photo-1600573472591-ee6981cf35d1"
   }
 ];
 
 const ProjectList = () => {
-  const { t } = useTranslation();
-
   return (
     <div className="space-y-8">
       {projects.map((project, index) => (
@@ -46,8 +43,8 @@ const ProjectList = () => {
           <div className="h-0 overflow-hidden group-hover:h-auto transition-all duration-300">
             <p className="text-gray-600 mt-4 mb-4">{project.description}</p>
             <Link to={project.link}>
-              <Button className="mt-2 bg-[#517fbc] text-white hover:bg-[#2e4369]">
-                {t('projects.viewProject')}
+              <Button  className="mt-2 bg-[#517fbc] text-white hover:bg-[#2e4369]">
+                Ver Projeto
               </Button>
             </Link>
           </div>

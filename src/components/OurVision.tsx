@@ -1,44 +1,37 @@
-import { useTranslation } from 'react-i18next';
 import { Check } from "lucide-react";
 
 const OurVision = () => {
-  const { t } = useTranslation();
-
   const values = [
     {
-      key: 'living',
-      icon: Check,
+      title: "Elevated Living Spaces",
+      description: "Creating exceptional living environments that blend luxury with functionality.",
     },
     {
-      key: 'sustainable',
-      icon: Check,
+      title: "Sustainable Communities",
+      description: "Building eco-conscious developments that respect and enhance their surroundings.",
     },
     {
-      key: 'expert',
-      icon: Check,
+      title: "Expert Guidance",
+      description: "Providing professional expertise and personalized service at every step.",
     },
   ];
 
   return (
     <section className="py-20">
       <div className="container mx-auto px-4 max-w-6xl text-center">
-        <h2 className="text-4xl font-display text-primary mb-4">{t('vision.title')}</h2>
+        <h2 className="text-4xl font-display text-primary mb-4">Our Vision</h2>
         <p className="text-estate-500 mb-12 mx-auto max-w-2xl">
-          {t('vision.subtitle')}
+          Our mission is to create innovative, sustainable communities that set new standards.
         </p>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-          {values.map((value) => (
-            <div key={value.key} className="flex flex-col items-center text-center space-y-4">
+          {values.map((value, index) => (
+            <div key={index} className="flex flex-col items-center text-center space-y-4">
               <div className="w-12 h-12 rounded-full bg-estate-100 flex items-center justify-center">
-                <value.icon className="w-6 h-6 text-estate-800" />
+                <Check className="w-6 h-6 text-estate-800" />
               </div>
               <div>
-                <h3 className="text-xl font-semibold text-secondary mb-2">
-                  {t(`vision.values.${value.key}.title`)}
-                </h3>
-                <p className="text-estate-500">
-                  {t(`vision.values.${value.key}.description`)}
-                </p>
+                <h3 className="text-xl font-semibold text-secondary mb-2">{value.title}</h3>
+                <p className="text-estate-500">{value.description}</p>
               </div>
             </div>
           ))}

@@ -9,7 +9,6 @@ import About from "./pages/About";
 import Projects from "./pages/Projects";
 import Contact from "./pages/Contact";
 import ProjectDetail from "./pages/ProjectDetail";
-import './i18n/config';
 
 const queryClient = new QueryClient();
 
