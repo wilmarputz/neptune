@@ -35,8 +35,6 @@ const Footer = () => {
             <div className="flex space-x-4 justify-center md:justify-start">
               <a href="#" className="hover:text-estate-300 transition-colors"><Facebook className="w-5 h-5" /></a>
               <a href="#" className="hover:text-estate-300 transition-colors"><Instagram className="w-5 h-5" /></a>
-              <a href="#" className="hover:text-estate-300 transition-colors"><Twitter className="w-5 h-5" /></a>
-              <a href="#" className="hover:text-estate-300 transition-colors"><Linkedin className="w-5 h-5" /></a>
             </div>
           </div>
         </div>
