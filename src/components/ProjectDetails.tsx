@@ -1,5 +1,6 @@
 import { useParams } from "react-router-dom";
 import { ImageGallery } from "@/components/ImageGallery";
+import { ContactForm } from "@/components/ContactForm";
 
 const projects = {
   "bella-mary": {
@@ -190,6 +191,10 @@ const ProjectDetail = () => {
 
       <div className="container mx-auto px-4 max-w-7xl my-24">
         <ImageGallery images={project.images} />
+      </div>
+
+      <div className="container mx-auto px-4 max-w-6xl mb-24">
+        <ContactForm />
       </div>
     </div>
   );
