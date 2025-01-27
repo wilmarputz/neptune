@@ -1,8 +1,8 @@
 import { useParams } from "react-router-dom";
 import { ImageGallery } from "@/components/ImageGallery";
+import { ContactForm } from "@/components/ContactForm";
 import { MapPin } from "lucide-react";
 import { useState } from "react";
-import { Button } from "@/components/ui/button";
 
 const projects = {
   "bella-mary": {
@@ -30,7 +30,6 @@ const projects = {
     location: "Downtown Financial District",
     year: "2024",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.894076862647!2d-9.420123800000001!3d38.704177799999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1ec43178629cb9%3A0xaf04902f10af4690!2sAv.%20de%20Sintra%20310%2C%202750-642%20Cascais!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
-    website: "https://example.com/bella-mary"
   },
   "sao-jose": {
     title: "SÃO JOSÉ 79",
@@ -146,16 +145,6 @@ const ProjectDetail = () => {
                   </div>
                 ))}
               </div>
-              {project.website && (
-                <div className="pt-4">
-                  <Button
-                    className="w-full md:w-auto"
-                    onClick={() => window.open(project.website, '_blank')}
-                  >
-                    Visit Website
-                  </Button>
-                </div>
-              )}
             </div>
             <div className="space-y-6 animate-fadeIn delay-200">
               <h2 className="text-2xl font-display text-primary">Project Details</h2>
@@ -202,3 +191,4 @@ const ProjectDetail = () => {
 };
 
 export default ProjectDetail;
+
