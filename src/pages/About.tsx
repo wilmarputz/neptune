@@ -7,27 +7,27 @@ const About = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-16 mb-32">
           <div>
             <p className="text-estate-600 leading-relaxed">
-              Na vanguarda da arquitetura e construção, destacamos-nos como uma força motriz na
-              transformação de espaços urbanos, combinando inovação contemporânea com um profundo
-              respeito pela herança histórica.
+              At the forefront of architecture and construction, we stand out as a driving force in
+              transforming urban spaces, combining contemporary innovation with a deep
+              respect for historical heritage.
             </p>
           </div>
           <div>
             <p className="text-estate-600 leading-relaxed">
-              A arquitetura como uma forma de expressão artística que pode harmonizar o antigo com o novo.
-              Em cada projeto, nossa equipe procura criar espaços que não só atendam às
-              necessidades práticas dos utilizadores, mas que também contem uma história.
+              Architecture as a form of artistic expression that can harmonize the old with the new.
+              In each project, our team seeks to create spaces that not only meet the
+              practical needs of users but also tell a story.
             </p>
           </div>
         </div>
 
         <div className="border-t border-gray-200 pt-32">
-          <h2 className="text-5xl font-display mb-16 text-secondary">BEM-VINDOS</h2>
+          <h2 className="text-5xl font-display mb-16 text-secondary">WELCOME</h2>
           <p className="text-estate-600 leading-relaxed max-w-3xl">
-            A busca pela excelência na construção é uma pedra angular da nossa filosofia. 
-            Nossa equipe é composta por profissionais altamente qualificados que se dedicam 
-            à execução precisa dos projetos, garantindo que cada detalhe seja tratado com o 
-            máximo cuidado.
+            The pursuit of excellence in construction is a cornerstone of our philosophy.
+            Our team consists of highly qualified professionals who are dedicated to
+            the precise execution of projects, ensuring that every detail is treated with
+            the utmost care.
           </p>
         </div>
       </div>

@@ -35,8 +35,8 @@ const Contact = () => {
       console.log("Email sent successfully:", response);
       
       toast({
-        title: "Mensagem enviada com sucesso!",
-        description: "Entraremos em contato em breve.",
+        title: "Message sent successfully!",
+        description: "We will contact you soon.",
       });
       
       setFormData({
@@ -50,8 +50,8 @@ const Contact = () => {
       
       toast({
         variant: "destructive",
-        title: "Erro ao enviar mensagem",
-        description: "Por favor, tente novamente mais tarde.",
+        title: "Error sending message",
+        description: "Please try again later.",
       });
     }
   };
@@ -68,10 +68,10 @@ const Contact = () => {
     <div className="min-h-screen bg-white pt-32 pb-24">
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="max-w-3xl mx-auto">
-          <h1 className="text-5xl font-display text-center mb-16 text-primary">FALE CONOSCO</h1>
+          <h1 className="text-5xl font-display text-center mb-16 text-primary">CONTACT US</h1>
           
           <div className="mb-16">
-            <h2 className="text-3xl font-display mb-8 text-secondary">Quer conhecer<br />Melhor os nossos<br />Imóveis?</h2>
+            <h2 className="text-3xl font-display mb-8 text-secondary">Want to know<br />More about our<br />Properties?</h2>
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-8">
@@ -79,7 +79,7 @@ const Contact = () => {
               <input
                 type="text"
                 name="name"
-                placeholder="NOME"
+                placeholder="NAME"
                 value={formData.name}
                 onChange={handleChange}
                 className="w-full border-b border-estate-200 py-3 focus:outline-none focus:border-estate-400"
@@ -90,7 +90,7 @@ const Contact = () => {
               <input
                 type="tel"
                 name="phone"
-                placeholder="TELEFONE"
+                placeholder="PHONE"
                 value={formData.phone}
                 onChange={handleChange}
                 className="w-full border-b border-estate-200 py-3 focus:outline-none focus:border-estate-400"
@@ -111,7 +111,7 @@ const Contact = () => {
             <div>
               <textarea
                 name="message"
-                placeholder="MENSAGEM"
+                placeholder="MESSAGE"
                 value={formData.message}
                 onChange={handleChange}
                 rows={4}
@@ -122,14 +122,14 @@ const Contact = () => {
             <div className="flex items-center gap-2 mt-8">
               <input type="checkbox" id="privacy" className="rounded border-estate-200" required />
               <label htmlFor="privacy" className="text-sm text-estate-600">
-                Eu concordo com a Política de Privacidade.
+                I agree with the Privacy Policy.
               </label>
             </div>
             <button
               type="submit"
               className="px-8 py-2 rounded bg-[#517fbc] text-white hover:bg-[#2e4369] transition-colors duration-300"
             >
-              Enviar
+              Send
             </button>
           </form>
         </div>

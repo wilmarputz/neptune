@@ -173,7 +173,7 @@ const ProjectDetail = () => {
                   rel="noopener noreferrer"
                   className="inline-block px-8 py-2 rounded bg-[#517fbc] text-white hover:bg-[#2e4369] transition-colors duration-300"
                 >
-                  Visitar Website
+                  Visit Website
                 </a>
               </div>
             </div>
