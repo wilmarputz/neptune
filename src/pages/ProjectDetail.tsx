@@ -1,7 +1,8 @@
 import { useParams } from "react-router-dom";
 import { ImageGallery } from "@/components/ImageGallery";
-import { Button } from "@/components/ui/button";
-import { ExternalLink } from "lucide-react";
+import { ContactForm } from "@/components/ContactForm";
+import { MapPin } from "lucide-react";
+import { useState } from "react";
 
 const projects = {
   "bella-mary": {
@@ -28,7 +29,7 @@ const projects = {
     ],
     location: "Downtown Financial District",
     year: "2024",
-    website: "https://bella-mary.com"
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1977213839497!2d-46.6463325!3d-23.5646162!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0x63b9f435c2c93a7!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1635180828793!5m2!1spt-BR!2sbr",
   },
   "sao-jose": {
     title: "SÃO JOSÉ 79",
@@ -51,10 +52,10 @@ const projects = {
     ],
     location: "Boa Vista District",
     year: "2023",
-    website: "https://saojose79.com"
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.8854814937384!2d-46.6529139!3d-23.5375282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5836c7fd796b%3A0x1c5ccd29caa4b5b5!2sHigien%C3%B3polis%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1635180828793!5m2!1spt-BR!2sbr",
   },
-  "restauracao": {
-    title: "EDIFICIO DA RESTAURAÇÃO",
+  "douro44": {
+    title: "DOURO 44",
     subtitle: "A historic building restoration project",
     description: "This restoration project preserves the historical significance while incorporating modern amenities for contemporary living.",
     details: [
@@ -71,10 +72,10 @@ const projects = {
     ],
     location: "Historic District",
     year: "2023",
-    website: "https://edificiodarestauracao.com"
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.3461964322392!2d-46.6384563!3d-23.5594159!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0x63b9f435c2c93a7!2sBela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1635180828793!5m2!1spt-BR!2sbr",
   },
-  "d-joao": {
-    title: "D. JOÃO IV",
+  "riviera": {
+    title: "RIVIERA CASCAIS",
     subtitle: "A premium residential development",
     description: "Combining classical architecture with modern comfort, this development sets new standards for urban living.",
     details: [
@@ -91,33 +92,18 @@ const projects = {
     ],
     location: "D. João IV Avenue",
     year: "2024",
-    website: "https://djoaoinv.com"
-  },
-  "costa-cabral": {
-    title: "COSTA CABRAL 1014",
-    subtitle: "Modern living in a historic setting",
-    description: "A perfect blend of historical architecture and contemporary design, offering unique living spaces in a prime location.",
-    details: [
-      "4 Luxury Residences",
-      "Period Features",
-      "Contemporary Design",
-      "Private Terraces",
-      "Secure Access"
-    ],
-    images: [
-      "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
-    ],
-    location: "Costa Cabral Street",
-    year: "2023",
-    website: "https://costacabral1014.com"
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.8582641124916!2d-46.6784563!3d-23.5794159!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0x63b9f435c2c93a7!2sPinheiros%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1635180828793!5m2!1spt-BR!2sbr",
   }
 };
 
 const ProjectDetail = () => {
   const { projectId } = useParams();
   const project = projectId ? projects[projectId as keyof typeof projects] : null;
+  const [mapLoaded, setMapLoaded] = useState(false);
+
+  const handleMapLoad = () => {
+    setMapLoaded(true);
+  };
 
   if (!project) {
     return <div className="min-h-screen pt-32">Project not found</div>;
@@ -159,16 +145,6 @@ const ProjectDetail = () => {
                   </div>
                 ))}
               </div>
-              {project.website && (
-                <div className="pt-4">
-                  <a href={project.website} target="_blank" rel="noopener noreferrer">
-                    <Button className="w-full sm:w-auto flex items-center justify-center gap-2">
-                      Visit Website
-                      <ExternalLink className="w-4 h-4" />
-                    </Button>
-                  </a>
-                </div>
-              )}
             </div>
             <div className="space-y-6 animate-fadeIn delay-200">
               <h2 className="text-2xl font-display text-primary">Project Details</h2>
@@ -186,13 +162,19 @@ const ProjectDetail = () => {
               <div className="mt-8">
                 <p className="text-estate-400 mb-2">Location Map</p>
                 <div className="w-full h-[200px] rounded-lg overflow-hidden relative">
+                  {!mapLoaded && (
+                    <div className="absolute inset-0 flex items-center justify-center bg-estate-100">
+                      <MapPin className="w-12 h-12 text-estate-400" />
+                    </div>
+                  )}
                   <iframe 
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1977213839497!2d-46.6463325!3d-23.5646162!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0x63b9f435c2c93a7!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1635180828793!5m2!1spt-BR!2sbr"
+                    src={project.mapUrl}
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
                     allowFullScreen
                     loading="lazy"
+                    onLoad={handleMapLoad}
                   ></iframe>
                 </div>
               </div>
@@ -209,3 +191,4 @@ const ProjectDetail = () => {
 };
 
 export default ProjectDetail;
+
