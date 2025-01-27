@@ -1,16 +1,19 @@
 import { Menu } from "lucide-react";
 import { useLocation, Link } from "react-router-dom";
 import { useEffect, useState } from "react";
+import { useTranslation } from 'react-i18next';
 import {
   Sheet,
   SheetContent,
   SheetTrigger,
 } from "./ui/sheet";
 import { Button } from "./ui/button";
+import LanguageSwitcher from "./LanguageSwitcher";
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
+  const { t } = useTranslation();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -39,26 +42,27 @@ const Navbar = () => {
               to="/" 
               className="text-white hover:text-white/80 transition-colors"
             >
-              HOME
+              {t('navigation.home')}
             </Link>
             <Link 
               to="/about" 
               className="text-white hover:text-white/80 transition-colors"
             >
-              ABOUT
+              {t('navigation.about')}
             </Link>
             <Link 
               to="/projects" 
               className="text-white hover:text-white/80 transition-colors"
             >
-              PROJECTS
+              {t('navigation.projects')}
             </Link>
             <Link 
               to="/contact" 
               className="text-white hover:text-white/80 transition-colors"
             >
-              CONTACT
+              {t('navigation.contact')}
             </Link>
+            <LanguageSwitcher />
           </div>
 
           <div className="md:hidden">
@@ -78,26 +82,27 @@ const Navbar = () => {
                     to="/" 
                     className="text-lg text-white hover:text-white/80 transition-colors"
                   >
-                    Home
+                    {t('navigation.home')}
                   </Link>
                   <Link 
                     to="/about" 
                     className="text-lg text-white hover:text-white/80 transition-colors"
                   >
-                    About
+                    {t('navigation.about')}
                   </Link>
                   <Link 
                     to="/projects" 
                     className="text-lg text-white hover:text-white/80 transition-colors"
                   >
-                    Projects
+                    {t('navigation.projects')}
                   </Link>
                   <Link 
                     to="/contact" 
                     className="text-lg text-white hover:text-white/80 transition-colors"
                   >
-                    Contact
+                    {t('navigation.contact')}
                   </Link>
+                  <LanguageSwitcher />
                 </div>
               </SheetContent>
             </Sheet>
