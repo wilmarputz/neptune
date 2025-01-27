@@ -12,7 +12,11 @@
   "about": {
     "title": "About Our Studio",
     "description": "With over two decades of experience in architectural design and construction, we've established ourselves as leaders in creating innovative spaces that combine functionality with aesthetic excellence.",
-    "cta": "Learn More"
+    "cta": "Learn More",
+    "welcome": "WELCOME",
+    "intro": "At the forefront of architecture and construction, we stand out as a driving force in transforming urban spaces, combining contemporary innovation with a deep respect for historical heritage.",
+    "philosophy": "Architecture as a form of artistic expression that can harmonize the old with the new. In each project, our team seeks to create spaces that not only meet the practical needs of users but also tell a story.",
+    "excellence": "The pursuit of excellence in construction is a cornerstone of our philosophy. Our team consists of highly qualified professionals who are dedicated to the precise execution of projects, ensuring that every detail is treated with the utmost care."
   },
   "vision": {
     "title": "Our Vision",
@@ -46,16 +50,24 @@
     }
   },
   "contact": {
-    "title": "Contact Us",
+    "title": "CONTACT US",
+    "subtitle": "Want to know more about our properties?",
     "form": {
-      "name": "Name",
-      "email": "Email",
-      "phone": "Phone",
-      "message": "Message",
+      "name": "NAME",
+      "email": "EMAIL",
+      "phone": "PHONE",
+      "message": "MESSAGE",
       "submit": "Send Message",
       "success": "Message sent successfully!",
       "error": "Error sending message",
-      "tryAgain": "Please try again later."
+      "tryAgain": "Please try again later.",
+      "privacy": "I agree with the Privacy Policy."
     }
+  },
+  "footer": {
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved."
   }
 }

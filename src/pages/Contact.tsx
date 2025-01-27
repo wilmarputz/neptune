@@ -1,8 +1,10 @@
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
+import { useTranslation } from 'react-i18next';
 import emailjs from '@emailjs/browser';
 
 const Contact = () => {
+  const { t } = useTranslation();
   const { toast } = useToast();
   const [formData, setFormData] = useState({
     name: '',
@@ -26,17 +28,17 @@ const Contact = () => {
       };
 
       const response = await emailjs.send(
-        'YOUR_SERVICE_ID', // Replace with your Service ID
-        'YOUR_TEMPLATE_ID', // Replace with your Template ID
+        'YOUR_SERVICE_ID',
+        'YOUR_TEMPLATE_ID',
         templateParams,
-        'YOUR_PUBLIC_KEY' // Replace with your Public Key
+        'YOUR_PUBLIC_KEY'
       );
 
       console.log("Email sent successfully:", response);
       
       toast({
-        title: "Mensagem enviada com sucesso!",
-        description: "Entraremos em contato em breve.",
+        title: t('contact.form.success'),
+        description: t('contact.form.tryAgain'),
       });
       
       setFormData({
@@ -50,8 +52,8 @@ const Contact = () => {
       
       toast({
         variant: "destructive",
-        title: "Erro ao enviar mensagem",
-        description: "Por favor, tente novamente mais tarde.",
+        title: t('contact.form.error'),
+        description: t('contact.form.tryAgain'),
       });
     }
   };
@@ -68,10 +70,14 @@ const Contact = () => {
     <div className="min-h-screen bg-white pt-32 pb-24">
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="max-w-3xl mx-auto">
-          <h1 className="text-5xl font-display text-center mb-16 text-primary">FALE CONOSCO</h1>
+          <h1 className="text-5xl font-display text-center mb-16 text-primary">
+            {t('contact.title')}
+          </h1>
           
           <div className="mb-16">
-            <h2 className="text-3xl font-display mb-8 text-secondary">Quer conhecer<br />Melhor os nossos<br />Imóveis?</h2>
+            <h2 className="text-3xl font-display mb-8 text-secondary">
+              {t('contact.subtitle')}
+            </h2>
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-8">
@@ -79,7 +85,7 @@ const Contact = () => {
               <input
                 type="text"
                 name="name"
-                placeholder="NOME"
+                placeholder={t('contact.form.name')}
                 value={formData.name}
                 onChange={handleChange}
                 className="w-full border-b border-estate-200 py-3 focus:outline-none focus:border-estate-400"
@@ -90,7 +96,7 @@ const Contact = () => {
               <input
                 type="tel"
                 name="phone"
-                placeholder="TELEFONE"
+                placeholder={t('contact.form.phone')}
                 value={formData.phone}
                 onChange={handleChange}
                 className="w-full border-b border-estate-200 py-3 focus:outline-none focus:border-estate-400"
@@ -101,7 +107,7 @@ const Contact = () => {
               <input
                 type="email"
                 name="email"
-                placeholder="EMAIL"
+                placeholder={t('contact.form.email')}
                 value={formData.email}
                 onChange={handleChange}
                 className="w-full border-b border-estate-200 py-3 focus:outline-none focus:border-estate-400"
@@ -111,7 +117,7 @@ const Contact = () => {
             <div>
               <textarea
                 name="message"
-                placeholder="MENSAGEM"
+                placeholder={t('contact.form.message')}
                 value={formData.message}
                 onChange={handleChange}
                 rows={4}
@@ -122,14 +128,14 @@ const Contact = () => {
             <div className="flex items-center gap-2 mt-8">
               <input type="checkbox" id="privacy" className="rounded border-estate-200" required />
               <label htmlFor="privacy" className="text-sm text-estate-600">
-                Eu concordo com a Política de Privacidade.
+                {t('contact.form.privacy')}
               </label>
             </div>
             <button
               type="submit"
               className="px-8 py-2 rounded bg-[#517fbc] text-white hover:bg-[#2e4369] transition-colors duration-300"
             >
-              Enviar
+              {t('contact.form.submit')}
             </button>
           </form>
         </div>

@@ -12,7 +12,11 @@
   "about": {
     "title": "Sobre Nosso Estúdio",
     "description": "Com mais de duas décadas de experiência em design arquitetônico e construção, nos estabelecemos como líderes na criação de espaços inovadores que combinam funcionalidade com excelência estética.",
-    "cta": "Saiba Mais"
+    "cta": "Saiba Mais",
+    "welcome": "BEM-VINDOS",
+    "intro": "Na vanguarda da arquitetura e construção, destacamos-nos como uma força motriz na transformação de espaços urbanos, combinando inovação contemporânea com um profundo respeito pela herança histórica.",
+    "philosophy": "A arquitetura como uma forma de expressão artística que pode harmonizar o antigo com o novo. Em cada projeto, nossa equipe procura criar espaços que não só atendam às necessidades práticas dos utilizadores, mas que também contem uma história.",
+    "excellence": "A busca pela excelência na construção é uma pedra angular da nossa filosofia. Nossa equipe é composta por profissionais altamente qualificados que se dedicam à execução precisa dos projetos, garantindo que cada detalhe seja tratado com o máximo cuidado."
   },
   "vision": {
     "title": "Nossa Visão",
@@ -46,16 +50,24 @@
     }
   },
   "contact": {
-    "title": "Fale Conosco",
+    "title": "FALE CONOSCO",
+    "subtitle": "Quer conhecer melhor os nossos imóveis?",
     "form": {
-      "name": "Nome",
-      "email": "Email",
-      "phone": "Telefone",
-      "message": "Mensagem",
+      "name": "NOME",
+      "email": "EMAIL",
+      "phone": "TELEFONE",
+      "message": "MENSAGEM",
       "submit": "Enviar Mensagem",
       "success": "Mensagem enviada com sucesso!",
       "error": "Erro ao enviar mensagem",
-      "tryAgain": "Por favor, tente novamente mais tarde."
+      "tryAgain": "Por favor, tente novamente mais tarde.",
+      "privacy": "Eu concordo com a Política de Privacidade."
     }
+  },
+  "footer": {
+    "quickLinks": "Links Rápidos",
+    "contactInfo": "Informações de Contato",
+    "followUs": "Siga-nos",
+    "rights": "Todos os direitos reservados."
   }
 }
