@@ -1,33 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-
-const projects = [
-  {
-    title: "BELLAMARY",
-    description: "A luxury condominium located in the heart of the city.",
-    link: "/projects/bella-mary",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
-    isUpcoming: true
-  },
-  {
-    title: "SÃO JOSÉ 79",
-    description: "An architectural masterpiece overlooking the city.",
-    link: "/projects/sao-jose",
-    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
-  },
-  {
-    title: "DOURO 44",
-    description: "A historic building restoration project.",
-    link: "/projects/douro44",
-    image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d"
-  },
-  {
-    title: "RIVIERA CASCAIS",
-    description: "A premium residential development.",
-    link: "/projects/riviera-cascais",
-    image: "https://images.unsplash.com/photo-1600573472591-ee6981cf35d1"
-  },
-];
+import { projectsList } from "@/data/projects";
 
 const Projects = () => {
   const [hoveredProject, setHoveredProject] = useState<number | null>(null);
@@ -38,13 +11,13 @@ const Projects = () => {
       <div 
         className="absolute inset-0 transition-opacity duration-700 bg-cover bg-center"
         style={{
-          backgroundImage: hoveredProject !== null ? `url(${projects[hoveredProject].image})` : 'none',
+          backgroundImage: hoveredProject !== null ? `url(${projectsList[hoveredProject].image})` : 'none',
           opacity: hoveredProject !== null ? 0.2 : 0
         }}
       />
       <div className="container mx-auto px-4 max-w-6xl relative z-10">
         <div className="space-y-16">
-          {projects.map((project, index) => (
+          {projectsList.map((project, index) => (
             <div
               key={index}
               className="relative cursor-pointer group"

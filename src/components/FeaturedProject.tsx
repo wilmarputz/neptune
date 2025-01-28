@@ -1,17 +1,5 @@
 import { useEffect, useState } from "react";
-
-const projects = [
-  {
-    title: "BELLAMARY",
-    description: "A luxury condominium located in the heart of the city",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
-  },
-  {
-    title: "DOURO 44",
-    description: "An architectural masterpiece overlooking the city",
-    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
-  }
-];
+import { featuredProjects } from "@/data/projects";
 
 const FeaturedProject = () => {
   const [currentProject, setCurrentProject] = useState(0);
@@ -21,7 +9,7 @@ const FeaturedProject = () => {
     const timer = setInterval(() => {
       setIsTransitioning(true);
       setTimeout(() => {
-        setCurrentProject((prev) => (prev + 1) % projects.length);
+        setCurrentProject((prev) => (prev + 1) % featuredProjects.length);
         setIsTransitioning(false);
       }, 500);
     }, 5000);
@@ -31,16 +19,16 @@ const FeaturedProject = () => {
   return (
     <div className="relative aspect-[16/9] overflow-hidden rounded-md">
       <img
-        src={projects[currentProject].image}
-        alt={projects[currentProject].title}
+        src={featuredProjects[currentProject].image}
+        alt={featuredProjects[currentProject].title}
         className={`w-full h-full object-cover transition-all duration-1000 ${
           isTransitioning ? 'opacity-0 scale-105' : 'opacity-100 scale-100'
         }`}
       />
       <div className="absolute inset-0 bg-black/30" />
       <div className="absolute bottom-0 left-0 p-8 text-white">
-        <h3 className="text-4xl font-display mb-2">{projects[currentProject].title}</h3>
-        <p className="text-lg opacity-80">{projects[currentProject].description}</p>
+        <h3 className="text-4xl font-display mb-2">{featuredProjects[currentProject].title}</h3>
+        <p className="text-lg opacity-80">{featuredProjects[currentProject].description}</p>
       </div>
     </div>
   );
