@@ -1,4 +1,13 @@
-import principalDouro44 from "../imagens/douro44/principaldouro44.jpeg";
+// Importação dinâmica de todas as imagens das pastas
+const douro44Images = import.meta.glob('../imagens/douro44/*.{png,jpg,jpeg}', {
+  eager: true,
+  as: 'url'
+});
+
+const bellamaryImages = import.meta.glob('../imagens/bellamary/*.{png,jpg,jpeg}', {
+  eager: true,
+  as: 'url'
+});
 
 interface Project {
   title: string;
@@ -25,13 +34,7 @@ export const projectsData: Record<string, Project> = {
       "Private Parking",
       "24/7 Security"
     ],
-    images: [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
-      "https://images.unsplash.com/photo-1600585154526-990dced4db0d",
-      "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
-      "https://images.unsplash.com/photo-1600573472591-ee6981cf35d1"
-    ],
+    images: Object.values(bellamaryImages),
     location: "Downtown Financial District",
     year: "2024",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.894076862647!2d-9.420123800000001!3d38.704177799999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1ec43178629cb9%3A0xaf04902f10af4690!2sAv.%20de%20Sintra%20310%2C%202750-642%20Cascais!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
@@ -70,11 +73,7 @@ export const projectsData: Record<string, Project> = {
       "Central Location",
       "High Ceilings"
     ],
-    images: [
-      principalDouro44,
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
-      "https://images.unsplash.com/photo-1600573472591-ee6981cf35d1"
-    ],
+    images: Object.values(douro44Images),
     location: "Historic District",
     year: "2023",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.5475053095387!2d-9.40517099999999!3d38.70988679999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1ec5c6269ac721%3A0xb5917c1b12310c6b!2sR.%20Douro%2044%2C%202765-261%20Estoril!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",

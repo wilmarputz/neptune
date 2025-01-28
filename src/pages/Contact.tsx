@@ -26,10 +26,10 @@ const Contact = () => {
       };
 
       const response = await emailjs.send(
-        'YOUR_SERVICE_ID', // Replace with your Service ID
-        'YOUR_TEMPLATE_ID', // Replace with your Template ID
+        'service_d0dq0pc', // Replace with your Service ID
+        'template_i9erhx9', // Replace with your Template ID
         templateParams,
-        'YOUR_PUBLIC_KEY' // Replace with your Public Key
+        'klSQiXcbzZTAfNi6n' // Replace with your Public Key
       );
 
       console.log("Email sent successfully:", response);
