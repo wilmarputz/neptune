@@ -20,7 +20,7 @@ const Index = () => {
         </div>
       </section>
 
-      <section className="pt-12 pb-12 bg-estate-100">
+      <section className="pt-12 pb-24 bg-estate-100">
         <div className="container mx-auto px-4 max-w-6xl">
           <UpcomingProjects />
         </div>

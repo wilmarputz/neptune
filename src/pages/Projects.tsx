@@ -31,7 +31,7 @@ const Projects = () => {
                 </h2>
                 {project.isUpcoming && (
                   <span className="text-[#D3E4FD] text-lg font-light">
-                    Upcoming in 2025
+                    Upcoming in 2027
                   </span>
                 )}
               </div>
