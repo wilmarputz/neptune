@@ -109,12 +109,14 @@ export const featuredProjects = [
   {
     title: "BELLAMARY",
     description: "A luxury condominium located in the heart of the city",
-    image: projectsData["bella-mary"].images[0]
+    image: projectsData["bella-mary"].images[0],
+    slug: "bella-mary"
   },
   {
     title: "DOURO 44",
     description: "An architectural masterpiece overlooking the city",
-    image: projectsData["douro44"].images[0]
+    image: projectsData["douro44"].images[0],
+    slug: "douro44"
   }
 ];
 
