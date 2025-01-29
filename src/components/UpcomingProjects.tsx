@@ -6,12 +6,12 @@ const UpcomingProjects = () => {
   return (
     <div className="grid md:grid-cols-2 gap-12 items-center">
       <div className="relative group">
-        <div className="absolute -top-4 -left-4 bg-secondary text-white px-4 py-2 rounded-lg z-10 font-semibold tracking-wider animate-pulse">
+        <div className="absolute -top-4 -left-4 bg-secondary text-white px-4 py-2 rounded-lg z-10 font-semibold tracking-wider">
           UPCOMING PROJECT
         </div>
         <div className="overflow-hidden rounded-2xl">
           <img
-            src="https://images.unsplash.com/photo-1487958449943-2429e8be8625"
+            src="https://images.unsplash.com/photo-1670791595135-c40b9f98e657?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
             alt="Modern construction project"
             className="w-full h-[600px] object-cover transform group-hover:scale-105 transition-transform duration-700"
           />
@@ -32,10 +32,12 @@ const UpcomingProjects = () => {
             Discover our vision for the future of urban living. Our upcoming projects represent the pinnacle of architectural innovation and sustainable design, creating spaces that inspire and enhance communities.
           </p>
         </div>
-        
-        <p className="text-lg text-estate-600 leading-relaxed">
+
+        <div className="bg-estate-100 p-6 rounded-lg border-l-4 border-secondary">
+          <p className="text-lg text-estate-600 leading-relaxed">
           Each project is meticulously planned to deliver exceptional quality and timeless elegance, setting new standards in modern construction and urban development.
-        </p>
+          </p>
+        </div>
         
         <Link to="/projects">
           <Button className="group bg-secondary hover:bg-primary text-white mt-8">

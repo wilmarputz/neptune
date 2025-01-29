@@ -24,17 +24,17 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold mb-4">Contact Info</h4>
             <ul className="space-y-2 text-estate-300">
-              <li>123 Luxury Avenue</li>
-              <li>Beverly Hills, CA 90210</li>
-              <li>+1 (555) 123-4567</li>
-              <li>info@eliterealestate.com</li>
+              <li>Av. de Sintra</li>
+              <li>Cascais, 2750-001</li>
+              <li>+351 933 333 333</li>
+              <li>info@neptunedevelopment.com</li>
             </ul>
           </div>
           <div>
             <h4 className="font-semibold mb-4">Follow Us</h4>
             <div className="flex space-x-4 justify-center md:justify-start">
-              <a href="#" className="hover:text-estate-300 transition-colors"><Facebook className="w-5 h-5" /></a>
-              <a href="#" className="hover:text-estate-300 transition-colors"><Instagram className="w-5 h-5" /></a>
+              <a href="#" className="hover:text-estate-300 transition-colors"><Facebook className="w-6 h-6" /></a>
+              <a href="#" className="hover:text-estate-300 transition-colors"><Instagram className="w-6 h-6" /></a>
             </div>
           </div>
         </div>
