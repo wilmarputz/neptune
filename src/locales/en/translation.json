@@ -36,5 +36,49 @@
     "about": "ABOUT",
     "projects": "PROJECTS",
     "contact": "CONTACT"
+  },
+  "footer": {
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved."
+  },
+  "contact": {
+    "title": "CONTACT US",
+    "subtitle": "Want to know more about our properties?",
+    "form": {
+      "name": "NAME",
+      "phone": "PHONE",
+      "email": "EMAIL",
+      "message": "MESSAGE",
+      "privacy": "I agree with the Privacy Policy.",
+      "send": "Send",
+      "success": "Message sent successfully!",
+      "error": "Error sending message",
+      "successDetail": "We'll get back to you as soon as possible.",
+      "errorDetail": "Please try again later."
+    }
+  },
+  "about": {
+    "title": "NEPTUNE",
+    "description1": "At the forefront of architecture and construction, we stand out as a driving force in transforming urban spaces, combining contemporary innovation with a deep respect for historical heritage.",
+    "description2": "Architecture as a form of artistic expression that can harmonize the old with the new. In each project, our team seeks to create spaces that not only meet the practical needs of users but also tell a story.",
+    "welcome": {
+      "title": "WELCOME",
+      "description": "The pursuit of excellence in construction is a cornerstone of our philosophy. Our team consists of highly qualified professionals who are dedicated to the precise execution of projects, ensuring that every detail is treated with the utmost care."
+    }
+  },
+  "projects": {
+    "upcoming": "Upcoming in 2027",
+    "viewProject": "View Project",
+    "details": {
+      "about": "About the Project",
+      "projectDetails": "Project Details",
+      "location": "Location",
+      "year": "Year",
+      "locationMap": "Location Map",
+      "visitWebsite": "Visit Website",
+      "gallery": "Gallery"
+    }
   }
 }

@@ -1,12 +1,14 @@
 import { useState } from "react";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 interface ImageGalleryProps {
   images: string[];
 }
 
 export const ImageGallery = ({ images }: ImageGalleryProps) => {
+  const { t } = useTranslation();
   const [selectedImage, setSelectedImage] = useState<number | null>(null);
 
   const handlePrevious = () => {
@@ -21,7 +23,7 @@ export const ImageGallery = ({ images }: ImageGalleryProps) => {
 
   return (
     <div className="space-y-8">
-      <h2 className="text-3xl font-display text-primary text-center mb-8">Gallery</h2>
+      <h2 className="text-3xl font-display text-primary text-center mb-8">{t('projects.details.gallery')}</h2>
       <div className="grid grid-cols-1 gap-4">
         {images.map((image, index) => (
           <div 

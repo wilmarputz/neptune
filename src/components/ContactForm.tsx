@@ -2,6 +2,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
 import * as z from "zod";
 import { useToast } from "@/components/ui/use-toast";
+import { useTranslation } from "react-i18next";
 import emailjs from '@emailjs/browser';
 import {
   Form,
@@ -23,6 +24,7 @@ const formSchema = z.object({
 });
 
 export const ContactForm = () => {
+  const { t } = useTranslation();
   const { toast } = useToast();
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
@@ -43,21 +45,21 @@ export const ContactForm = () => {
         from_email: values.email,
         phone: values.phone,
         message: values.message,
-        to_name: "Real Estate Team", // You can customize this
+        to_name: "Real Estate Team",
       };
 
       const response = await emailjs.send(
-        'service_d0dq0pc', // You'll need to replace this
-        'template_i9erhx9', // You'll need to replace this
+        'service_d0dq0pc',
+        'template_i9erhx9',
         templateParams,
-        'YklSQiXcbzZTAfNi6n' // You'll need to replace this
+        'YklSQiXcbzZTAfNi6n'
       );
 
       console.log("Email sent successfully:", response);
       
       toast({
-        title: "Message sent successfully!",
-        description: "We'll get back to you as soon as possible.",
+        title: t('contact.form.success'),
+        description: t('contact.form.successDetail'),
       });
       
       form.reset();
@@ -66,15 +68,15 @@ export const ContactForm = () => {
       
       toast({
         variant: "destructive",
-        title: "Error sending message",
-        description: "Please try again later.",
+        title: t('contact.form.error'),
+        description: t('contact.form.errorDetail'),
       });
     }
   };
 
   return (
     <div className="max-w-2xl mx-auto mt-16 p-8 bg-estate-100 rounded-lg">
-      <h2 className="text-2xl font-display text-primary mb-6">Contact Us</h2>
+      <h2 className="text-2xl font-display text-primary mb-6">{t('contact.title')}</h2>
       <Form {...form}>
         <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
           <FormField
@@ -82,9 +84,9 @@ export const ContactForm = () => {
             name="name"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Name</FormLabel>
+                <FormLabel>{t('contact.form.name')}</FormLabel>
                 <FormControl>
-                  <Input placeholder="Your name" {...field} />
+                  <Input placeholder={t('contact.form.name')} {...field} />
                 </FormControl>
                 <FormMessage />
               </FormItem>
@@ -95,9 +97,9 @@ export const ContactForm = () => {
             name="email"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Email</FormLabel>
+                <FormLabel>{t('contact.form.email')}</FormLabel>
                 <FormControl>
-                  <Input placeholder="your.email@example.com" {...field} />
+                  <Input placeholder={t('contact.form.email')} {...field} />
                 </FormControl>
                 <FormMessage />
               </FormItem>
@@ -108,9 +110,9 @@ export const ContactForm = () => {
             name="phone"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Phone</FormLabel>
+                <FormLabel>{t('contact.form.phone')}</FormLabel>
                 <FormControl>
-                  <Input placeholder="Your phone number" {...field} />
+                  <Input placeholder={t('contact.form.phone')} {...field} />
                 </FormControl>
                 <FormMessage />
               </FormItem>
@@ -121,10 +123,10 @@ export const ContactForm = () => {
             name="message"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Message</FormLabel>
+                <FormLabel>{t('contact.form.message')}</FormLabel>
                 <FormControl>
                   <Textarea 
-                    placeholder="Write your message here..."
+                    placeholder={t('contact.form.message')}
                     className="min-h-[120px]"
                     {...field} 
                   />
@@ -133,7 +135,9 @@ export const ContactForm = () => {
               </FormItem>
             )}
           />
-          <Button type="submit" className="w-full bg-[#517fbc] text-white hover:bg-[#2e4369]">Send Message</Button>
+          <Button type="submit" className="w-full bg-[#517fbc] text-white hover:bg-[#2e4369]">
+            {t('contact.form.send')}
+          </Button>
         </form>
       </Form>
     </div>

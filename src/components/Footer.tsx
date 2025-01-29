@@ -1,6 +1,9 @@
-import { Facebook, Instagram, Linkedin, Twitter } from "lucide-react";
+import { Facebook, Instagram } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 const Footer = () => {
+  const { t } = useTranslation();
+
   return (
     <footer className="bg-primary text-white py-16">
       <div className="container mx-auto px-4 max-w-6xl">
@@ -13,16 +16,16 @@ const Footer = () => {
             />
           </div>
           <div>
-            <h4 className="font-semibold mb-4">Quick Links</h4>
+            <h4 className="font-semibold mb-4">{t('footer.quickLinks')}</h4>
             <ul className="space-y-2 text-estate-300">
-              <li><a href="/" className="hover:text-white transition-colors">Home</a></li>
-              <li><a href="/about" className="hover:text-white transition-colors">About</a></li>
-              <li><a href="/projects" className="hover:text-white transition-colors">Projects</a></li>
-              <li><a href="/contact" className="hover:text-white transition-colors">Contact</a></li>
+              <li><a href="/" className="hover:text-white transition-colors">{t('nav.home')}</a></li>
+              <li><a href="/about" className="hover:text-white transition-colors">{t('nav.about')}</a></li>
+              <li><a href="/projects" className="hover:text-white transition-colors">{t('nav.projects')}</a></li>
+              <li><a href="/contact" className="hover:text-white transition-colors">{t('nav.contact')}</a></li>
             </ul>
           </div>
           <div>
-            <h4 className="font-semibold mb-4">Contact Info</h4>
+            <h4 className="font-semibold mb-4">{t('footer.contactInfo')}</h4>
             <ul className="space-y-2 text-estate-300">
               <li>Av. de Sintra</li>
               <li>Cascais, 2750-001</li>
@@ -31,7 +34,7 @@ const Footer = () => {
             </ul>
           </div>
           <div>
-            <h4 className="font-semibold mb-4">Follow Us</h4>
+            <h4 className="font-semibold mb-4">{t('footer.followUs')}</h4>
             <div className="flex space-x-4 justify-center md:justify-start">
               <a href="#" className="hover:text-estate-300 transition-colors"><Facebook className="w-6 h-6" /></a>
               <a href="#" className="hover:text-estate-300 transition-colors"><Instagram className="w-6 h-6" /></a>
@@ -39,7 +42,7 @@ const Footer = () => {
           </div>
         </div>
         <div className="mt-12 pt-8 border-t border-estate-700 text-center text-estate-300">
-          <p>&copy; {new Date().getFullYear()} Neptune. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Neptune. {t('footer.rights')}</p>
         </div>
       </div>
     </footer>

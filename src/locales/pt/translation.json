@@ -36,5 +36,49 @@
     "about": "SOBRE",
     "projects": "PROJETOS",
     "contact": "CONTATO"
+  },
+  "footer": {
+    "quickLinks": "Links Rápidos",
+    "contactInfo": "Informações de Contato",
+    "followUs": "Siga-nos",
+    "rights": "Todos os direitos reservados."
+  },
+  "contact": {
+    "title": "CONTATE-NOS",
+    "subtitle": "Quer saber mais sobre nossos imóveis?",
+    "form": {
+      "name": "NOME",
+      "phone": "TELEFONE",
+      "email": "EMAIL",
+      "message": "MENSAGEM",
+      "privacy": "Concordo com a Política de Privacidade.",
+      "send": "Enviar",
+      "success": "Mensagem enviada com sucesso!",
+      "error": "Erro ao enviar mensagem",
+      "successDetail": "Entraremos em contato em breve.",
+      "errorDetail": "Por favor, tente novamente mais tarde."
+    }
+  },
+  "about": {
+    "title": "NEPTUNE",
+    "description1": "Na vanguarda da arquitetura e construção, destacamo-nos como força motriz na transformação de espaços urbanos, combinando inovação contemporânea com profundo respeito pelo patrimônio histórico.",
+    "description2": "Arquitetura como forma de expressão artística que pode harmonizar o antigo com o novo. Em cada projeto, nossa equipe busca criar espaços que não apenas atendam às necessidades práticas dos usuários, mas também contem uma história.",
+    "welcome": {
+      "title": "BEM-VINDO",
+      "description": "A busca pela excelência na construção é um pilar fundamental de nossa filosofia. Nossa equipe é composta por profissionais altamente qualificados dedicados à execução precisa dos projetos, garantindo que cada detalhe seja tratado com o máximo cuidado."
+    }
+  },
+  "projects": {
+    "upcoming": "Lançamento em 2027",
+    "viewProject": "Ver Projeto",
+    "details": {
+      "about": "Sobre o Projeto",
+      "projectDetails": "Detalhes do Projeto",
+      "location": "Localização",
+      "year": "Ano",
+      "locationMap": "Mapa de Localização",
+      "visitWebsite": "Visitar Website",
+      "gallery": "Galeria"
+    }
   }
 }
