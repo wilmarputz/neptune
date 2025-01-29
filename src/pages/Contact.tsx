@@ -71,7 +71,7 @@ const Contact = () => {
           <h1 className="text-5xl font-display text-center mb-16 text-primary">CONTACT US</h1>
           
           <div className="mb-16">
-            <h2 className="text-3xl font-display mb-8 text-secondary">Want to know<br />More about our<br />Properties?</h2>
+            <h2 className="text-3xl font-display mb-8 text-secondary">Want to know more about our properties?</h2>
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-8">

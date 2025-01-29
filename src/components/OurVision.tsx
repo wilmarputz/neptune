@@ -24,7 +24,7 @@ const OurVision = () => {
   ];
 
   return (
-    <section className="py-24 bg-white">
+    <section className="py-24">
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="text-center mb-16 space-y-4">
           <h2 className="text-5xl font-display font-semibold text-primary animate-fadeIn">
@@ -56,15 +56,6 @@ const OurVision = () => {
               </div>
             </div>
           ))}
-        </div>
-
-        <div className="text-center animate-fadeIn opacity-0" style={{ animationDelay: '1200ms' }}>
-          <Button 
-            onClick={() => navigate('/projects')}
-            className="bg-primary hover:bg-primary/90 text-white px-8 py-6 text-lg rounded-full transition-all duration-300 hover:shadow-lg"
-          >
-            Explore Our Projects
-          </Button>
         </div>
       </div>
     </section>
