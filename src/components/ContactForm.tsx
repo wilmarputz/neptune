@@ -47,10 +47,10 @@ export const ContactForm = () => {
       };
 
       const response = await emailjs.send(
-        'YOUR_SERVICE_ID', // You'll need to replace this
-        'YOUR_TEMPLATE_ID', // You'll need to replace this
+        'service_d0dq0pc', // You'll need to replace this
+        'template_i9erhx9', // You'll need to replace this
         templateParams,
-        'YOUR_PUBLIC_KEY' // You'll need to replace this
+        'YklSQiXcbzZTAfNi6n' // You'll need to replace this
       );
 
       console.log("Email sent successfully:", response);
