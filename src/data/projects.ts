@@ -9,6 +9,11 @@ const bellamaryImages = import.meta.glob('../imagens/bellamary/*.{png,jpg,jpeg}'
   as: 'url'
 });
 
+const saojoseImages = import.meta.glob('../imagens/saojose/*.{png,jpg,jpeg}', {
+  eager: true,
+  as: 'url'
+});
+
 interface Project {
   title: string;
   subtitle: string;
@@ -25,17 +30,18 @@ interface Project {
 export const projectsData: Record<string, Project> = {
   "bella-mary": {
     title: "BELLAMARY",
-    subtitle: "A luxury condominium located in the heart of the city",
-    description: "Located in a prime area, this development stands out for its architectural excellence and attention to detail. The project combines modern design with sustainable practices.",
+    subtitle: "A luxury condominium located in the heart of Cascais",
+    description: "This exclusive development in Cascais features three luxury residences, seamlessly blending modern architecture with premium amenities for an exceptional living experience.",
     details: [
-      "7 Exclusive Apartments",
-      "Premium Finishes",
-      "Sustainable Architecture",
-      "Private Parking",
-      "24/7 Security"
+      "3 Elegant Villas",
+      "Private Pool & Garden",
+      "Spacious & Bright Interiors",
+      "Gourmet Kitchen with High-End Appliances",
+      "Prime Location in Cascais",
+      "Contemporary design | Sustainable materials | Private parking"
     ],
     images: Object.values(bellamaryImages),
-    location: "Downtown Financial District",
+    location: "Cascais",
     year: "2024",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.894076862647!2d-9.420123800000001!3d38.704177799999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1ec43178629cb9%3A0xaf04902f10af4690!2sAv.%20de%20Sintra%20310%2C%202750-642%20Cascais!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
     websiteUrl: "https://www.google.com/",
@@ -52,11 +58,7 @@ export const projectsData: Record<string, Project> = {
       "Rooftop Garden",
       "Concierge Service"
     ],
-    images: [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
-      "https://images.unsplash.com/photo-1600573472591-ee6981cf35d1"
-    ],
+    images: Object.values(saojoseImages),
     location: "Boa Vista District",
     year: "2023",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3112.8012006595837!2d-9.145555899999999!3d38.718963799999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd193382328fcdad%3A0x28ac4bf0c26734f0!2sR.%20S%C3%A3o%20Jos%C3%A9%2079%2C%201150-321%20Lisboa!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
@@ -65,16 +67,17 @@ export const projectsData: Record<string, Project> = {
   "douro44": {
     title: "DOURO 44",
     subtitle: "A historic building restoration project",
-    description: "This restoration project preserves the historical significance while incorporating modern amenities for contemporary living.",
+    description: "This exclusive residence in Estoril blends contemporary architecture with luxurious amenities, offering an unparalleled living experience.",
     details: [
-      "8 Boutique Apartments",
-      "Historical Façade",
-      "Modern Interiors",
-      "Central Location",
-      "High Ceilings"
+      "5 Spacious Suites",
+      "Private Pool & Garden",
+      "Gourmet Space with Retractable Roof",
+      "Modern & Elegant Interiors",
+      "Prime Location near the Beach & Casino", 
+      "High-end finishes | Ample natural light | Garage for 4 cars"
     ],
     images: Object.values(douro44Images),
-    location: "Historic District",
+    location: "Estoril",
     year: "2023",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.5475053095387!2d-9.40517099999999!3d38.70988679999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1ec5c6269ac721%3A0xb5917c1b12310c6b!2sR.%20Douro%2044%2C%202765-261%20Estoril!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
     websiteUrl: "https://www.google.com/"
