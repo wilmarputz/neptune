@@ -24,7 +24,7 @@ const OurVision = () => {
   ];
 
   return (
-    <section className="py-24">
+    <section>
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="text-center mb-16 space-y-4">
           <h2 className="text-5xl font-display font-semibold text-primary animate-fadeIn">
