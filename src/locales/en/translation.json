@@ -1,0 +1,40 @@
+{
+  "hero": {
+    "title": "Creating more than spaces",
+    "subtitle": "We design and build innovative places that inspire and transform across many dimensions"
+  },
+  "vision": {
+    "title": "Our Vision",
+    "subtitle": "We are committed to crafting innovative and sustainable communities that redefine modern living",
+    "values": {
+      "elevatedLiving": {
+        "title": "Elevated Living Spaces",
+        "description": "Creating exceptional living environments that blend luxury with functionality"
+      },
+      "sustainable": {
+        "title": "Sustainable Communities",
+        "description": "Building eco-conscious developments that respect and enhance their surroundings"
+      },
+      "expert": {
+        "title": "Expert Guidance",
+        "description": "Providing professional expertise and personalized service at every step"
+      }
+    }
+  },
+  "featured": {
+    "title": "Featured Projects",
+    "viewProject": "View Project"
+  },
+  "upcoming": {
+    "label": "UPCOMING PROJECT",
+    "description": "Discover our vision for the future of urban living. Our upcoming projects represent the pinnacle of architectural innovation and sustainable design, creating spaces that inspire and enhance communities.",
+    "details": "Each project is meticulously planned to deliver exceptional quality and timeless elegance, setting new standards in modern construction and urban development.",
+    "viewAll": "View All Projects"
+  },
+  "nav": {
+    "home": "HOME",
+    "about": "ABOUT",
+    "projects": "PROJECTS",
+    "contact": "CONTACT"
+  }
+}

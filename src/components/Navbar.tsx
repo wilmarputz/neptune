@@ -1,6 +1,7 @@
 import { Menu } from "lucide-react";
 import { useLocation, Link } from "react-router-dom";
 import { useEffect, useState } from "react";
+import { useTranslation } from 'react-i18next';
 import {
   Sheet,
   SheetContent,
@@ -11,6 +12,7 @@ import { Button } from "./ui/button";
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
+  const { t, i18n } = useTranslation();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -23,6 +25,12 @@ const Navbar = () => {
   }, []);
 
   const isBlueNavbarPage = ['/about', '/contact'].includes(location.pathname);
+
+  const toggleLanguage = () => {
+    const newLang = i18n.language === 'en' ? 'pt' : 'en';
+    i18n.changeLanguage(newLang);
+    document.documentElement.lang = newLang;
+  };
 
   return (
     <nav className={`fixed w-full z-50 transition-all duration-300 ${
@@ -39,26 +47,32 @@ const Navbar = () => {
               to="/" 
               className="text-white hover:text-white/80 transition-colors"
             >
-              HOME
+              {t('nav.home')}
             </Link>
             <Link 
               to="/about" 
               className="text-white hover:text-white/80 transition-colors"
             >
-              ABOUT
+              {t('nav.about')}
             </Link>
             <Link 
               to="/projects" 
               className="text-white hover:text-white/80 transition-colors"
             >
-              PROJECTS
+              {t('nav.projects')}
             </Link>
             <Link 
               to="/contact" 
               className="text-white hover:text-white/80 transition-colors"
             >
-              CONTACT
+              {t('nav.contact')}
             </Link>
+            <button
+              onClick={toggleLanguage}
+              className="text-white hover:text-white/80 transition-colors px-3 py-1 rounded border border-white/20"
+            >
+              {i18n.language === 'en' ? 'PT' : 'EN'}
+            </button>
           </div>
 
           <div className="md:hidden">
@@ -78,26 +92,32 @@ const Navbar = () => {
                     to="/" 
                     className="text-lg text-white hover:text-white/80 transition-colors"
                   >
-                    Home
+                    {t('nav.home')}
                   </Link>
                   <Link 
                     to="/about" 
                     className="text-lg text-white hover:text-white/80 transition-colors"
                   >
-                    About
+                    {t('nav.about')}
                   </Link>
                   <Link 
                     to="/projects" 
                     className="text-lg text-white hover:text-white/80 transition-colors"
                   >
-                    Projects
+                    {t('nav.projects')}
                   </Link>
                   <Link 
                     to="/contact" 
                     className="text-lg text-white hover:text-white/80 transition-colors"
                   >
-                    Contact
+                    {t('nav.contact')}
                   </Link>
+                  <button
+                    onClick={toggleLanguage}
+                    className="text-white hover:text-white/80 transition-colors px-3 py-1 rounded border border-white/20 w-fit"
+                  >
+                    {i18n.language === 'en' ? 'PT' : 'EN'}
+                  </button>
                 </div>
               </SheetContent>
             </Sheet>

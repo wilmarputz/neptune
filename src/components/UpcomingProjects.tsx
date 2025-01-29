@@ -1,14 +1,17 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
+import { useTranslation } from 'react-i18next';
 import { Button } from "./ui/button";
 import bellarmaryupcoming from "../imagens/bellamary/aprincipal.jpg"
 
 const UpcomingProjects = () => {
+  const { t } = useTranslation();
+
   return (
     <div className="grid md:grid-cols-2 gap-12 items-center">
       <div className="relative group">
         <div className="absolute -top-4 -left-4 bg-secondary text-white px-4 py-2 rounded-lg z-10 font-semibold tracking-wider">
-          UPCOMING PROJECT
+          {t('upcoming.label')}
         </div>
         <div className="overflow-hidden rounded-2xl">
           <img
@@ -30,19 +33,19 @@ const UpcomingProjects = () => {
         
         <div className="bg-estate-100 p-6 rounded-lg border-l-4 border-secondary">
           <p className="text-lg text-estate-600 leading-relaxed">
-            Discover our vision for the future of urban living. Our upcoming projects represent the pinnacle of architectural innovation and sustainable design, creating spaces that inspire and enhance communities.
+            {t('upcoming.description')}
           </p>
         </div>
 
         <div className="bg-estate-100 p-6 rounded-lg border-l-4 border-secondary">
           <p className="text-lg text-estate-600 leading-relaxed">
-          Each project is meticulously planned to deliver exceptional quality and timeless elegance, setting new standards in modern construction and urban development.
+            {t('upcoming.details')}
           </p>
         </div>
         
         <Link to="/projects">
           <Button className="group bg-secondary hover:bg-primary text-white mt-8">
-            View All Projects
+            {t('upcoming.viewAll')}
             <ArrowRight className="ml-2 h-4 w-4 transform group-hover:translate-x-1 transition-transform" />
           </Button>
         </Link>

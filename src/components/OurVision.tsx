@@ -1,25 +1,24 @@
 import { Building2, Leaf, Users } from "lucide-react";
-import { Button } from "./ui/button";
-import { useNavigate } from "react-router-dom";
+import { useTranslation } from 'react-i18next';
 
 const OurVision = () => {
-  const navigate = useNavigate();
+  const { t } = useTranslation();
   
   const values = [
     {
       icon: Building2,
-      title: "Elevated Living Spaces",
-      description: "Creating exceptional living environments that blend luxury with functionality.",
+      titleKey: 'vision.values.elevatedLiving.title',
+      descriptionKey: 'vision.values.elevatedLiving.description',
     },
     {
       icon: Leaf,
-      title: "Sustainable Communities",
-      description: "Building eco-conscious developments that respect and enhance their surroundings.",
+      titleKey: 'vision.values.sustainable.title',
+      descriptionKey: 'vision.values.sustainable.description',
     },
     {
       icon: Users,
-      title: "Expert Guidance",
-      description: "Providing professional expertise and personalized service at every step.",
+      titleKey: 'vision.values.expert.title',
+      descriptionKey: 'vision.values.expert.description',
     },
   ];
 
@@ -28,10 +27,10 @@ const OurVision = () => {
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="text-center mb-16 space-y-4">
           <h2 className="text-5xl font-display font-semibold text-primary animate-fadeIn">
-            Our Vision
+            {t('vision.title')}
           </h2>
           <p className="text-lg text-estate-600 max-w-2xl mx-auto animate-fadeIn opacity-0 [animation-delay:200ms]">
-            We are committed to crafting innovative and sustainable communities that redefine modern living.
+            {t('vision.subtitle')}
           </p>
           <div className="w-24 h-0.5 bg-secondary mx-auto mt-6 animate-fadeIn opacity-0 [animation-delay:400ms]" />
         </div>
@@ -48,10 +47,10 @@ const OurVision = () => {
               </div>
               <div className="space-y-3">
                 <h3 className="text-2xl font-semibold text-primary">
-                  {value.title}
+                  {t(value.titleKey)}
                 </h3>
                 <p className="text-estate-600 leading-relaxed">
-                  {value.description}
+                  {t(value.descriptionKey)}
                 </p>
               </div>
             </div>
