@@ -80,5 +80,46 @@
       "visitWebsite": "Visit Website",
       "gallery": "Gallery"
     }
+  },
+  "bellaMary": {
+    "description": "This exclusive development in Cascais features three luxury residences, perfectly combining modern architecture with premium amenities for an exceptional living experience.",
+    "details": {
+      "elegantVillas": "3 Elegant Villas",
+      "privatePoolGarden": "Private Pool and Garden",
+      "spaciousBrightInteriors": "Spacious and Bright Interiors",
+      "gourmetKitchen": "Gourmet Kitchen with High-Quality Appliances",
+      "primeLocation": "Prime Location in Cascais",
+      "contemporaryDesign": "Contemporary Design | Sustainable Materials | Private Parking"
+    }
+  },
+  "saoJose": {
+    "description": "Situated in a prime location, this development offers stunning views while maintaining the highest standards of modern living.",
+    "details": {
+      "luxuryApartments": "5 Luxury Apartments",
+      "panoramicViews": "Panoramic Views",
+      "smartHomeTechnology": "Smart Home Technology",
+      "rooftopGarden": "Rooftop Garden",
+      "conciergeService": "Concierge Service"
+    }
+  },
+  "douro44": {
+    "description": "This exclusive residence in Estoril combines contemporary architecture with luxurious amenities, offering an unparalleled living experience.",
+    "details": {
+      "spaciousSuites": "5 Spacious Suites",
+      "privatePoolGarden": "Private Pool and Garden",
+      "gourmetSpace": "Gourmet Space with Retractable Roof",
+      "modernElegantInteriors": "Modern and Elegant Interiors",
+      "primeLocation": "Prime Location near the Beach and Casino"
+    }
+  },
+  "rivieraCascais": {
+    "description": "A premium residential development offering sophisticated urban spaces.",
+    "details": {
+      "premiumApartments": "6 Premium Apartments",
+      "classicalDesign": "Classical Design",
+      "modernAmenities": "Modern Amenities",
+      "undergroundParking": "Underground Parking",
+      "privateGardens": "Private Gardens"
+    }
   }
 }
