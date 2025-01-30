@@ -3,18 +3,20 @@ import { ImageGallery } from "@/components/ImageGallery";
 import { MapPin } from "lucide-react";
 import { useState } from "react";
 import { projectsData } from "@/data/projects";
+import { useTranslation } from "react-i18next";
 
 const ProjectDetail = () => {
   const { projectId } = useParams();
   const project = projectId ? projectsData[projectId as keyof typeof projectsData] : null;
   const [mapLoaded, setMapLoaded] = useState(false);
+  const { t } = useTranslation();
 
   const handleMapLoad = () => {
     setMapLoaded(true);
   };
 
   if (!project) {
-    return <div className="min-h-screen pt-32">Project not found</div>;
+    return <div className="min-h-screen pt-32">{t('projects.details.notFound')}</div>;
   }
 
   return (
@@ -38,7 +40,7 @@ const ProjectDetail = () => {
         <div className="bg-white shadow-xl p-8 md:p-12 rounded-lg">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-12">
             <div className="space-y-6 animate-fadeIn">
-              <h2 className="text-2xl font-display text-primary">About the Project</h2>
+              <h2 className="text-2xl font-display text-primary">{t('projects.details.about')}</h2>
               <p className="text-estate-600 leading-relaxed">
                 {project.description}
               </p>
@@ -55,20 +57,20 @@ const ProjectDetail = () => {
               </div>
             </div>
             <div className="space-y-6 animate-fadeIn delay-200">
-              <h2 className="text-2xl font-display text-primary">Project Details</h2>
+              <h2 className="text-2xl font-display text-primary">{t('projects.details.projectDetails')}</h2>
               <div className="grid grid-cols-2 gap-6">
                 <div>
-                  <p className="text-estate-400">Location</p>
+                  <p className="text-estate-400">{t('projects.details.location')}</p>
                   <p className="text-estate-800 font-medium">{project.location}</p>
                 </div>
                 <div>
-                  <p className="text-estate-400">Year</p>
+                  <p className="text-estate-400">{t('projects.details.year')}</p>
                   <p className="text-estate-800 font-medium">{project.year}</p>
                 </div>
               </div>
               
               <div className="mt-8">
-                <p className="text-estate-400 mb-2">Location Map</p>
+                <p className="text-estate-400 mb-2">{t('projects.details.locationMap')}</p>
                 <div className="w-full h-[200px] rounded-lg overflow-hidden relative">
                   {!mapLoaded && (
                     <div className="absolute inset-0 flex items-center justify-center bg-estate-100">
@@ -96,7 +98,7 @@ const ProjectDetail = () => {
                 rel="noopener noreferrer"
                 className="inline-block px-8 py-2 rounded bg-[#517fbc] text-white hover:bg-[#2e4369] transition-colors duration-300"
               >
-                Visit Website
+                {t('projects.details.visitWebsite')}
               </a>
             )}
           </div>

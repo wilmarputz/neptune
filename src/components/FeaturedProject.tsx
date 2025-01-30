@@ -2,11 +2,13 @@ import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { featuredProjects } from "@/data/projects";
 import { useNavigate } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 
 const FeaturedProject = () => {
   const [currentProject, setCurrentProject] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(false);
   const navigate = useNavigate();
+  const { t } = useTranslation();
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -36,7 +38,7 @@ const FeaturedProject = () => {
   return (
     <div className="space-y-12">
       <h2 className="text-6xl font-display text-white mb-16 text-center animate-fadeIn">
-        Featured Projects
+        {t("featured.title")}
       </h2>
       
       <div className="relative group">

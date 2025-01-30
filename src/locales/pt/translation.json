@@ -79,6 +79,47 @@
       "locationMap": "Mapa de Localização",
       "visitWebsite": "Visitar Website",
       "gallery": "Galeria"
+    },
+    "bellaMary": {
+      "description": "Este desenvolvimento exclusivo em Cascais apresenta três residências de luxo, combinando perfeitamente a arquitetura moderna com comodidades premium para uma experiência de vida excepcional.",
+      "details": {
+        "elegantVillas": "3 Vilas Elegantes",
+        "privatePoolGarden": "Piscina e Jardim Privados",
+        "spaciousBrightInteriors": "Interiores Espaçosos e Iluminados",
+        "gourmetKitchen": "Cozinha Gourmet com Eletrodomésticos de Alta Qualidade",
+        "primeLocation": "Localização Privilegiada em Cascais",
+        "contemporaryDesign": "Design Contemporâneo | Materiais Sustentáveis | Estacionamento Privado"
+      }
+    },
+    "saoJose": {
+      "description": "Situado em uma localização privilegiada, este empreendimento oferece vistas deslumbrantes enquanto mantém os mais altos padrões de vida moderna.",
+      "details": {
+        "luxuryApartments": "5 Apartamentos de Luxo",
+        "panoramicViews": "Vistas Panorâmicas",
+        "smartHomeTechnology": "Tecnologia de Casa Inteligente",
+        "rooftopGarden": "Jardim na Cobertura",
+        "conciergeService": "Serviço de Concierge"
+      }
+    },
+    "douro44": {
+      "description": "Esta residência exclusiva em Estoril combina arquitetura contemporânea com comodidades luxuosas, oferecendo uma experiência de vida incomparável.",
+      "details": {
+        "spaciousSuites": "5 Suítes Espaçosas",
+        "privatePoolGarden": "Piscina e Jardim Privados",
+        "gourmetSpace": "Espaço Gourmet com Telhado Retrátil",
+        "modernElegantInteriors": "Interiores Modernos e Elegantes",
+        "primeLocation": "Localização Privilegiada perto da Praia e do Casino"
+      }
+    },
+    "rivieraCascais": {
+      "description": "Um desenvolvimento residencial premium que oferece espaços urbanos sofisticados.",
+      "details": {
+        "premiumApartments": "6 Apartamentos Premium",
+        "classicalDesign": "Design Clássico",
+        "modernAmenities": "Comodidades Modernas",
+        "undergroundParking": "Estacionamento Subterrâneo",
+        "privateGardens": "Jardins Privados"
+      }
     }
   }
 }

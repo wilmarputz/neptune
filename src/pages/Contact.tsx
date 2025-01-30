@@ -1,9 +1,11 @@
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
 import emailjs from '@emailjs/browser';
+import { useTranslation } from "react-i18next";
 
 const Contact = () => {
   const { toast } = useToast();
+  const { t } = useTranslation();
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
@@ -34,10 +36,9 @@ const Contact = () => {
 
       console.log("Email sent successfully:", response);
       
-      toast({
-        title: "Message sent successfully!",
-        description: "We will contact you soon.",
-      });
+      if (response.status === 200) {
+        toast({ title: t('contact.success'), description: t('contact.successDetail') });
+      }
       
       setFormData({
         name: '',
@@ -50,8 +51,8 @@ const Contact = () => {
       
       toast({
         variant: "destructive",
-        title: "Error sending message",
-        description: "Please try again later.",
+        title: t('contact.error'),
+        description: t('contact.errorDetail'),
       });
     }
   };
@@ -68,10 +69,10 @@ const Contact = () => {
     <div className="min-h-screen bg-white pt-32 pb-24">
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="max-w-3xl mx-auto">
-          <h1 className="text-5xl font-display text-center mb-16 text-primary">CONTACT US</h1>
+          <h1 className="text-5xl font-display text-center mb-16 text-primary">{t('contact.title')}</h1>
           
           <div className="mb-16">
-            <h2 className="text-3xl font-display mb-8 text-secondary">Want to know more about our properties?</h2>
+            <h2 className="text-3xl font-display mb-8 text-secondary">{t('contact.subtitle')}</h2>
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-8">
@@ -79,7 +80,7 @@ const Contact = () => {
               <input
                 type="text"
                 name="name"
-                placeholder="NAME"
+                placeholder={t('contact.form.name')}
                 value={formData.name}
                 onChange={handleChange}
                 className="w-full border-b border-estate-200 py-3 focus:outline-none focus:border-estate-400"
@@ -90,7 +91,7 @@ const Contact = () => {
               <input
                 type="tel"
                 name="phone"
-                placeholder="PHONE"
+                placeholder={t('contact.form.phone')}
                 value={formData.phone}
                 onChange={handleChange}
                 className="w-full border-b border-estate-200 py-3 focus:outline-none focus:border-estate-400"
@@ -101,7 +102,7 @@ const Contact = () => {
               <input
                 type="email"
                 name="email"
-                placeholder="EMAIL"
+                placeholder={t('contact.form.email')}
                 value={formData.email}
                 onChange={handleChange}
                 className="w-full border-b border-estate-200 py-3 focus:outline-none focus:border-estate-400"
@@ -111,7 +112,7 @@ const Contact = () => {
             <div>
               <textarea
                 name="message"
-                placeholder="MESSAGE"
+                placeholder={t('contact.form.message')}
                 value={formData.message}
                 onChange={handleChange}
                 rows={4}
@@ -122,14 +123,14 @@ const Contact = () => {
             <div className="flex items-center gap-2 mt-8">
               <input type="checkbox" id="privacy" className="rounded border-estate-200" required />
               <label htmlFor="privacy" className="text-sm text-estate-600">
-                I agree with the Privacy Policy.
+                {t('contact.form.privacy')}
               </label>
             </div>
             <button
               type="submit"
               className="px-8 py-2 rounded bg-[#517fbc] text-white hover:bg-[#2e4369] transition-colors duration-300"
             >
-              Send
+              {t('contact.form.send')}
             </button>
           </form>
         </div>

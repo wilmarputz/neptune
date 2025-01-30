@@ -1,5 +1,6 @@
 import { MapPin } from "lucide-react";
 import { Card, CardContent } from "./ui/card";
+import { useTranslation } from "react-i18next";
 
 interface PropertyCardProps {
   image: string;
@@ -10,6 +11,8 @@ interface PropertyCardProps {
 }
 
 const PropertyCard = ({ image, title, location, mapImage }: PropertyCardProps) => {
+  const { t } = useTranslation();
+
   return (
     <Card className="overflow-hidden group cursor-pointer border-none">
       <CardContent className="p-0">
@@ -21,10 +24,10 @@ const PropertyCard = ({ image, title, location, mapImage }: PropertyCardProps) =
           />
         </div>
         <div className="pt-4">
-          <h3 className="text-lg font-medium text-estate-800">{title}</h3>
+          <h3 className="text-lg font-medium text-estate-800">{t(title)}</h3>
           <div className="flex items-center mt-2 text-estate-500">
             <MapPin className="w-4 h-4 mr-1" />
-            <span className="text-sm">{location}</span>
+            <span className="text-sm">{t(location)}</span>
           </div>
           {mapImage && (
             <div className="mt-4 w-full h-[200px] rounded-lg overflow-hidden">
