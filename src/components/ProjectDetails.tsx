@@ -1,16 +1,22 @@
 import { useParams } from "react-router-dom";
 import { ImageGallery } from "@/components/ImageGallery";
-import { ContactForm } from "@/components/ContactForm";
+import { MapPin } from "lucide-react";
+import { useState } from "react";
 import { projectsData } from "@/data/projects";
 import { useTranslation } from "react-i18next";
 
 const ProjectDetail = () => {
   const { t } = useTranslation();
   const { projectId } = useParams();
-  const project = projectId ? projectsData[projectId] : null;
+  const project = projectId ? projectsData[projectId as keyof typeof projectsData] : null;
+  const [mapLoaded, setMapLoaded] = useState(false);
+
+  const handleMapLoad = () => {
+    setMapLoaded(true);
+  };
 
   if (!project) {
-    return <div className="min-h-screen pt-32">Project not found</div>;
+    return <div className="min-h-screen pt-32">{t('projects.notFound')}</div>;
   }
 
   return (
@@ -65,43 +71,42 @@ const ProjectDetail = () => {
               
               <div className="mt-8">
                 <p className="text-estate-400 mb-2">{t('projects.details.locationMap')}</p>
-                <div className="w-full h-[300px] bg-estate-100 rounded-lg overflow-hidden relative">
-                  <img 
-                    src="https://maps.googleapis.com/maps/api/staticmap?center=41.1579,-8.6291&zoom=15&size=800x400&scale=2&format=png&map_id=8f208f40e51d5601&key=DEMO_KEY" 
-                    alt={t('projects.details.locationMap')}
-                    className="w-full h-full object-cover"
-                  />
-                  <div className="absolute inset-0 bg-estate-800/5"></div>
-                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
-                    <div className="w-4 h-4 bg-[#517fbc] rounded-full animate-pulse"></div>
-                  </div>
+                <div className="w-full h-[200px] rounded-lg overflow-hidden relative">
+                  {!mapLoaded && (
+                    <div className="absolute inset-0 flex items-center justify-center bg-estate-100">
+                      <MapPin className="w-12 h-12 text-estate-400" />
+                    </div>
+                  )}
+                  <iframe 
+                    src={project.mapUrl}
+                    width="100%"
+                    height="100%"
+                    style={{ border: 0 }}
+                    allowFullScreen
+                    loading="lazy"
+                    onLoad={handleMapLoad}
+                  ></iframe>
                 </div>
-                <p className="text-sm text-estate-400 mt-2 text-center">
-                  {project.location}
-                </p>
-              </div>
-
-              <div className="mt-8">
-                <a 
-                  href={project.websiteUrl}
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="inline-block px-8 py-2 rounded bg-[#517fbc] text-white hover:bg-[#2e4369] transition-colors duration-300"
-                >
-                  {t('projects.details.visitWebsite')}
-                </a>
               </div>
             </div>
+          </div>
+          <div className="mt-8">
+            {project.websiteUrl && (
+              <a 
+                href={project.websiteUrl}
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="inline-block px-8 py-2 rounded bg-[#517fbc] text-white hover:bg-[#2e4369] transition-colors duration-300"
+              >
+                {t('projects.details.visitWebsite')}
+              </a>
+            )}
           </div>
         </div>
       </div>
 
       <div className="container mx-auto px-4 max-w-7xl my-24">
         <ImageGallery images={project.images} />
-      </div>
-
-      <div className="container mx-auto px-4 max-w-6xl mb-24">
-        <ContactForm />
       </div>
     </div>
   );
