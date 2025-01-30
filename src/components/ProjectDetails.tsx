@@ -19,8 +19,6 @@ const ProjectDetail = () => {
     return <div className="min-h-screen pt-32">{t('projects.notFound')}</div>;
   }
 
-  const projectKey = projectId as 'bellaMary' | 'saoJose' | 'douro44' | 'rivieraCascais';
-
   return (
     <div className="min-h-screen bg-white">
       <div className="h-[70vh] relative overflow-hidden">
@@ -32,12 +30,8 @@ const ProjectDetail = () => {
         </div>
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="text-center text-white space-y-4 animate-fadeIn">
-            <h1 className="text-6xl md:text-8xl font-display tracking-tight">
-              {t(`projects.${projectKey}.title`)}
-            </h1>
-            <p className="text-xl md:text-2xl opacity-90 font-light">
-              {t(`projects.${projectKey}.subtitle`)}
-            </p>
+            <h1 className="text-6xl md:text-8xl font-display tracking-tight">{project.title}</h1>
+            <p className="text-xl md:text-2xl opacity-90 font-light">{project.subtitle}</p>
           </div>
         </div>
       </div>
@@ -48,7 +42,7 @@ const ProjectDetail = () => {
             <div className="space-y-6 animate-fadeIn">
               <h2 className="text-2xl font-display text-primary">{t('projects.details.about')}</h2>
               <p className="text-estate-600 leading-relaxed">
-                {t(`projects.${projectKey}.description`)}
+                {project.description}
               </p>
               <div className="space-y-2">
                 {project.details.map((detail, index) => (
@@ -57,7 +51,7 @@ const ProjectDetail = () => {
                     className="flex items-center space-x-2 text-estate-600"
                   >
                     <div className="w-1.5 h-1.5 bg-secondary rounded-full" />
-                    <span>{t(`projects.${projectKey}.details.${index}`)}</span>
+                    <span>{detail}</span>
                   </div>
                 ))}
               </div>

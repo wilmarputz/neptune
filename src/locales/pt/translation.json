@@ -69,64 +69,57 @@
     }
   },
   "projects": {
-    "notFound": "Projeto não encontrado",
+    "upcoming": "Lançamento em 2027",
+    "viewProject": "Ver Projeto",
     "details": {
       "about": "Sobre o Projeto",
       "projectDetails": "Detalhes do Projeto",
       "location": "Localização",
       "year": "Ano",
       "locationMap": "Mapa de Localização",
-      "visitWebsite": "Visitar Website"
+      "visitWebsite": "Visitar Website",
+      "gallery": "Galeria"
     },
     "bellaMary": {
-      "title": "BELLAMARY",
-      "subtitle": "Um condomínio de luxo localizado no coração de Cascais",
-      "description": "Este empreendimento exclusivo em Cascais apresenta três residências de luxo, combinando perfeitamente arquitetura moderna com comodidades premium para uma experiência de vida excepcional.",
-      "details": [
-        "3 Vilas Elegantes",
-        "Piscina e Jardim Privados",
-        "Interiores Espaçosos e Luminosos",
-        "Cozinha Gourmet com Eletrodomésticos de Alta Qualidade",
-        "Localização Privilegiada em Cascais",
-        "Design Contemporâneo | Materiais Sustentáveis | Estacionamento Privado"
-      ]
+      "description": "Este desenvolvimento exclusivo em Cascais apresenta três residências de luxo, combinando perfeitamente a arquitetura moderna com comodidades premium para uma experiência de vida excepcional.",
+      "details": {
+        "elegantVillas": "3 Vilas Elegantes",
+        "privatePoolGarden": "Piscina e Jardim Privados",
+        "spaciousBrightInteriors": "Interiores Espaçosos e Iluminados",
+        "gourmetKitchen": "Cozinha Gourmet com Eletrodomésticos de Alta Qualidade",
+        "primeLocation": "Localização Privilegiada em Cascais",
+        "contemporaryDesign": "Design Contemporâneo | Materiais Sustentáveis | Estacionamento Privado"
+      }
     },
     "saoJose": {
-      "title": "SÃO JOSÉ 79",
-      "subtitle": "Uma obra-prima arquitetônica com vista para a cidade",
-      "description": "Localizado em uma posição privilegiada, este empreendimento oferece vistas deslumbrantes enquanto mantém os mais altos padrões de vida moderna.",
-      "details": [
-        "5 Apartamentos de Luxo",
-        "Vistas Panorâmicas",
-        "Tecnologia Smart Home",
-        "Jardim na Cobertura",
-        "Serviço de Concierge"
-      ]
+      "description": "Situado em uma localização privilegiada, este empreendimento oferece vistas deslumbrantes enquanto mantém os mais altos padrões de vida moderna.",
+      "details": {
+        "luxuryApartments": "5 Apartamentos de Luxo",
+        "panoramicViews": "Vistas Panorâmicas",
+        "smartHomeTechnology": "Tecnologia de Casa Inteligente",
+        "rooftopGarden": "Jardim na Cobertura",
+        "conciergeService": "Serviço de Concierge"
+      }
     },
     "douro44": {
-      "title": "DOURO 44",
-      "subtitle": "Um projeto de restauração de edifício histórico",
-      "description": "Esta residência exclusiva no Estoril combina arquitetura contemporânea com comodidades luxuosas, oferecendo uma experiência de vida incomparável.",
-      "details": [
-        "5 Suítes Espaçosas",
-        "Piscina e Jardim Privados",
-        "Espaço Gourmet com Telhado Retrátil",
-        "Interiores Modernos e Elegantes",
-        "Localização Privilegiada próxima à Praia e Casino",
-        "Acabamentos de Alto Padrão | Ampla Luz Natural | Garagem para 4 carros"
-      ]
+      "description": "Esta residência exclusiva em Estoril combina arquitetura contemporânea com comodidades luxuosas, oferecendo uma experiência de vida incomparável.",
+      "details": {
+        "spaciousSuites": "5 Suítes Espaçosas",
+        "privatePoolGarden": "Piscina e Jardim Privados",
+        "gourmetSpace": "Espaço Gourmet com Telhado Retrátil",
+        "modernElegantInteriors": "Interiores Modernos e Elegantes",
+        "primeLocation": "Localização Privilegiada perto da Praia e do Casino"
+      }
     },
     "rivieraCascais": {
-      "title": "RIVIERA CASCAIS",
-      "subtitle": "Um empreendimento residencial premium",
-      "description": "Um empreendimento residencial premium oferecendo espaços urbanos sofisticados.",
-      "details": [
-        "6 Apartamentos Premium",
-        "Design Clássico",
-        "Comodidades Modernas",
-        "Estacionamento Subterrâneo",
-        "Jardins Privados"
-      ]
+      "description": "Um desenvolvimento residencial premium que oferece espaços urbanos sofisticados.",
+      "details": {
+        "premiumApartments": "6 Apartamentos Premium",
+        "classicalDesign": "Design Clássico",
+        "modernAmenities": "Comodidades Modernas",
+        "undergroundParking": "Estacionamento Subterrâneo",
+        "privateGardens": "Jardins Privados"
+      }
     }
   }
 }
