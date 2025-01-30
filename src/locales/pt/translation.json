@@ -51,7 +51,7 @@
       "phone": "TELEFONE",
       "email": "EMAIL",
       "message": "MENSAGEM",
-      "privacy": "Concordo com a Política de Privacidade",
+      "privacy": "Concordo com a Política de Privacidade.",
       "send": "Enviar",
       "success": "Mensagem enviada com sucesso!",
       "error": "Erro ao enviar mensagem",
@@ -69,7 +69,6 @@
     }
   },
   "projects": {
-    "notFound": "Projeto não encontrado",
     "upcoming": "Lançamento em 2027",
     "viewProject": "Ver Projeto",
     "details": {
