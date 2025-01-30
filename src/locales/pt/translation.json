@@ -59,6 +59,15 @@
       "errorDetail": "Por favor, tente novamente mais tarde."
     }
   },
+  "about": {
+    "title": "NEPTUNE",
+    "description1": "Na vanguarda da arquitetura e construção, destacamo-nos como força motriz na transformação de espaços urbanos, combinando inovação contemporânea com profundo respeito pelo patrimônio histórico.",
+    "description2": "Arquitetura como forma de expressão artística que pode harmonizar o antigo com o novo. Em cada projeto, nossa equipe busca criar espaços que não apenas atendam às necessidades práticas dos usuários, mas também contem uma história.",
+    "welcome": {
+      "title": "BEM-VINDO",
+      "description": "A busca pela excelência na construção é um pilar fundamental de nossa filosofia. Nossa equipe é composta por profissionais altamente qualificados dedicados à execução precisa dos projetos, garantindo que cada detalhe seja tratado com o máximo cuidado."
+    }
+  },
   "projects": {
     "notFound": "Projeto não encontrado",
     "upcoming": "Lançamento em 2027",

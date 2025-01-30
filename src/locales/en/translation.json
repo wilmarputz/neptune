@@ -59,6 +59,15 @@
       "errorDetail": "Please try again later."
     }
   },
+  "about": {
+    "title": "NEPTUNE",
+    "description1": "At the forefront of architecture and construction, we stand out as a driving force in transforming urban spaces, combining contemporary innovation with a deep respect for historical heritage.",
+    "description2": "Architecture as a form of artistic expression that can harmonize the old with the new. In each project, our team seeks to create spaces that not only meet the practical needs of users but also tell a story.",
+    "welcome": {
+      "title": "WELCOME",
+      "description": "The pursuit of excellence in construction is a cornerstone of our philosophy. Our team consists of highly qualified professionals who are dedicated to the precise execution of projects, ensuring that every detail is treated with the utmost care."
+    }
+  },
   "projects": {
     "notFound": "Project not found",
     "upcoming": "Upcoming in 2027",
