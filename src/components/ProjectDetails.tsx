@@ -19,7 +19,7 @@ const ProjectDetail = () => {
     return <div className="min-h-screen pt-32">{t('projects.notFound')}</div>;
   }
 
-  const projectKey = projectId as 'bella-mary' | 'sao-jose' | 'douro44' | 'riviera-cascais';
+  const projectKey = projectId as 'bellaMary' | 'saoJose' | 'douro44' | 'rivieraCascais';
 
   return (
     <div className="min-h-screen bg-white">
