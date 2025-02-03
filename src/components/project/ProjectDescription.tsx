@@ -7,6 +7,9 @@ interface ProjectDescriptionProps {
 export const ProjectDescription = ({ projectKey }: ProjectDescriptionProps) => {
   const { t } = useTranslation();
   
+  // Get the details array with proper typing
+  const details = t(`projects.${projectKey}.details`, { returnObjects: true }) as string[];
+  
   return (
     <div className="space-y-6 animate-fadeIn">
       <h2 className="text-2xl font-display text-primary">{t('projects.details.about')}</h2>
@@ -14,7 +17,7 @@ export const ProjectDescription = ({ projectKey }: ProjectDescriptionProps) => {
         {t(`projects.${projectKey}.description`)}
       </p>
       <div className="space-y-2">
-        {t(`projects.${projectKey}.details`, { returnObjects: true }).map((detail: string, index: number) => (
+        {details.map((detail: string, index: number) => (
           <div 
             key={index}
             className="flex items-center space-x-2 text-estate-600"
