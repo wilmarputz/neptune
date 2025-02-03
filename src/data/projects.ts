@@ -1,5 +1,3 @@
-import { ProjectDetail, FeaturedProject, ProjectListItem } from "@/types/project";
-
 // Importação dinâmica de todas as imagens das pastas
 const douro44Images = import.meta.glob('../imagens/douro44/*.{png,jpg,jpeg}', {
   eager: true,
@@ -16,21 +14,34 @@ const saojoseImages = import.meta.glob('../imagens/saojose/*.{png,jpg,jpeg}', {
   as: 'url'
 });
 
-export const projectsData: Record<string, ProjectDetail> = {
+interface Project {
+  title: string;
+  subtitle: string;
+  description: string;
+  details: string[];
+  images: string[];
+  location: string;
+  year: string;
+  mapUrl: string;
+  websiteUrl: string;
+  isUpcoming?: boolean;
+}
+
+export const projectsData: Record<string, Project> = {
   "bella-mary": {
-    title: "projects.bellaMary.title",
-    subtitle: "projects.bellaMary.subtitle",
-    description: "projects.bellaMary.description",
+    title: "BELLAMARY",
+    subtitle: "A luxury condominium located in the heart of Cascais",
+    description: "This exclusive development in Cascais features three luxury residences, seamlessly blending modern architecture with premium amenities for an exceptional living experience.",
     details: [
-      "projects.bellaMary.details.item1",
-      "projects.bellaMary.details.item2",
-      "projects.bellaMary.details.item3",
-      "projects.bellaMary.details.item4",
-      "projects.bellaMary.details.item5",
-      "projects.bellaMary.details.item6"
+      "3 Elegant Villas",
+      "Private Pool & Garden",
+      "Spacious & Bright Interiors",
+      "Gourmet Kitchen with High-End Appliances",
+      "Prime Location in Cascais",
+      "Contemporary design | Sustainable materials | Private parking"
     ],
     images: Object.values(bellamaryImages),
-    location: "projects.bellaMary.location",
+    location: "Cascais",
     year: "2024",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.894076862647!2d-9.420123800000001!3d38.704177799999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1ec43178629cb9%3A0xaf04902f10af4690!2sAv.%20de%20Sintra%20310%2C%202750-642%20Cascais!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
     websiteUrl: "https://www.google.com/",
@@ -94,25 +105,25 @@ export const projectsData: Record<string, ProjectDetail> = {
   }
 };
 
-export const featuredProjects: FeaturedProject[] = [
+export const featuredProjects = [
   {
-    title: "projects.bellaMary.title",
-    description: "projects.bellaMary.shortDescription",
+    title: "BELLAMARY",
+    description: "A luxury condominium located in the heart of the city",
     image: projectsData["bella-mary"].images[0],
     slug: "bella-mary"
   },
   {
-    title: "projects.douro44.title",
-    description: "projects.douro44.shortDescription",
+    title: "DOURO 44",
+    description: "An architectural masterpiece overlooking the city",
     image: projectsData["douro44"].images[0],
     slug: "douro44"
   }
 ];
 
-export const projectsList: ProjectListItem[] = Object.entries(projectsData).map(([key, project]) => ({
+export const projectsList = Object.entries(projectsData).map(([key, project]) => ({
   title: project.title,
   description: project.description,
   link: `/projects/${key}`,
   image: project.images[0],
   isUpcoming: project.isUpcoming ?? false
-}));
+})); 
