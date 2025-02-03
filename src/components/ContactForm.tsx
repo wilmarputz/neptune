@@ -4,9 +4,17 @@ import * as z from "zod";
 import { useToast } from "@/components/ui/use-toast";
 import { useTranslation } from "react-i18next";
 import emailjs from '@emailjs/browser';
-import { Form } from "@/components/ui/form";
+import {
+  Form,
+  FormControl,
+  FormField,
+  FormItem,
+  FormLabel,
+  FormMessage,
+} from "@/components/ui/form";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
-import { ContactFormField } from "./contact/ContactFormField";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
@@ -71,11 +79,62 @@ export const ContactForm = () => {
       <h2 className="text-2xl font-display text-primary mb-6">{t('contact.title')}</h2>
       <Form {...form}>
         <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-          <ContactFormField control={form.control} name="name" />
-          <ContactFormField control={form.control} name="email" />
-          <ContactFormField control={form.control} name="phone" />
-          <ContactFormField control={form.control} name="message" isTextArea />
-          
+          <FormField
+            control={form.control}
+            name="name"
+            render={({ field }) => (
+              <FormItem>
+                <FormLabel>{t('contact.form.name')}</FormLabel>
+                <FormControl>
+                  <Input placeholder={t('contact.form.name')} {...field} />
+                </FormControl>
+                <FormMessage />
+              </FormItem>
+            )}
+          />
+          <FormField
+            control={form.control}
+            name="email"
+            render={({ field }) => (
+              <FormItem>
+                <FormLabel>{t('contact.form.email')}</FormLabel>
+                <FormControl>
+                  <Input placeholder={t('contact.form.email')} {...field} />
+                </FormControl>
+                <FormMessage />
+              </FormItem>
+            )}
+          />
+          <FormField
+            control={form.control}
+            name="phone"
+            render={({ field }) => (
+              <FormItem>
+                <FormLabel>{t('contact.form.phone')}</FormLabel>
+                <FormControl>
+                  <Input placeholder={t('contact.form.phone')} {...field} />
+                </FormControl>
+                <FormMessage />
+              </FormItem>
+            )}
+          />
+          <FormField
+            control={form.control}
+            name="message"
+            render={({ field }) => (
+              <FormItem>
+                <FormLabel>{t('contact.form.message')}</FormLabel>
+                <FormControl>
+                  <Textarea 
+                    placeholder={t('contact.form.message')}
+                    className="min-h-[120px]"
+                    {...field} 
+                  />
+                </FormControl>
+                <FormMessage />
+              </FormItem>
+            )}
+          />
           <Button type="submit" className="w-full bg-[#517fbc] text-white hover:bg-[#2e4369]">
             {t('contact.form.send')}
           </Button>
