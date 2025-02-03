@@ -23,26 +23,28 @@ export const ImageGallery = ({ images }: ImageGalleryProps) => {
 
   return (
     <div className="space-y-8">
-      <h2 className="text-3xl font-display text-primary text-center mb-8">{t('projects.details.gallery')}</h2>
+      <h2 className="text-3xl font-display text-primary text-center mb-8">
+        {t('projects.details.gallery')}
+      </h2>
       <div className="grid grid-cols-1 gap-4">
         {images.map((image, index) => (
           <div 
             key={index}
-            className="relative h-[90vh] w-full cursor-pointer"
+            className="relative h-[60vh] w-full cursor-pointer overflow-hidden rounded-lg"
             onClick={() => setSelectedImage(index)}
           >
             <img 
               src={image} 
               alt={`Project image ${index + 1}`}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
             />
           </div>
         ))}
       </div>
 
       <Dialog open={selectedImage !== null} onOpenChange={() => setSelectedImage(null)}>
-        <DialogContent className="max-w-[90vw] h-[90vh] p-0">
-          <div className="relative w-full h-full flex items-center justify-center bg-black">
+        <DialogContent className="max-w-[95vw] max-h-[95vh] p-0 overflow-hidden">
+          <div className="relative w-full h-full flex items-center justify-center bg-black/95">
             {selectedImage !== null && (
               <>
                 <button
@@ -50,21 +52,25 @@ export const ImageGallery = ({ images }: ImageGalleryProps) => {
                     e.stopPropagation();
                     handlePrevious();
                   }}
-                  className="absolute left-4 p-2 rounded-full bg-white/10 hover:bg-white/20 transition-colors"
+                  className="absolute left-4 z-50 p-2 rounded-full bg-white/10 hover:bg-white/20 transition-colors"
+                  aria-label="Previous image"
                 >
                   <ArrowLeft className="w-6 h-6 text-white" />
                 </button>
-                <img
-                  src={images[selectedImage]}
-                  alt={`Full size project image ${selectedImage + 1}`}
-                  className="max-w-full max-h-full object-contain"
-                />
+                <div className="w-full h-full flex items-center justify-center p-4">
+                  <img
+                    src={images[selectedImage]}
+                    alt={`Full size project image ${selectedImage + 1}`}
+                    className="max-w-full max-h-[85vh] object-contain rounded-lg"
+                  />
+                </div>
                 <button
                   onClick={(e) => {
                     e.stopPropagation();
                     handleNext();
                   }}
-                  className="absolute right-4 p-2 rounded-full bg-white/10 hover:bg-white/20 transition-colors"
+                  className="absolute right-4 z-50 p-2 rounded-full bg-white/10 hover:bg-white/20 transition-colors"
+                  aria-label="Next image"
                 >
                   <ArrowRight className="w-6 h-6 text-white" />
                 </button>
