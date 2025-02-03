@@ -1,21 +1,20 @@
 import { useTranslation } from "react-i18next";
 
 interface ProjectDescriptionProps {
-  description: string;
-  details: string[];
+  projectKey: string;
 }
 
-export const ProjectDescription = ({ description, details }: ProjectDescriptionProps) => {
+export const ProjectDescription = ({ projectKey }: ProjectDescriptionProps) => {
   const { t } = useTranslation();
   
   return (
     <div className="space-y-6 animate-fadeIn">
       <h2 className="text-2xl font-display text-primary">{t('projects.details.about')}</h2>
       <p className="text-estate-600 leading-relaxed">
-        {description}
+        {t(`projects.${projectKey}.description`)}
       </p>
       <div className="space-y-2">
-        {details.map((detail, index) => (
+        {t(`projects.${projectKey}.details`, { returnObjects: true }).map((detail: string, index: number) => (
           <div 
             key={index}
             className="flex items-center space-x-2 text-estate-600"

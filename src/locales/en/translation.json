@@ -69,57 +69,64 @@
     }
   },
   "projects": {
-    "upcoming": "Upcoming in 2027",
-    "viewProject": "View Project",
+    "notFound": "Project not found",
     "details": {
       "about": "About the Project",
       "projectDetails": "Project Details",
       "location": "Location",
       "year": "Year",
       "locationMap": "Location Map",
-      "visitWebsite": "Visit Website",
-      "gallery": "Gallery"
-    }
-  },
-  "bellaMary": {
-    "description": "This exclusive development in Cascais features three luxury residences, perfectly combining modern architecture with premium amenities for an exceptional living experience.",
-    "details": {
-      "elegantVillas": "3 Elegant Villas",
-      "privatePoolGarden": "Private Pool and Garden",
-      "spaciousBrightInteriors": "Spacious and Bright Interiors",
-      "gourmetKitchen": "Gourmet Kitchen with High-Quality Appliances",
-      "primeLocation": "Prime Location in Cascais",
-      "contemporaryDesign": "Contemporary Design | Sustainable Materials | Private Parking"
-    }
-  },
-  "saoJose": {
-    "description": "Situated in a prime location, this development offers stunning views while maintaining the highest standards of modern living.",
-    "details": {
-      "luxuryApartments": "5 Luxury Apartments",
-      "panoramicViews": "Panoramic Views",
-      "smartHomeTechnology": "Smart Home Technology",
-      "rooftopGarden": "Rooftop Garden",
-      "conciergeService": "Concierge Service"
-    }
-  },
-  "douro44": {
-    "description": "This exclusive residence in Estoril combines contemporary architecture with luxurious amenities, offering an unparalleled living experience.",
-    "details": {
-      "spaciousSuites": "5 Spacious Suites",
-      "privatePoolGarden": "Private Pool and Garden",
-      "gourmetSpace": "Gourmet Space with Retractable Roof",
-      "modernElegantInteriors": "Modern and Elegant Interiors",
-      "primeLocation": "Prime Location near the Beach and Casino"
-    }
-  },
-  "rivieraCascais": {
-    "description": "A premium residential development offering sophisticated urban spaces.",
-    "details": {
-      "premiumApartments": "6 Premium Apartments",
-      "classicalDesign": "Classical Design",
-      "modernAmenities": "Modern Amenities",
-      "undergroundParking": "Underground Parking",
-      "privateGardens": "Private Gardens"
+      "visitWebsite": "Visit Website"
+    },
+    "bellaMary": {
+      "title": "BELLAMARY",
+      "subtitle": "A luxury condominium located in the heart of Cascais",
+      "description": "This exclusive development in Cascais features three luxury residences, seamlessly blending modern architecture with premium amenities for an exceptional living experience.",
+      "details": [
+        "3 Elegant Villas",
+        "Private Pool & Garden",
+        "Spacious & Bright Interiors",
+        "Gourmet Kitchen with High-End Appliances",
+        "Prime Location in Cascais",
+        "Contemporary design | Sustainable materials | Private parking"
+      ]
+    },
+    "douro44": {
+      "title": "DOURO 44",
+      "subtitle": "A historic building restoration project",
+      "description": "This exclusive residence in Estoril blends contemporary architecture with luxurious amenities, offering an unparalleled living experience.",
+      "details": [
+        "5 Spacious Suites",
+        "Private Pool & Garden",
+        "Gourmet Space with Retractable Roof",
+        "Modern & Elegant Interiors",
+        "Prime Location near the Beach & Casino",
+        "High-end finishes | Ample natural light | Garage for 4 cars"
+      ]
+    },
+    "saoJose": {
+      "title": "SÃO JOSÉ 79",
+      "subtitle": "An architectural masterpiece overlooking the city",
+      "description": "Perched on a privileged location, this development offers breathtaking views while maintaining the highest standards of modern living.",
+      "details": [
+        "5 Luxury Apartments",
+        "Panoramic Views",
+        "Smart Home Technology",
+        "Rooftop Garden",
+        "Concierge Service"
+      ]
+    },
+    "rivieraCascais": {
+      "title": "RIVIERA CASCAIS",
+      "subtitle": "A premium residential development",
+      "description": "A premium residential development offering sophisticated urban living spaces.",
+      "details": [
+        "6 Premium Apartments",
+        "Classical Design",
+        "Modern Amenities",
+        "Underground Parking",
+        "Private Gardens"
+      ]
     }
   }
 }

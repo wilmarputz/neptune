@@ -18,18 +18,15 @@ const ProjectDetail = () => {
   return (
     <div className="min-h-screen bg-white">
       <ProjectHero 
-        title={project.title}
-        subtitle={project.subtitle}
+        title={t(`projects.${projectId}.title`)}
+        subtitle={t(`projects.${projectId}.subtitle`)}
         heroImage={project.images[0]}
       />
 
       <div className="container mx-auto px-4 max-w-6xl -mt-20 relative z-10">
         <div className="bg-white shadow-xl p-8 md:p-12 rounded-lg">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-12">
-            <ProjectDescription 
-              description={project.description}
-              details={project.details}
-            />
+            <ProjectDescription projectKey={projectId} />
             <ProjectInfo 
               location={project.location}
               year={project.year}
