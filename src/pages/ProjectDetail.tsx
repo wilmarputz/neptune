@@ -34,7 +34,6 @@ const ProjectDetail = () => {
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="text-center text-white space-y-4 animate-fadeIn">
             <h1 className="text-6xl md:text-8xl font-display tracking-tight">{project.title}</h1>
-            <p className="text-xl md:text-2xl opacity-90 font-light">{project.subtitle}</p>
           </div>
         </div>
       </div>

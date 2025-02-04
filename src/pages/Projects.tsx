@@ -36,9 +36,8 @@ const Projects = () => {
                 )}
               </div>
               <div className={`overflow-hidden transition-all duration-500 ${
-                hoveredProject === index ? 'h-20 opacity-100' : 'h-0 opacity-0'
+                hoveredProject === index ? 'opacity-100' : 'h-0 opacity-0'
               }`}>
-                <p className="text-white/80 mt-4 text-lg">{project.description}</p>
               </div>
               <div className="absolute bottom-0 left-0 w-full h-px bg-white/20 transform origin-left transition-transform duration-300 scale-x-0 group-hover:scale-x-100" />
             </div>

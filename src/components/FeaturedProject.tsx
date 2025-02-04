@@ -81,9 +81,6 @@ const FeaturedProject = () => {
               <h3 className="text-[#F5F5DC] text-4xl font-display mb-3 group-hover:scale-105 transition-transform duration-300 drop-shadow-lg">
                 {featuredProjects[currentProject].title}
               </h3>
-              <p className="text-lg text-[#F5F5DC]/90 drop-shadow-lg">
-                {featuredProjects[currentProject].description}
-              </p>
             </div>
           </div>
         </div>
