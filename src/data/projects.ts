@@ -9,7 +9,7 @@ const bellamaryImages = import.meta.glob('../imagens/bellamary/*.{png,jpg,jpeg,J
   as: 'url'
 });
 
-const saojoseImages = import.meta.glob('../imagens/saoJose/*.{png,jpg,jpeg,JPG,JPEG}', {
+const saojoseImages = import.meta.glob('../imagens/saojose/*.{png,jpg,jpeg,JPG,JPEG}', {
   eager: true,
   as: 'url'
 });
