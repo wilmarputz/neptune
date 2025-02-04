@@ -81,6 +81,8 @@
       "gallery": "Galeria"
     },
     "bellaMary": {
+      "title": "Residência Bella Mary",
+      "featuredDescription": "Condomínio de luxo localizado no coração da cidade",
       "description": "Este desenvolvimento exclusivo em Cascais apresenta três residências de luxo, combinando perfeitamente a arquitetura moderna com comodidades premium para uma experiência de vida excepcional.",
       "details": {
         "elegantVillas": "3 Vilas Elegantes",
@@ -102,6 +104,8 @@
       }
     },
     "douro44": {
+      "title": "Douro 44",
+      "featuredDescription": "Uma obra-prima arquitetônica com vista para a cidade",
       "description": "Esta residência exclusiva em Estoril combina arquitetura contemporânea com comodidades luxuosas, oferecendo uma experiência de vida incomparável.",
       "details": {
         "spaciousSuites": "5 Suítes Espaçosas",

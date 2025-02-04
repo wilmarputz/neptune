@@ -16,8 +16,11 @@ const ProjectDetail = () => {
   };
 
   if (!project) {
-    return <div className="min-h-screen pt-32">{t('projects.details.notFound')}</div>;
+    return <div className="min-h-screen pt-32">{t('projects.notFound')}</div>;
   }
+
+  // Acessar detalhes traduzidos
+  const projectDetails = t(`projects.${projectId}.details`, { returnObjects: true });
 
   return (
     <div className="min-h-screen bg-white">
@@ -42,10 +45,10 @@ const ProjectDetail = () => {
             <div className="space-y-6 animate-fadeIn">
               <h2 className="text-2xl font-display text-primary">{t('projects.details.about')}</h2>
               <p className="text-estate-600 leading-relaxed">
-                {project.description}
+                {t(`projects.${projectId}.description`)}
               </p>
               <div className="space-y-2">
-                {project.details.map((detail, index) => (
+                {Object.values(projectDetails).map((detail: string, index: number) => (
                   <div 
                     key={index}
                     className="flex items-center space-x-2 text-estate-600"
@@ -113,4 +116,3 @@ const ProjectDetail = () => {
 };
 
 export default ProjectDetail;
-

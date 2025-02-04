@@ -4,12 +4,12 @@ const douro44Images = import.meta.glob('../imagens/douro44/*.{png,jpg,jpeg}', {
   as: 'url'
 });
 
-const bellamaryImages = import.meta.glob('../imagens/bellamary/*.{png,jpg,jpeg}', {
+const bellamaryImages = import.meta.glob('../imagens/bellaMary/*.{png,jpg,jpeg}', {
   eager: true,
   as: 'url'
 });
 
-const saojoseImages = import.meta.glob('../imagens/saojose/*.{png,jpg,jpeg}', {
+const saojoseImages = import.meta.glob('../imagens/saoJose/*.{png,jpg,jpeg}', {
   eager: true,
   as: 'url'
 });
@@ -28,7 +28,7 @@ interface Project {
 }
 
 export const projectsData: Record<string, Project> = {
-  "bella-mary": {
+  "bellaMary": {
     title: "BELLAMARY",
     subtitle: "A luxury condominium located in the heart of Cascais",
     description: "This exclusive development in Cascais features three luxury residences, seamlessly blending modern architecture with premium amenities for an exceptional living experience.",
@@ -47,7 +47,7 @@ export const projectsData: Record<string, Project> = {
     websiteUrl: "https://www.google.com/",
     isUpcoming: true
   },
-  "sao-jose": {
+  "saoJose": {
     title: "SÃO JOSÉ 79",
     subtitle: "An architectural masterpiece overlooking the city",
     description: "Perched on a privileged location, this development offers breathtaking views while maintaining the highest standards of modern living.",
@@ -82,7 +82,7 @@ export const projectsData: Record<string, Project> = {
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.5475053095387!2d-9.40517099999999!3d38.70988679999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1ec5c6269ac721%3A0xb5917c1b12310c6b!2sR.%20Douro%2044%2C%202765-261%20Estoril!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
     websiteUrl: "https://www.google.com/"
   },
-  "riviera-cascais": {
+  "rivieraCascais": {
     title: "RIVIERA CASCAIS",
     subtitle: "A premium residential development",
     description: "A premium residential development offering sophisticated urban living spaces.",
@@ -109,8 +109,8 @@ export const featuredProjects = [
   {
     title: "BELLAMARY",
     description: "A luxury condominium located in the heart of the city",
-    image: projectsData["bella-mary"].images[0],
-    slug: "bella-mary"
+    image: projectsData["bellaMary"].images[0],
+    slug: "bellaMary"
   },
   {
     title: "DOURO 44",
