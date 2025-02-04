@@ -16,8 +16,8 @@ const saojoseImages = import.meta.glob('../imagens/saojose/*.{png,jpg,jpeg,JPG,J
 
 // Console log para debug das imagens carregadas
 console.log('BellaMary Images:', Object.values(bellamaryImages));
-console.log('Douro44 Images:', Object.values(douro44Images));
 console.log('São José Images:', Object.values(saojoseImages));
+console.log('Douro44 Images:', Object.values(douro44Images));
 
 interface Project {
   title: string;
