@@ -1,18 +1,23 @@
 // Importação dinâmica de todas as imagens das pastas
-const douro44Images = import.meta.glob('../imagens/douro44/*.{png,jpg,jpeg}', {
+const douro44Images = import.meta.glob('../imagens/douro44/*.{png,jpg,jpeg,JPG,JPEG}', {
   eager: true,
   as: 'url'
 });
 
-const bellamaryImages = import.meta.glob('../imagens/bellaMary/*.{png,jpg,jpeg}', {
+const bellamaryImages = import.meta.glob('../imagens/bellamary/*.{png,jpg,jpeg,JPG,JPEG}', {
   eager: true,
   as: 'url'
 });
 
-const saojoseImages = import.meta.glob('../imagens/saoJose/*.{png,jpg,jpeg}', {
+const saojoseImages = import.meta.glob('../imagens/saoJose/*.{png,jpg,jpeg,JPG,JPEG}', {
   eager: true,
   as: 'url'
 });
+
+// Console log para debug das imagens carregadas
+console.log('BellaMary Images:', Object.values(bellamaryImages));
+console.log('Douro44 Images:', Object.values(douro44Images));
+console.log('São José Images:', Object.values(saojoseImages));
 
 interface Project {
   title: string;
