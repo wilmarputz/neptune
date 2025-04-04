@@ -93,7 +93,7 @@ const ProjectDetail = () => {
             </div>
           </div>
           <div className="mt-8">
-            {project.websiteUrl && (
+            {project.websiteUrl && project.showWebsite && (
               <a 
                 href={project.websiteUrl}
                 target="_blank" 

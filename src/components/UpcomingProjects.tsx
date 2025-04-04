@@ -2,7 +2,7 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useTranslation } from 'react-i18next';
 import { Button } from "./ui/button";
-import bellarmaryupcoming from "../imagens/bellamary/aprincipal.jpg"
+import avSintra408Upcoming from "../imagens/avdesintra/avdesintra408.png"
 
 const UpcomingProjects = () => {
   const { t } = useTranslation();
@@ -15,7 +15,7 @@ const UpcomingProjects = () => {
         </div>
         <div className="overflow-hidden rounded-2xl">
           <img
-            src={bellarmaryupcoming}
+            src={avSintra408Upcoming}
             alt="Modern construction project"
             className="w-full h-[600px] object-cover transform group-hover:scale-105 transition-transform duration-700"
           />
@@ -26,7 +26,7 @@ const UpcomingProjects = () => {
       <div className="space-y-8">
         <div className="space-y-4">
           <h2 className="text-4xl md:text-5xl font-display text-primary">
-            BELLAMARY
+            AV DE SINTRA 408
           </h2>
           <div className="w-24 h-1 bg-secondary" />
         </div>

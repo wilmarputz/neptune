@@ -61,12 +61,8 @@
   },
   "about": {
     "title": "NEPTUNE",
-    "description1": "At the forefront of architecture and construction, we stand out as a driving force in transforming urban spaces, combining contemporary innovation with a deep respect for historical heritage.",
-    "description2": "Architecture as a form of artistic expression that can harmonize the old with the new. In each project, our team seeks to create spaces that not only meet the practical needs of users but also tell a story.",
-    "welcome": {
-      "title": "WELCOME",
-      "description": "The pursuit of excellence in construction is a cornerstone of our philosophy. Our team consists of highly qualified professionals who are dedicated to the precise execution of projects, ensuring that every detail is treated with the utmost care."
-    }
+    "subtitle": "NEPTUNE DEVELOPMENTS, A BRAND SYNONYMOUS WITH SOPHISTICATION AND INNOVATION.",
+    "description": "Neptune Developments is a reference in high-end real estate development, combining innovation, sophistication, and sustainability. With a vision focused on creating unique and functional spaces, the brand values the integration between aesthetics, comfort, and property appreciation. Operating in the Portuguese market, Neptune seeks to transform each development into a landmark of excellence and exclusivity."
   },
   "projects": {
     "upcoming": "Upcoming in 2027",
@@ -83,12 +79,12 @@
     "bellaMary": {
       "title": "Bella Mary Residence",
       "featuredDescription": "A luxury condominium located in the heart of the city",
-      "description": "This exclusive development in Cascais features three luxury residences, perfectly combining modern architecture with premium amenities for an exceptional living experience.",
+      "description": "Exclusive, timeless, extraordinary. A refuge where every detail has been designed to offer absolute comfort and unparalleled privacy. Here, spaces adapt to your rhythm, providing a unique living experience.",
       "details": {
-        "elegantVillas": "3 Elegant Villas",
-        "privatePoolGarden": "Private Pool and Garden",
-        "spaciousBrightInteriors": "Spacious and Bright Interiors",
-        "gourmetKitchen": "Gourmet Kitchen with High-Quality Appliances",
+        "elegantVillas": "Exclusive condominium limited to only 6 independent homes",
+        "privatePoolGarden": "Private pools for units A and F, exclusive outdoor areas and common pool for all units",
+        "spaciousBrightInteriors": "Private elevator in each house for greater convenience",
+        "gourmetKitchen": "Underfloor heating throughout the house and central vacuum system",
         "primeLocation": "Prime Location in Cascais",
         "contemporaryDesign": "Contemporary Design | Sustainable Materials | Private Parking"
       }
@@ -103,8 +99,8 @@
         "conciergeService": "Concierge Service"
       }
     },
-    "douro44": {
-      "title": "Douro 44", 
+    "avSintra408": { 
+      "title": "Av de Sintra 408",  
       "featuredDescription": "An architectural masterpiece overlooking the city",
       "description": "This exclusive residence in Estoril combines contemporary architecture with luxurious amenities, offering an unparalleled living experience.",
       "details": {

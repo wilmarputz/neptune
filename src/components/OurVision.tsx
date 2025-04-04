@@ -29,9 +29,6 @@ const OurVision = () => {
           <h2 className="text-5xl font-display font-semibold text-primary animate-fadeIn">
             {t('vision.title')}
           </h2>
-          <p className="text-lg text-estate-600 max-w-2xl mx-auto animate-fadeIn opacity-0 [animation-delay:200ms]">
-            {t('vision.subtitle')}
-          </p>
           <div className="w-24 h-0.5 bg-secondary mx-auto mt-6 animate-fadeIn opacity-0 [animation-delay:400ms]" />
         </div>
 

@@ -28,17 +28,20 @@ const Contact = () => {
       };
 
       const response = await emailjs.send(
-        'service_d0dq0pc', // Replace with your Service ID
-        'template_i9erhx9', // Replace with your Template ID
+        'service_d0dq0pc',
+        'template_i9erhx9',
         templateParams,
-        'klSQiXcbzZTAfNi6n' // Replace with your Public Key
+        'klSQiXcbzZTAfNi6n'
       );
 
       console.log("Email sent successfully:", response);
       
-      if (response.status === 200) {
-        toast({ title: t('contact.success'), description: t('contact.successDetail') });
-      }
+      toast({
+        title: t('contact.form.success'),
+        description: t('contact.form.successDetail'),
+        className: "bg-green-50 border-green-200",
+        duration: 5000,
+      });
       
       setFormData({
         name: '',
@@ -51,8 +54,9 @@ const Contact = () => {
       
       toast({
         variant: "destructive",
-        title: t('contact.error'),
-        description: t('contact.errorDetail'),
+        title: t('contact.form.error'),
+        description: t('contact.form.errorDetail'),
+        duration: 5000,
       });
     }
   };

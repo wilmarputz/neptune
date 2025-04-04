@@ -45,7 +45,7 @@ export const ContactForm = () => {
         from_email: values.email,
         phone: values.phone,
         message: values.message,
-        to_name: "Real Estate Team",
+        to_name: "Time Neptune",
       };
 
       const response = await emailjs.send(
@@ -60,6 +60,8 @@ export const ContactForm = () => {
       toast({
         title: t('contact.form.success'),
         description: t('contact.form.successDetail'),
+        className: "bg-green-50 border-green-200",
+        duration: 5000,
       });
       
       form.reset();
@@ -70,6 +72,7 @@ export const ContactForm = () => {
         variant: "destructive",
         title: t('contact.form.error'),
         description: t('contact.form.errorDetail'),
+        duration: 5000,
       });
     }
   };

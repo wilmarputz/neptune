@@ -8,16 +8,16 @@
     "subtitle": "Estamos comprometidos em criar comunidades inovadoras e sustentáveis que redefinem o modo de vida moderno",
     "values": {
       "elevatedLiving": {
-        "title": "Espaços de Vida Elevados",
-        "description": "Criando ambientes excepcionais que combinam luxo com funcionalidade"
+        "title": "Inovação com Propósito",
+        "description": "Mais do que empreendimentos, ecossistemas de bem-estar. Aplicamos soluções inteligentes desde o projeto até a entrega para oferecer uma nova forma de viver e investir."
       },
       "sustainable": {
-        "title": "Comunidades Sustentáveis",
-        "description": "Construindo empreendimentos eco-conscientes que respeitam e valorizam o entorno"
+        "title": "Construir o futuro do viver",
+        "description": "Desenhamos experiências imobiliárias com foco em inovação, design inteligente e excelência em cada detalhe."
       },
       "expert": {
-        "title": "Orientação Especializada",
-        "description": "Fornecendo expertise profissional e serviço personalizado em cada etapa"
+        "title": "Mais que Construção",
+        "description": "Uma mentalidade de criação. Unimos pensamento estratégico e inovação contínua para materializar projetos com propósito e personalidade."
       }
     }
   },
@@ -61,12 +61,8 @@
   },
   "about": {
     "title": "NEPTUNE",
-    "description1": "Na vanguarda da arquitetura e construção, destacamo-nos como força motriz na transformação de espaços urbanos, combinando inovação contemporânea com profundo respeito pelo patrimônio histórico.",
-    "description2": "Arquitetura como forma de expressão artística que pode harmonizar o antigo com o novo. Em cada projeto, nossa equipe busca criar espaços que não apenas atendam às necessidades práticas dos usuários, mas também contem uma história.",
-    "welcome": {
-      "title": "BEM-VINDO",
-      "description": "A busca pela excelência na construção é um pilar fundamental de nossa filosofia. Nossa equipe é composta por profissionais altamente qualificados dedicados à execução precisa dos projetos, garantindo que cada detalhe seja tratado com o máximo cuidado."
-    }
+    "subtitle": "NEPTUNE DEVELOPMENTS, UMA MARCA SINÔNIMO DE SOFISTICAÇÃO E INOVAÇÃO.",
+    "description": "A Neptune Developments é uma referência no desenvolvimento imobiliário de alto padrão, unindo inovação, sofisticação e sustentabilidade. Com uma visão voltada para criar espaços únicos e funcionais, a marca valoriza a integração entre estética, conforto e a valorização do patrimônio. Atuando no mercado português, a Neptune busca transformar cada empreendimento em um marco de excelência e exclusividade."
   },
   "projects": {
     "upcoming": "Lançamento em 2027",
@@ -83,12 +79,12 @@
     "bellaMary": {
       "title": "Residência Bella Mary",
       "featuredDescription": "Condomínio de luxo localizado no coração da cidade",
-      "description": "Este desenvolvimento exclusivo em Cascais apresenta três residências de luxo, combinando perfeitamente a arquitetura moderna com comodidades premium para uma experiência de vida excepcional.",
+      "description": "Exclusivo, intemporal, extraordinário. Um refúgio onde cada detalhe foi pensado para oferecer conforto absoluto e privacidade incomparável. Aqui, os espaços moldam-se ao seu ritmo, proporcionando uma experiência única de habitação.",
       "details": {
-        "elegantVillas": "3 Vilas Elegantes",
-        "privatePoolGarden": "Piscina e Jardim Privados",
-        "spaciousBrightInteriors": "Interiores Espaçosos e Iluminados",
-        "gourmetKitchen": "Cozinha Gourmet com Eletrodomésticos de Alta Qualidade",
+        "elegantVillas": "Condomínio restrito a apenas 6 moradias independentes",
+        "privatePoolGarden": "Piscinas privativas para as unidades A e F, logradouros exclusivos e piscina comum para todas unidades",
+        "spaciousBrightInteriors": "Elevador privativo em cada casa para maior comodidade",
+        "gourmetKitchen": "Piso radiante em toda a casa e sistema de aspiração central",
         "primeLocation": "Localização Privilegiada em Cascais",
         "contemporaryDesign": "Design Contemporâneo | Materiais Sustentáveis | Estacionamento Privado"
       }
@@ -103,8 +99,8 @@
         "conciergeService": "Serviço de Concierge"
       }
     },
-    "douro44": {
-      "title": "Douro 44",
+    "avSintra408": { 
+      "title": "Av de Sintra 408",  
       "featuredDescription": "Uma obra-prima arquitetônica com vista para a cidade",
       "description": "Esta residência exclusiva em Estoril combina arquitetura contemporânea com comodidades luxuosas, oferecendo uma experiência de vida incomparável.",
       "details": {

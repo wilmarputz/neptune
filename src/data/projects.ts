@@ -1,5 +1,5 @@
 // Importação dinâmica de todas as imagens das pastas
-const douro44Images = import.meta.glob('../imagens/douro44/*.{png,jpg,jpeg}', {
+const avSintra408Images = import.meta.glob('../imagens/avdesintra/*.{png,jpg,jpeg}', {
   eager: true,
   as: 'url'
 });
@@ -25,6 +25,7 @@ interface Project {
   mapUrl: string;
   websiteUrl: string;
   isUpcoming?: boolean;
+  showWebsite?: boolean;  // Add this new property
 }
 
 export const projectsData: Record<string, Project> = {
@@ -41,11 +42,12 @@ export const projectsData: Record<string, Project> = {
       "Contemporary design | Sustainable materials | Private parking"
     ],
     images: Object.values(bellamaryImages),
-    location: "Cascais",
+    location: "Av de Sintra",
     year: "2024",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.894076862647!2d-9.420123800000001!3d38.704177799999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1ec43178629cb9%3A0xaf04902f10af4690!2sAv.%20de%20Sintra%20310%2C%202750-642%20Cascais!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
-    websiteUrl: "https://www.google.com/",
-    isUpcoming: true
+    websiteUrl: "https://bellamarycascais.com/",
+    isUpcoming: true,
+    showWebsite: true  // Only BellaMary will have this set to true
   },
   "saoJose": {
     title: "SÃO JOSÉ 79",
@@ -64,8 +66,8 @@ export const projectsData: Record<string, Project> = {
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3112.8012006595837!2d-9.145555899999999!3d38.718963799999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd193382328fcdad%3A0x28ac4bf0c26734f0!2sR.%20S%C3%A3o%20Jos%C3%A9%2079%2C%201150-321%20Lisboa!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
     websiteUrl: "https://www.google.com/"
   },
-  "douro44": {
-    title: "DOURO 44",
+  "avSintra408": {  
+    title: "AV DE SINTRA 408", 
     subtitle: "A historic building restoration project",
     description: "This exclusive residence in Estoril blends contemporary architecture with luxurious amenities, offering an unparalleled living experience.",
     details: [
@@ -76,8 +78,8 @@ export const projectsData: Record<string, Project> = {
       "Prime Location near the Beach & Casino", 
       "High-end finishes | Ample natural light | Garage for 4 cars"
     ],
-    images: Object.values(douro44Images),
-    location: "Estoril",
+    images: Object.values(avSintra408Images),  // Updated to use new images import
+    location: "Av de Sintra",
     year: "2023",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.5475053095387!2d-9.40517099999999!3d38.70988679999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1ec5c6269ac721%3A0xb5917c1b12310c6b!2sR.%20Douro%2044%2C%202765-261%20Estoril!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
     websiteUrl: "https://www.google.com/"
@@ -98,7 +100,7 @@ export const projectsData: Record<string, Project> = {
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
     ],
-    location: "D. João IV Avenue",
+    location: "R. Prof. Flemming",
     year: "2024",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.8778859493878!2d-9.419386799999999!3d38.704138199999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1ec52413cdf049%3A0x14fb4b3e9b7b2228!2sCascais%20Riviera!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
     websiteUrl: "https://www.google.com/"
@@ -109,21 +111,20 @@ export const featuredProjects = [
   {
     title: "BELLAMARY",
     description: "A luxury condominium located in the heart of the city",
-    image: projectsData["bellaMary"].images[0],
+    images: projectsData["bellaMary"].images,  // Changed to include all images
     slug: "bellaMary"
-  },
-  {
-    title: "DOURO 44",
-    description: "An architectural masterpiece overlooking the city",
-    image: projectsData["douro44"].images[0],
-    slug: "douro44"
   }
 ];
 
-export const projectsList = Object.entries(projectsData).map(([key, project]) => ({
-  title: project.title,
-  description: project.description,
-  link: `/projects/${key}`,
-  image: project.images[0],
-  isUpcoming: project.isUpcoming ?? false
-})); 
+export const projectsList = Object.entries(projectsData)
+  .sort((a, b) => {
+    const order = ["BELLAMARY", "AV DE SINTRA 408", "SÃO JOSÉ 79", "RIVIERA CASCAIS"];
+    return order.indexOf(a[1].title) - order.indexOf(b[1].title);
+  })
+  .map(([key, project]) => ({
+    title: project.title,
+    description: project.description,
+    link: `/projects/${key}`,
+    image: project.images[0],
+    isUpcoming: project.isUpcoming ?? false
+  }));

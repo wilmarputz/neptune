@@ -29,9 +29,14 @@ const Projects = () => {
                 <h2 className="text-4xl md:text-6xl font-display text-white transition-opacity duration-300">
                   {project.title}
                 </h2>
-                {project.isUpcoming && (
+                {project.title === "BELLAMARY" && (
                   <span className="text-[#D3E4FD] text-lg font-light">
-                    Upcoming in 2027
+                    Lançamento
+                  </span>
+                )}
+                {project.title === "AV DE SINTRA 408" && (
+                  <span className="text-[#D3E4FD] text-lg font-light">
+                    Upcoming
                   </span>
                 )}
               </div>

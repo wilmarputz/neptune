@@ -27,17 +27,15 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold mb-4">{t('footer.contactInfo')}</h4>
             <ul className="space-y-2 text-estate-300">
-              <li>Av. de Sintra</li>
-              <li>Cascais, 2750-001</li>
-              <li>+351 933 333 333</li>
-              <li>info@neptunedevelopment.com</li>
+              <li>+351 961 736 152 </li>
+              <li>contacto@neptune-developments.com</li>
             </ul>
           </div>
           <div>
             <h4 className="font-semibold mb-4">{t('footer.followUs')}</h4>
             <div className="flex space-x-4 justify-center md:justify-start">
-              <a href="#" className="hover:text-estate-300 transition-colors"><Facebook className="w-6 h-6" /></a>
-              <a href="#" className="hover:text-estate-300 transition-colors"><Instagram className="w-6 h-6" /></a>
+              <a href="https://www.facebook.com/profile.php?id=61572531277703" className="hover:text-estate-300 transition-colors"><Facebook className="w-6 h-6" /></a>
+              <a href="https://www.instagram.com/neptune.developments?igsh=dzk3Ync3aWs2bHMz" className="hover:text-estate-300 transition-colors"><Instagram className="w-6 h-6" /></a>
             </div>
           </div>
         </div>

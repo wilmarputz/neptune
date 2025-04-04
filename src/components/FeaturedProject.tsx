@@ -5,32 +5,35 @@ import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
 const FeaturedProject = () => {
-  const [currentProject, setCurrentProject] = useState(0);
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(false);
   const navigate = useNavigate();
   const { t } = useTranslation();
 
+  const project = featuredProjects[0];
+  const images = project.images.slice(0, 6); // Limit to first 6 images
+
   useEffect(() => {
     const timer = setInterval(() => {
-      handleNextProject();
+      handleNextImage();
     }, 5000);
     return () => clearInterval(timer);
   }, []);
 
-  const handlePreviousProject = () => {
+  const handlePreviousImage = () => {
     setIsTransitioning(true);
     setTimeout(() => {
-      setCurrentProject((prev) => 
-        prev === 0 ? featuredProjects.length - 1 : prev - 1
+      setCurrentImageIndex((prev) => 
+        prev === 0 ? images.length - 1 : prev - 1
       );
       setIsTransitioning(false);
     }, 500);
   };
 
-  const handleNextProject = () => {
+  const handleNextImage = () => {
     setIsTransitioning(true);
     setTimeout(() => {
-      setCurrentProject((prev) => (prev + 1) % featuredProjects.length);
+      setCurrentImageIndex((prev) => (prev + 1) % images.length);
       setIsTransitioning(false);
     }, 500);
   };
@@ -44,17 +47,17 @@ const FeaturedProject = () => {
       <div className="relative group">
         {/* Navigation Arrows */}
         <button 
-          onClick={handlePreviousProject}
+          onClick={handlePreviousImage}
           className="absolute left-4 top-1/2 -translate-y-1/2 z-10 bg-black/30 hover:bg-black/50 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-          aria-label="Previous project"
+          aria-label="Previous image"
         >
           <ChevronLeft className="w-6 h-6" />
         </button>
         
         <button 
-          onClick={handleNextProject}
+          onClick={handleNextImage}
           className="absolute right-4 top-1/2 -translate-y-1/2 z-10 bg-black/30 hover:bg-black/50 text-white p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-          aria-label="Next project"
+          aria-label="Next image"
         >
           <ChevronRight className="w-6 h-6" />
         </button>
@@ -62,11 +65,11 @@ const FeaturedProject = () => {
         {/* Project Image and Content */}
         <div 
           className="relative aspect-[16/9] overflow-hidden rounded-xl cursor-pointer group"
-          onClick={() => navigate(`/projects/${featuredProjects[currentProject].slug}`)}
+          onClick={() => navigate(`/projects/${project.slug}`)}
         >
           <img
-            src={featuredProjects[currentProject].image}
-            alt={featuredProjects[currentProject].title}
+            src={images[currentImageIndex]}
+            alt={project.title}
             className={`w-full h-full object-cover transition-all duration-1000 group-hover:scale-105 ${
               isTransitioning ? 'opacity-0 scale-105' : 'opacity-100 scale-100'
             }`}
@@ -79,30 +82,30 @@ const FeaturedProject = () => {
           <div className="absolute bottom-0 left-0 p-8 w-full">
             <div className="max-w-2xl mx-auto text-center">
               <h3 className="text-[#F5F5DC] text-4xl font-display mb-3 group-hover:scale-105 transition-transform duration-300 drop-shadow-lg">
-                {featuredProjects[currentProject].title}
+                {project.title}
               </h3>
             </div>
           </div>
         </div>
 
-        {/* Project Navigation Dots */}
+        {/* Image Navigation Dots */}
         <div className="absolute -bottom-8 left-1/2 -translate-x-1/2 flex gap-2">
-          {featuredProjects.map((_, index) => (
+          {images.map((_, index) => (
             <button
               key={index}
               onClick={() => {
                 setIsTransitioning(true);
                 setTimeout(() => {
-                  setCurrentProject(index);
+                  setCurrentImageIndex(index);
                   setIsTransitioning(false);
                 }, 500);
               }}
               className={`w-2 h-2 rounded-full transition-all duration-300 ${
-                currentProject === index 
+                currentImageIndex === index 
                   ? 'bg-white w-6' 
                   : 'bg-white/50 hover:bg-white/70'
               }`}
-              aria-label={`Go to project ${index + 1}`}
+              aria-label={`Go to image ${index + 1}`}
             />
           ))}
         </div>
