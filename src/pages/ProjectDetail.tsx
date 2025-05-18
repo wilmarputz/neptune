@@ -46,6 +46,8 @@ const ProjectDetail = () => {
               <p className="text-estate-600 leading-relaxed">
                 {t(`projects.${projectId}.description`)}
               </p>
+              {/* Bullet points temporarily hidden until final copy is ready */}
+              {/*
               <div className="space-y-2">
                 {Object.values(projectDetails).map((detail: string, index: number) => (
                   <div 
@@ -57,6 +59,7 @@ const ProjectDetail = () => {
                   </div>
                 ))}
               </div>
+              */}
             </div>
             <div className="space-y-6 animate-fadeIn delay-200">
               <h2 className="text-2xl font-display text-primary">{t('projects.details.projectDetails')}</h2>

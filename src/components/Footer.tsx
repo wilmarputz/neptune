@@ -34,7 +34,6 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold mb-4">{t('footer.followUs')}</h4>
             <div className="flex space-x-4 justify-center md:justify-start">
-              <a href="https://www.facebook.com/profile.php?id=61572531277703" className="hover:text-estate-300 transition-colors"><Facebook className="w-6 h-6" /></a>
               <a href="https://www.instagram.com/neptune.developments?igsh=dzk3Ync3aWs2bHMz" className="hover:text-estate-300 transition-colors"><Instagram className="w-6 h-6" /></a>
             </div>
           </div>

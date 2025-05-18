@@ -19,10 +19,14 @@ const saojoseImages = import.meta.glob('../imagens/saojose/*.{png,jpg,jpeg,JPG,J
   as: 'url'
 });
 
+// Import specific image for Riviera Cascais
+const rivieraCascaisImage = new URL('../../imagens/rivieracascais/riviera1.jpg', import.meta.url).href;
+
 // Console log para debug das imagens carregadas
 console.log('BellaMary Images:', Object.values(bellamaryImages));
 console.log('São José Images:', Object.values(saojoseImages));
 console.log('Douro44 Images:', Object.values(douro44Images));
+console.log('Riviera Cascais Image:', rivieraCascaisImage);
 
 interface Project {
   title: string;
@@ -62,7 +66,7 @@ export const projectsData: Record<string, Project> = {
   "saoJose": {
     title: "SÃO JOSÉ 79",
     subtitle: "An architectural masterpiece overlooking the city",
-    description: "Perched on a privileged location, this development offers breathtaking views while maintaining the highest standards of modern living.",
+    description: "Com uma localização privilegiada, debruçado sobre a emblemática Avenida da Liberdade, este edifício histórico foi totalmente renovado, dando origem a um empreendimento único. No rés do chão e subsolo, uma fração comercial com grande visibilidade. Nos pisos superiores, quatro elegantes frações T1, uma por andar. Todas as unidades foram totalmente renovadas, respeitando a traça original do edifício e integrando soluções modernas de conforto e eficiência.",
     details: [
       "5 Luxury Apartments",
       "Panoramic Views",
@@ -96,8 +100,8 @@ export const projectsData: Record<string, Project> = {
   },
   "rivieraCascais": {
     title: "RIVIERA CASCAIS",
-    subtitle: "A premium residential development",
-    description: "A premium residential development offering sophisticated urban living spaces.",
+    subtitle: "Renovação de Apartamento T4 de Alto Padrão",
+    description: "Renovação de Apartamento T4 de Alto Padrão\n\nIntervenção integral em apartamento T4, com instalação de piso radiante em todos os ambientes, criação de área gourmet integrada à zona social e implementação de banho turco. Projeto focado em maximizar o conforto térmico, a funcionalidade e o bem-estar.",
     details: [
       "6 Premium Apartments",
       "Classical Design",
@@ -105,11 +109,7 @@ export const projectsData: Record<string, Project> = {
       "Underground Parking",
       "Private Gardens"
     ],
-    images: [
-      "https://images.unsplash.com/photo-1600573472591-ee6981cf35d1",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
-    ],
+    images: [rivieraCascaisImage],
     location: "R. Prof. Flemming",
     year: "2024",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.8778859493878!2d-9.419386799999999!3d38.704138199999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1ec52413cdf049%3A0x14fb4b3e9b7b2228!2sCascais%20Riviera!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
