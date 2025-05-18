@@ -11,8 +11,12 @@ const Hero = () => {
         muted 
         loop 
         playsInline
+        preload="auto"
+        disablePictureInPicture
+        disableRemotePlayback
       >
         <source src="/HeroVideo.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
       </video>
       <div className="absolute inset-0 bg-black/40" />
       <div className="relative z-10 container mx-auto px-8 text-center">
