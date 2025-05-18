@@ -1,3 +1,30 @@
+/**
+ * NEPTUNE DEVELOPMENTS PROJECT DATA
+ * ================================
+ * 
+ * This file contains all project data for the Neptune website including images, descriptions, and metadata.
+ * 
+ * IMAGE LOADING GUIDE:
+ * -------------------
+ * 1. We use the direct URL approach with new URL() for all images to ensure they work in both development and production.
+ * 2. Image paths should reference files in the src/imagens directory with correct folder names and file names.
+ * 3. When adding new projects or images, make sure the files actually exist at the specified paths.
+ * 4. If you're unsure about image paths, check the src/imagens directory structure first.
+ * 5. For external images (when local images aren't available), use complete URLs like the Douro44 placeholder.
+ * 
+ * ADDING A NEW PROJECT:
+ * -------------------
+ * 1. Add the image imports following the pattern of existing projects
+ * 2. Add a new entry to the projectsData object with all required fields
+ * 3. Update the order array in projectsList if you want to control the display order
+ * 4. Add translations for the project in both locales/en/translation.json and locales/pt/translation.json
+ *
+ * DEPLOYMENT NOTES:
+ * ---------------
+ * The vercel.json file handles routing for page refreshes and direct URL access in production.
+ * If images don't appear in production but work in development, double check path case sensitivity.
+ */
+
 // Using direct URL approach for all projects for consistent deployment
 // BellaMary Images
 const bellamaryImage1 = new URL('../imagens/bellaMary/aprincipal.jpg', import.meta.url).href;
