@@ -25,29 +25,31 @@
  * If images don't appear in production but work in development, double check path case sensitivity.
  */
 
-// Import images directly using relative paths to the renamed files
+// Use direct paths to images in the public folder
 // BellaMary Images - using numeric filenames
-import bellamaryPrincipal from '../imagens/bellaMary/aprincipal.jpg';
-import bellamary1 from '../imagens/bellaMary/18.jpg'; // VISTA AEREA GERAL
-import bellamary2 from '../imagens/bellaMary/9.jpg';  // SALA DE ESTAR COM VISTA
-import bellamary3 from '../imagens/bellaMary/2.jpg';  // SALA DE ESTAR
-
-const bellamaryImages = [bellamaryPrincipal, bellamary1, bellamary2, bellamary3];
+const bellamaryImages = [
+  '/imagens/bellaMary/aprincipal.jpg',
+  '/imagens/bellaMary/18.jpg', // VISTA AEREA GERAL
+  '/imagens/bellaMary/9.jpg',  // SALA DE ESTAR COM VISTA
+  '/imagens/bellaMary/2.jpg'   // SALA DE ESTAR
+];
 
 // Av de Sintra Image
-import avSintraImage from '../imagens/avdesintra/avdesintra408.png';
-const avSintra408Images = [avSintraImage];
+const avSintra408Images = [
+  '/imagens/avdesintra/avdesintra408.png'
+];
 
 // Placeholder image for Douro44 project since folder doesn't exist
 const douroPlaceholderImage = 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1470';
 const douro44Images = [douroPlaceholderImage];
 
 // São José image (single image)
-import saojoseImage from '../imagens/saoJose/saojose.png';
-const saojoseImages = [saojoseImage];
+const saojoseImages = [
+  '/imagens/saoJose/saojose.png'
+];
 
 // Riviera Cascais image
-import rivieraCascaisImage from '../imagens/riviera/riviera1.jpg';
+const rivieraCascaisImage = '/imagens/riviera/riviera1.jpg';
 
 // Console log para debug das imagens carregadas
 console.log('BellaMary Images:', bellamaryImages);
