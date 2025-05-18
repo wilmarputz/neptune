@@ -1,22 +1,18 @@
 // Using direct URL approach for all projects for consistent deployment
 // BellaMary Images
-const bellamaryImage1 = new URL('../imagens/bellaMary/01.jpg', import.meta.url).href;
-const bellamaryImage2 = new URL('../imagens/bellaMary/02.jpg', import.meta.url).href;
-const bellamaryImage3 = new URL('../imagens/bellaMary/03.jpg', import.meta.url).href;
-const bellamaryImage4 = new URL('../imagens/bellaMary/04.jpg', import.meta.url).href;
+const bellamaryImage1 = new URL('../imagens/bellaMary/aprincipal.jpg', import.meta.url).href;
+const bellamaryImage2 = new URL('../imagens/bellaMary/VISTA AEREA GERAL_FINAL.jpg', import.meta.url).href;
+const bellamaryImage3 = new URL('../imagens/bellaMary/CASA F SALA DE ESTAR COM VISTA PARA PISCINA_FINAL.jpg', import.meta.url).href;
+const bellamaryImage4 = new URL('../imagens/bellaMary/CASA D SALA DE ESTAR_FINAL.jpg', import.meta.url).href;
 const bellamaryImages = [bellamaryImage1, bellamaryImage2, bellamaryImage3, bellamaryImage4];
 
-// Av de Sintra Images
-const avSintraImage1 = new URL('../imagens/avdesintra/01.jpg', import.meta.url).href;
-const avSintraImage2 = new URL('../imagens/avdesintra/02.jpg', import.meta.url).href;
-const avSintraImage3 = new URL('../imagens/avdesintra/03.jpg', import.meta.url).href;
-const avSintra408Images = [avSintraImage1, avSintraImage2, avSintraImage3];
+// Av de Sintra Image
+const avSintraImage = new URL('../imagens/avdesintra/avdesintra408.png', import.meta.url).href;
+const avSintra408Images = [avSintraImage];
 
-// Douro44 Images
-const douroImage1 = new URL('../imagens/douro44/01.jpg', import.meta.url).href;
-const douroImage2 = new URL('../imagens/douro44/02.jpg', import.meta.url).href;
-const douroImage3 = new URL('../imagens/douro44/03.jpg', import.meta.url).href;
-const douro44Images = [douroImage1, douroImage2, douroImage3];
+// Placeholder image for Douro44 project since folder doesn't exist
+const douroPlaceholderImage = 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1470';
+const douro44Images = [douroPlaceholderImage];
 
 // São José image (single image)
 const saojoseImage = new URL('../imagens/saoJose/saojose.png', import.meta.url).href;
@@ -28,7 +24,7 @@ const rivieraCascaisImage = new URL('../imagens/riviera/riviera1.jpg', import.me
 // Console log para debug das imagens carregadas
 console.log('BellaMary Images:', bellamaryImages);
 console.log('São José Images:', saojoseImages);
-console.log('Douro44 Images:', douro44Images);
+console.log('Douro44 Images (placeholder):', douro44Images);
 console.log('Riviera Cascais Image:', rivieraCascaisImage);
 
 interface Project {
