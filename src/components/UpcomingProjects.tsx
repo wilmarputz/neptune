@@ -2,7 +2,6 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useTranslation } from 'react-i18next';
 import { Button } from "./ui/button";
-import avSintra408Upcoming from "../imagens/avdesintra/avdesintra408.png"
 
 const UpcomingProjects = () => {
   const { t } = useTranslation();
@@ -15,7 +14,7 @@ const UpcomingProjects = () => {
         </div>
         <div className="overflow-hidden rounded-2xl">
           <img
-            src={avSintra408Upcoming}
+            src="/imagens/avdesintra/avdesintra408.png"
             alt="Modern construction project"
             className="w-full h-[600px] object-cover transform group-hover:scale-105 transition-transform duration-700"
           />
