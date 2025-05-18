@@ -26,12 +26,26 @@
  */
 
 // Use direct paths to images in the public folder
-// BellaMary Images - using numeric filenames
+// BellaMary Images - including all available images
 const bellamaryImages = [
-  '/imagens/bellaMary/aprincipal.jpg',
-  '/imagens/bellaMary/18.jpg', // VISTA AEREA GERAL
-  '/imagens/bellaMary/9.jpg',  // SALA DE ESTAR COM VISTA
-  '/imagens/bellaMary/2.jpg'   // SALA DE ESTAR
+  '/imagens/bellaMary/aprincipal.jpg', // Imagem principal
+  '/imagens/bellaMary/18.jpg',         // VISTA AEREA GERAL
+  '/imagens/bellaMary/1.jpg',
+  '/imagens/bellaMary/2.jpg',          // SALA DE ESTAR
+  '/imagens/bellaMary/3.jpg',
+  '/imagens/bellaMary/4.jpg',
+  '/imagens/bellaMary/5.jpg',
+  '/imagens/bellaMary/6.jpg',
+  '/imagens/bellaMary/7.jpg',
+  '/imagens/bellaMary/8.jpg',
+  '/imagens/bellaMary/9.jpg',          // SALA DE ESTAR COM VISTA
+  '/imagens/bellaMary/10.jpg',
+  '/imagens/bellaMary/11.jpg',
+  '/imagens/bellaMary/12.jpg',
+  '/imagens/bellaMary/13.jpg',
+  '/imagens/bellaMary/14.jpg',
+  '/imagens/bellaMary/16.jpg',
+  '/imagens/bellaMary/17.jpg'
 ];
 
 // Av de Sintra Image
