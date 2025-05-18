@@ -25,28 +25,31 @@
  * If images don't appear in production but work in development, double check path case sensitivity.
  */
 
-// Import images directly to ensure they're processed correctly by Vite during build
-// BellaMary Images
-import bellamaryImage1 from '../imagens/bellaMary/aprincipal.jpg';
-import bellamaryImage2 from '../imagens/bellaMary/VISTA AEREA GERAL_FINAL.jpg';
-import bellamaryImage3 from '../imagens/bellaMary/CASA F SALA DE ESTAR COM VISTA PARA PISCINA_FINAL.jpg';
-import bellamaryImage4 from '../imagens/bellaMary/CASA D SALA DE ESTAR_FINAL.jpg';
-const bellamaryImages = [bellamaryImage1, bellamaryImage2, bellamaryImage3, bellamaryImage4];
+// Use static image URLs for all projects
+// BellaMary Images - using public URLs for production
+const bellamaryImages = [
+  '/images/bellaMary/aprincipal.jpg',
+  '/images/bellaMary/VISTA_AEREA_GERAL_FINAL.jpg',
+  '/images/bellaMary/CASA_F_SALA_DE_ESTAR_COM_VISTA_PARA_PISCINA_FINAL.jpg',
+  '/images/bellaMary/CASA_D_SALA_DE_ESTAR_FINAL.jpg'
+];
 
 // Av de Sintra Image
-import avSintraImage from '../imagens/avdesintra/avdesintra408.png';
-const avSintra408Images = [avSintraImage];
+const avSintra408Images = [
+  '/images/avdesintra/avdesintra408.png'
+];
 
 // Placeholder image for Douro44 project since folder doesn't exist
 const douroPlaceholderImage = 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1470';
 const douro44Images = [douroPlaceholderImage];
 
 // São José image (single image)
-import saojoseImage from '../imagens/saoJose/saojose.png';
-const saojoseImages = [saojoseImage];
+const saojoseImages = [
+  '/images/saoJose/saojose.png'
+];
 
 // Riviera Cascais image
-import rivieraCascaisImage from '../imagens/riviera/riviera1.jpg';
+const rivieraCascaisImage = '/images/riviera/riviera1.jpg';
 
 // Console log para debug das imagens carregadas
 console.log('BellaMary Images:', bellamaryImages);
