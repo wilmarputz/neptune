@@ -1,31 +1,36 @@
-// Importação dinâmica de todas as imagens das pastas
-const avSintra408Images = import.meta.glob('../imagens/avdesintra/*.{png,jpg,jpeg}', {
-  eager: true,
-  as: 'url'
-});
+// Using direct URL approach for all projects for consistent deployment
+// BellaMary Images
+const bellamaryImage1 = new URL('../../imagens/bellamary/01.jpg', import.meta.url).href;
+const bellamaryImage2 = new URL('../../imagens/bellamary/02.jpg', import.meta.url).href;
+const bellamaryImage3 = new URL('../../imagens/bellamary/03.jpg', import.meta.url).href;
+const bellamaryImage4 = new URL('../../imagens/bellamary/04.jpg', import.meta.url).href;
+const bellamaryImages = [bellamaryImage1, bellamaryImage2, bellamaryImage3, bellamaryImage4];
 
-const douro44Images = import.meta.glob('../imagens/douro44/*.{png,jpg,jpeg,JPG,JPEG}', {
-  eager: true,
-  as: 'url'
-});
+// Av de Sintra Images
+const avSintraImage1 = new URL('../../imagens/avdesintra/01.jpg', import.meta.url).href;
+const avSintraImage2 = new URL('../../imagens/avdesintra/02.jpg', import.meta.url).href;
+const avSintraImage3 = new URL('../../imagens/avdesintra/03.jpg', import.meta.url).href;
+const avSintra408Images = [avSintraImage1, avSintraImage2, avSintraImage3];
 
-const bellamaryImages = import.meta.glob('../imagens/bellamary/*.{png,jpg,jpeg,JPG,JPEG}', {
-  eager: true,
-  as: 'url'
-});
+// Douro44 Images
+const douroImage1 = new URL('../../imagens/douro44/01.jpg', import.meta.url).href;
+const douroImage2 = new URL('../../imagens/douro44/02.jpg', import.meta.url).href;
+const douroImage3 = new URL('../../imagens/douro44/03.jpg', import.meta.url).href;
+const douro44Images = [douroImage1, douroImage2, douroImage3];
 
-const saojoseImages = import.meta.glob('../imagens/saojose/*.{png,jpg,jpeg,JPG,JPEG}', {
-  eager: true,
-  as: 'url'
-});
+// Use the direct URL approach for São José images
+const saojoseImage1 = new URL('../../imagens/saojose/IMG_5091.jpg', import.meta.url).href;
+const saojoseImage2 = new URL('../../imagens/saojose/IMG_5092.jpg', import.meta.url).href;
+const saojoseImage3 = new URL('../../imagens/saojose/IMG_5093.jpg', import.meta.url).href;
+const saojoseImages = [saojoseImage1, saojoseImage2, saojoseImage3];
 
 // Import specific image for Riviera Cascais
 const rivieraCascaisImage = new URL('../../imagens/rivieracascais/riviera1.jpg', import.meta.url).href;
 
 // Console log para debug das imagens carregadas
-console.log('BellaMary Images:', Object.values(bellamaryImages));
-console.log('São José Images:', Object.values(saojoseImages));
-console.log('Douro44 Images:', Object.values(douro44Images));
+console.log('BellaMary Images:', bellamaryImages);
+console.log('São José Images:', saojoseImages);
+console.log('Douro44 Images:', douro44Images);
 console.log('Riviera Cascais Image:', rivieraCascaisImage);
 
 interface Project {
@@ -55,7 +60,7 @@ export const projectsData: Record<string, Project> = {
       "Prime Location in Cascais",
       "Contemporary design | Sustainable materials | Private parking"
     ],
-    images: Object.values(bellamaryImages),
+    images: bellamaryImages,
     location: "Av de Sintra",
     year: "2024",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.894076862647!2d-9.420123800000001!3d38.704177799999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1ec43178629cb9%3A0xaf04902f10af4690!2sAv.%20de%20Sintra%20310%2C%202750-642%20Cascais!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
@@ -74,7 +79,7 @@ export const projectsData: Record<string, Project> = {
       "Rooftop Garden",
       "Concierge Service"
     ],
-    images: Object.values(saojoseImages),
+    images: saojoseImages,
     location: "Boa Vista District",
     year: "2023",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3112.8012006595837!2d-9.145555899999999!3d38.718963799999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd193382328fcdad%3A0x28ac4bf0c26734f0!2sR.%20S%C3%A3o%20Jos%C3%A9%2079%2C%201150-321%20Lisboa!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
@@ -92,7 +97,7 @@ export const projectsData: Record<string, Project> = {
       "Prime Location near the Beach & Casino", 
       "High-end finishes | Ample natural light | Garage for 4 cars"
     ],
-    images: Object.values(avSintra408Images),  // Updated to use new images import
+    images: avSintra408Images,  // Updated to use direct URL approach
     location: "Av de Sintra",
     year: "2023",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.5475053095387!2d-9.40517099999999!3d38.70988679999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1ec5c6269ac721%3A0xb5917c1b12310c6b!2sR.%20Douro%2044%2C%202765-261%20Estoril!5e0!3m2!1spt-PT!2spt!4v1706028044948!5m2!1spt-PT!2spt",
@@ -121,7 +126,7 @@ export const featuredProjects = [
   {
     title: "BELLAMARY",
     description: "A luxury condominium located in the heart of the city",
-    images: projectsData["bellaMary"].images,  // Changed to include all images
+    images: bellamaryImages,  // Updated to use direct reference
     slug: "bellaMary"
   }
 ];
