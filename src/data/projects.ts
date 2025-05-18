@@ -25,16 +25,16 @@
  * If images don't appear in production but work in development, double check path case sensitivity.
  */
 
-// Using direct URL approach for all projects for consistent deployment
+// Import images directly to ensure they're processed correctly by Vite during build
 // BellaMary Images
-const bellamaryImage1 = new URL('../imagens/bellaMary/aprincipal.jpg', import.meta.url).href;
-const bellamaryImage2 = new URL('../imagens/bellaMary/VISTA AEREA GERAL_FINAL.jpg', import.meta.url).href;
-const bellamaryImage3 = new URL('../imagens/bellaMary/CASA F SALA DE ESTAR COM VISTA PARA PISCINA_FINAL.jpg', import.meta.url).href;
-const bellamaryImage4 = new URL('../imagens/bellaMary/CASA D SALA DE ESTAR_FINAL.jpg', import.meta.url).href;
+import bellamaryImage1 from '../imagens/bellaMary/aprincipal.jpg';
+import bellamaryImage2 from '../imagens/bellaMary/VISTA AEREA GERAL_FINAL.jpg';
+import bellamaryImage3 from '../imagens/bellaMary/CASA F SALA DE ESTAR COM VISTA PARA PISCINA_FINAL.jpg';
+import bellamaryImage4 from '../imagens/bellaMary/CASA D SALA DE ESTAR_FINAL.jpg';
 const bellamaryImages = [bellamaryImage1, bellamaryImage2, bellamaryImage3, bellamaryImage4];
 
 // Av de Sintra Image
-const avSintraImage = new URL('../imagens/avdesintra/avdesintra408.png', import.meta.url).href;
+import avSintraImage from '../imagens/avdesintra/avdesintra408.png';
 const avSintra408Images = [avSintraImage];
 
 // Placeholder image for Douro44 project since folder doesn't exist
@@ -42,11 +42,11 @@ const douroPlaceholderImage = 'https://images.unsplash.com/photo-1600585154526-9
 const douro44Images = [douroPlaceholderImage];
 
 // São José image (single image)
-const saojoseImage = new URL('../imagens/saoJose/saojose.png', import.meta.url).href;
+import saojoseImage from '../imagens/saoJose/saojose.png';
 const saojoseImages = [saojoseImage];
 
 // Riviera Cascais image
-const rivieraCascaisImage = new URL('../imagens/riviera/riviera1.jpg', import.meta.url).href;
+import rivieraCascaisImage from '../imagens/riviera/riviera1.jpg';
 
 // Console log para debug das imagens carregadas
 console.log('BellaMary Images:', bellamaryImages);
